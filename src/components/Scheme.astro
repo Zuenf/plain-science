@@ -63,8 +63,10 @@ const hasVisual = Astro.slots.has('visual');
 
       if (b.kind === 'chain') {
         return (
-          <div class:list={['scheme__block', 'scheme__block--chain', `tone-${b.tone ?? 'accent'}`]}>
-            {b.kicker && <div class="scheme__kicker">{b.kicker}</div>}
+          <>
+            {b.kicker && (
+              <div class:list={['scheme__kicker', `tone-${b.tone ?? 'accent'}`]}>{b.kicker}</div>
+            )}
             <div class="scheme__chain">
               {b.items.map((it, i) => (
                 <>
@@ -89,16 +91,25 @@ const hasVisual = Astro.slots.has('visual');
                 </>
               ))}
             </div>
-          </div>
+          </>
         );
       }
 
       const cols = b.kind === 'cards' ? (b.cols ?? Math.min(b.items.length, 4)) : 1;
 
+      // Внешних контейнеров у блоков нет: карточки идут сразу в схеме.
       return (
-        <div class:list={['scheme__block', `scheme__block--${b.kind}`, `tone-${b.tone ?? 'accent'}`]}>
-          {b.kicker && <div class="scheme__kicker">{b.kicker}</div>}
-          <div class:list={['scheme__grid', cols > 1 && `scheme__grid--${cols}`]}>
+        <>
+          {b.kicker && (
+            <div class:list={['scheme__kicker', `tone-${b.tone ?? 'accent'}`]}>{b.kicker}</div>
+          )}
+          <div
+            class:list={[
+              'scheme__grid',
+              b.kind === 'steps' && 'scheme__grid--steps',
+              cols > 1 && `scheme__grid--${cols}`,
+            ]}
+          >
             {b.items.map((it) => (
               <div class:list={['scheme__card', `tone-${it.tone ?? b.tone ?? 'accent'}`]}>
                 <div class="scheme__card-head">
@@ -115,7 +126,7 @@ const hasVisual = Astro.slots.has('visual');
               </div>
             ))}
           </div>
-        </div>
+        </>
       );
     })
   }

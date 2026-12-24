@@ -1261,7 +1261,6 @@ a:hover {
 }
 
 /* Блоки схемы */
-.scheme__block,
 .scheme__note {
   margin-top: 0.85rem;
   padding: 0.85rem 0.9rem 0.95rem;
@@ -1284,6 +1283,18 @@ a:hover {
   display: grid;
   gap: 0.55rem;
   grid-template-columns: minmax(0, 1fr);
+}
+
+/* Карточки без внешнего контейнера лежат прямо в схеме — сохраняем отступ сверху. */
+.scheme > .scheme__kicker,
+.scheme > .scheme__grid,
+.scheme > .scheme__chain {
+  margin-top: 0.85rem;
+}
+
+.scheme > .scheme__kicker + .scheme__grid,
+.scheme > .scheme__kicker + .scheme__chain {
+  margin-top: 0;
 }
 
 /* Порядок колонок: мобильный (одна колонка, кроме 4 карточек — 2×2 через auto-fit),
@@ -1401,28 +1412,31 @@ a:hover {
 }
 
 /* Пошаговая схема: карточки друг под другом со стрелкой-связкой */
-.scheme__block--steps .scheme__grid {
+.scheme__grid--steps {
+  --steps-gap: 1.5rem;
+  --steps-arrow: 0.5rem;
   grid-template-columns: minmax(0, 1fr);
-  gap: 0.9rem;
+  gap: var(--steps-gap);
 }
 
-.scheme__block--steps .scheme__card {
+.scheme__grid--steps .scheme__card {
   position: relative;
   border-color: color-mix(in srgb, var(--tone, var(--accent)) 20%, var(--line));
   border-left-width: 1px;
   padding: 0.8rem 0.9rem 0.85rem;
 }
 
-.scheme__block--steps .scheme__card + .scheme__card::before {
+.scheme__grid--steps .scheme__card + .scheme__card::before {
   content: '';
   position: absolute;
+  /* Центр стрелки — на оси номеров и ровно посередине зазора между карточками. */
   left: calc(0.9rem + 0.85rem);
-  top: -0.68rem;
-  inline-size: 0.4rem;
-  block-size: 0.4rem;
+  top: calc(var(--steps-gap) / -2 - 1px - 0.1768rem);
+  inline-size: var(--steps-arrow);
+  block-size: var(--steps-arrow);
   border-right: 2px solid var(--accent);
   border-bottom: 2px solid var(--accent);
-  transform: translateX(-50%) rotate(45deg);
+  transform: translate(-50%, -50%) rotate(45deg);
   opacity: 0.8;
   pointer-events: none;
 }
