@@ -48,7 +48,7 @@ theme:
   accent2: "${accent2}"
 ---
 
-<Depth n={1} title="На пальцах">
+<Depth n={1} title="Простыми словами">
 Одна мысль простыми словами. Сложные термины оформляй так: <Term id="metaanaliz">метаанализ</Term>.
 </Depth>
 
