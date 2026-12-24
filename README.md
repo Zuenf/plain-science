@@ -75,30 +75,7 @@ import mechanism from '../../../assets/illustrations/trenirovki/mechanism.svg';
 ## Иллюстрации
 
 - **Схемы и диаграммы** — SVG кодом (пример: `design/illustrations/sample-mechanism.svg`), точные подписи на русском, без лицензий. Основной инструмент для механизмов и анатомии.
-- **Сгенерированные иллюстрации** — `scripts/gen-image.mjs`, палитра стиля C:
-
-```bash
-node scripts/gen-image.mjs --check                                    # что готово и достижимо из твоей сети
-node scripts/gen-image.mjs --provider kandinsky --prompt "barbell back squat, athlete silhouette" --style c --aspect 4:3 --out design/illustrations/squat
-node scripts/gen-image.mjs --provider yandexart --prompt "…" --style c
-node scripts/gen-image.mjs --provider local --prompt "…" --style c    # A1111/Forge с --api
-```
-
-Что работает из России (без VPN):
-
-| Провайдер | Ключ | Доступ из РФ | Качество / скорость |
-| --- | --- | --- | --- |
-| `kandinsky` (по умолчанию) | `KANDINSKY_API_KEY` + `KANDINSKY_SECRET_KEY` (FusionBrain) | да, Сбер | Kandinsky 3.1, бесплатно 100 запросов/мес |
-| `yandexart` | `YANDEX_FOLDER_ID` + `YANDEX_API_KEY` (Yandex AI Studio) | да, Яндекс | YandexART, пробный грант |
-| `gigachat` | `GIGACHAT_AUTH_KEY` (Сбер) | да, Сбер | GigaChat-2-Max, встроенный `text2image`; при TLS-ошибке запускать с `node --use-system-ca` |
-| `local` | не нужен | офлайн | A1111/Forge на `http://127.0.0.1:7860`; нужна видеокарта |
-| `hf` | `HF_TOKEN` | сайт доступен | **генерация платная**: на бесплатном аккаунте HF отвечает 402 (нужен PRO или предоплаченные кредиты); токен годится для скачивания моделей локально |
-| `horde` | не нужен (публичный `0000000000`) | да | SDXL / FLUX, очередь 10–40 мин; для фоновой пакетной генерации |
-| `cloudflare` | `CLOUDFLARE_ACCOUNT_ID` + токен | обычно да | Flux schnell, дневной лимит |
-| `pollinations` | не нужен | обычно да | 1 картинка / 45 сек, модель `sana`, водяной знак, качество скромное |
-| `gemini` | `GEMINI_API_KEY` | обычно нет | лучшее качество, но из РФ недоступен |
-
-Ключи кладутся в `.env` (см. `.env.example`). Текст на картинку не генерируем — подписи накладываются в SVG/HTML. Картинки из открытых источников — только CC0 / CC-BY / public domain, с подписью и записью на странице «Источники изображений».
+- Картинки из открытых источников — только CC0 / CC-BY / public domain, с подписью и записью на странице «Источники изображений».
 
 ## Словарь
 
