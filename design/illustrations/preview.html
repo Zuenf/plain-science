@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plain Science — иллюстрации, стиль C</title>
+<style>
+  body { margin:0; background:#f7f3fc; color:#2b2b2b; font:16px/1.6 ui-sans-serif, system-ui, "Segoe UI", sans-serif; }
+  main { width:min(100% - 2.5rem, 1180px); margin-inline:auto; padding: 3rem 0 4rem; }
+  .kicker { font-size:.75rem; letter-spacing:.12em; text-transform:uppercase; color:#7c5cc4; font-weight:700; }
+  h1 { font:700 clamp(1.9rem, 1.4rem + 2vw, 2.8rem)/1.1 Georgia, serif; letter-spacing:-.02em; margin:.4rem 0 1rem; }
+  p { color:#5f5a6b; max-width:72ch; margin:0 0 2rem; }
+  h2 { font:700 1.15rem/1.3 ui-sans-serif, system-ui, sans-serif; margin: 2.5rem 0 .75rem; }
+  h2 small { font-weight:500; color:#8a8496; font-size:.8rem; margin-left:.5rem; }
+  .frame { background:#fff; border:1px solid #e6def2; border-radius:16px; overflow:hidden; }
+  .frame img { display:block; width:100%; height:auto; }
+  .credit { padding:.8rem 1rem; border-top:1px solid #eee7f6; font-size:.8rem; color:#6f6980; background:#fbf9fe; }
+  .credit a { color:#7c5cc4; }
+  .sw { display:flex; gap:.4rem; margin: .5rem 0 0; }
+  .sw i { width:1.6rem; height:1.6rem; border-radius:6px; display:block; border:1px solid rgb(0 0 0 / 8%); }
+  .note { border:1px solid #e6def2; border-left:4px solid #7c5cc4; border-radius:12px; background:#fff; padding:1rem 1.2rem; max-width:78ch; }
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">Plain Science · выбран стиль C · палитра</div>
+  <h1>Иллюстрации в стиле «Данные как графика»</h1>
+  <div class="sw" aria-hidden="true">
+    <i style="background:#7c5cc4"></i><i style="background:#e9ddf7"></i><i style="background:#2b2b2b"></i><i style="background:#ffffff"></i><i style="background:#9ca3af"></i>
+  </div>
+  <p style="margin-top:1rem">Два способа из доступных сейчас: схема, нарисованная кодом (SVG), и изображение из открытого источника с лицензией, разрешающей использование.</p>
+  <div class="note">Генерация картинок нейросетью в этом окружении недоступна: инструмент вернул <code>Invalid credential</code> — нет ключа к модели изображений. Если появится ключ, добавим третий способ: сюжетные иллюстрации в этой же палитре.</div>
+
+  <h2>1. Схема кодом (SVG) <small>точные подписи на русском, редактируется, без лицензий</small></h2>
+  <div class="frame"><img src="sample-mechanism.svg" alt="Схема: нагрузка → восстановление → рост"></div>
+
+  <h2>2. Открытый источник (CC-BY) <small>OpenStax, через Openverse</small></h2>
+  <div class="frame">
+    <img src="open-muscle-fiber.jpg" alt="Схема строения мышечного волокна">
+    <div class="credit">
+      «1002 Organization of Muscle Fiber» — OpenStax, лицензия <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> ·
+      <a href="https://commons.wikimedia.org/w/index.php?curid=49885687" target="_blank" rel="noopener">страница на Wikimedia Commons</a>.
+      При использовании на портале — подпись под картинкой и запись на странице «Источники изображений».
+    </div>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,216 @@
+total 193, all 193
+
+## hiit (5)
+2014 | 111 | article | European Journal of Applied Physiology | 10.1007/s00421-013-2811-8 | Maximal strength, power, and aerobic endurance adaptations to concurrent strength and sprint interval training
+2024 | 30 | article | European Journal of Sport Science | 10.1002/ejsc.12202 | The higher the fraction of maximal oxygen uptake is during interval training, the greater is the cycling performance gain
+2025 | 1 | article | Journal of Thermal Biology | 10.1016/j.jtherbio.2025.104119 | No significant effects of supplementing high-intensity interval training with post-exercise hot water immersion on either temperate enduranc
+2025 | 0 | article | مجله علوم پزشکی رازی | 10.47176/rjms.32.137 | The Effect of A Period of Resistance-Interval Training Versus Resistance-Aerobic Training on Hormonal Changes and Muscle Performance in Trai
+2026 | 0 | article | BMC Sports Science Medicine and Rehabilitation | 10.1186/s13102-026-02088-8 | Multimodal high-intensity interval training elicits greater improvements in aerobic capacity and sprint performance versus small-sided games
+
+## mict (1)
+2012 | 2 | article | International Journal of Sports Medicine | 10.1055/s-0032-1321904 | Oxygen Uptake Kinetics as a Determinant of Exercise Intensity Domains
+
+## vo2 (21)
+2021 | 48 | article | European Journal of Applied Physiology | 10.1007/s00421-021-04630-7 | The effect of posture on maximal oxygen uptake in active healthy individuals
+2014 | 45 | article | European Journal of Preventive Cardiology | 10.1177/2047487314547658 | The oxygen uptake efficiency slope in 1411 Caucasian healthy men and women aged 20–60 years: reference values
+2020 | 35 | article | Archives of Disease in Childhood | 10.1136/archdischild-2019-317724 | Oxygen uptake efficiency slope: a reliable surrogate parameter for exercise capacity in healthy and cardiac children?
+2024 | 30 | article | European Journal of Sport Science | 10.1002/ejsc.12202 | The higher the fraction of maximal oxygen uptake is during interval training, the greater is the cycling performance gain
+2014 | 28 | article | Applied Ergonomics | 10.1016/j.apergo.2014.01.001 | Determinants of maximal oxygen uptake (VO2 max) in fire fighter testing
+2019 | 27 | article | Experimental Physiology | 10.1113/ep087599 | Hyperoxia speeds pulmonary oxygen uptake kinetics and increases critical power during supine cycling
+2025 | 21 | article | International Journal of Sports Physiology and Performance | 10.1123/ijspp.2024-0528 | Elite Aerobic Endurance Performance: Is It Really Related to Lactate Threshold Expressed Relative to Peak Oxygen Uptake?
+2015 | 21 | article | Physiological Reports | 10.14814/phy2.12500 | Pedaling rate is an important determinant of human oxygen uptake during exercise on the cycle ergometer
+2016 | 19 | article | PLoS ONE | 10.1371/journal.pone.0163513 | Differential Responses of Post-Exercise Recovery of Leg Blood Flow and Oxygen Uptake Kinetics in HFpEF versus HFrEF
+2010 | 19 | review | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0000384636.37362.40 | Meta-Analysis Of The Effects Of Pre-Exercise Hypohydration On Endurance Performance, Lactate Threshold And Vo2max
+2025 | 14 | article | European Journal of Applied Physiology | 10.1007/s00421-025-05744-y | Modeling lactate threshold in cycling—influence of sex, maximal oxygen uptake, and cost of cycling in young athletes
+2024 | 7 | review | Science & Sports | 10.1016/j.scispo.2023.09.007 | Physiological factors that affect maximal oxygen uptake and lactate threshold during endurance training
+2024 | 4 | article | Sports Health: A Multidisciplinary Approach | 10.1177/19417381241249470 | Effect of Heat Acclimatization, Heat Acclimation, and Intermittent Heat Training on Maximal Oxygen Uptake
+2010 | 4 | article | 体力科學 | 10.7600/jspfsm.59.75 | REFERENCE INTERVAL OF MAXIMAL OXYGEN UPTAKE (VO2max) AS ONE OF THE DETERMINANTS OF HEALTH-RELATED PHYSICAL FITNESS IN JAPAN
+2012 | 2 | article | International Journal of Sports Medicine | 10.1055/s-0032-1321904 | Oxygen Uptake Kinetics as a Determinant of Exercise Intensity Domains
+2025 | 1 | article | AlQalam Journal of Medical and Applied Sciences | 10.54361/ajmas.258138 | The Maximal Oxygen Uptake and Lactate Threshold in Anaerobic Exercise: A Sub-Athletic Case Study
+2017 | 1 | article | Pulmonary and Critical Care Medicine | 10.15761/pccm.1000137 | Maximal and submaximal oxygen uptake efficiency slope: influence of cardiorespiratory variables and maximal dynamic strength
+2026 | 0 | article | BMC Sports Science Medicine and Rehabilitation | 10.1186/s13102-026-02088-8 | Multimodal high-intensity interval training elicits greater improvements in aerobic capacity and sprint performance versus small-sided games
+2024 | 0 | article | The Journal of Physiology | 10.1113/jp286095 | Comprehensive measurement of muscle maximal oxygen uptake determinants: insights and application
+2026 | 0 | article | Revista da Associação Médica Brasileira | 10.1590/1806-9282.20261023 | Sex differences in maximal oxygen uptake and efficiency score among endurance athletes: a secondary analysis of a publicly available dataset
+2025 | 0 | article | Asian Journal of Basic Science & Research | 10.38177/ajbsr.2025.7310 | Physiological Relationship and Differences in VO2 Max, Lactate Threshold, and Peak Blood Lactate between Power and Endurance Athletes
+
+## mito (22)
+2008 | 990 | article | American Journal of Clinical Nutrition | 10.1093/ajcn/87.1.142 | Oral administration of vitamin C decreases muscle mitochondrial biogenesis and hampers training-induced adaptations in endurance performance
+2018 | 140 | article | Skeletal Muscle | 10.1186/s13395-018-0157-y | Role of Parkin and endurance training on mitochondrial turnover in skeletal muscle
+2014 | 114 | article | American Journal of Physiology-Regulatory, Integrative and Comparative Physiology | 10.1152/ajpregu.00525.2013 | Postexercise whole body heat stress additively enhances endurance training-induced mitochondrial adaptations in mouse skeletal muscle
+2013 | 73 | article | American Journal of Physiology-Endocrinology and Metabolism | 10.1152/ajpendo.00568.2012 | Xanthine oxidase inhibition attenuates skeletal muscle signaling following acute exercise but does not impair mitochondrial adaptations to e
+2013 | 52 | article | International Journal of Cardiology | 10.1016/j.ijcard.2013.05.062 | Defining cardiac adaptations and safety of endurance training in patients with m.3243A>G-related mitochondrial disease
+2011 | 52 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0b013e31822b0bd4 | Different Timing of Changes in Mitochondrial Functions following Endurance Training
+2018 | 38 | article | Scientific Reports | 10.1038/s41598-018-32887-0 | The Role of p53 in Determining Mitochondrial Adaptations to Endurance Training in Skeletal Muscle
+2024 | 37 | review | European Journal of Applied Physiology | 10.1007/s00421-024-05549-5 | Integrative effects of resistance training and endurance training on mitochondrial remodeling in skeletal muscle
+2018 | 29 | article | Nutrients | 10.3390/nu10111735 | Effects of Royal Jelly Administration on Endurance Training-Induced Mitochondrial Adaptations in Skeletal Muscle
+2018 | 26 | article | PLoS ONE | 10.1371/journal.pone.0195704 | Adaptation of motor unit contractile properties in rat medial gastrocnemius to treadmill endurance training: Relationship to muscle mitochon
+2023 | 21 | article | The Journal of Physiology | 10.1113/jp284822 | Resistance training diminishes mitochondrial adaptations to subsequent endurance training in healthy untrained men
+2025 | 9 | article | Journal of Applied Physiology | 10.1152/japplphysiol.00872.2024 | PoWeR elicits intracellular signaling, mitochondrial adaptations, and hypertrophy in multiple muscles consistent with endurance and resistan
+2026 | 7 | article | The Journal of Physiology | 10.1113/jp290315 | Post‐exercise ketone supplementation improves endurance performance and mitochondrial adaptations during an 8‐week endurance training interv
+2026 | 3 | article | Molecular Metabolism | 10.1016/j.molmet.2026.102419 | CaMKIIγ/δ contributes to mitochondrial metabolic adaptation in skeletal muscle during endurance training
+2026 | 2 | article | Sports | 10.3390/sports14050200 | Physiological, Metabolic, and Mitochondrial Adaptations to a One-Week Endurance Training Camp in Recreational Athletes: An Observational Stu
+2026 | 2 | article | Journal of Applied Physiology | 10.1152/japplphysiol.00730.2025 | Hyperactive muscle mTORC1 attenuates functional adaptations to endurance training despite alterations in mitochondrial and lipid profiles
+2026 | 1 | article | The Journal of Physiological Sciences | 10.1016/j.jphyss.2026.100059 | Effects of local skeletal muscle cooling prior to acute exercise and endurance training on mitochondrial adaptation in mice
+2023 | 1 | article | The Journal of Physiology | 10.1113/jp285685 | Resistance towards endurance training‐mediated skeletal muscle mitochondrial adaptations: implications for individuals with type 1 diabetes 
+2025 | 1 | article | Journal of Thermal Biology | 10.1016/j.jtherbio.2025.104119 | No significant effects of supplementing high-intensity interval training with post-exercise hot water immersion on either temperate enduranc
+2023 | 0 | article | The Journal of Physiology | 10.1113/jp285369 | From strength to stamina: an examination of subsequent resistance and endurance training impact on mitochondrial adaptations and endurance p
+2025 | 0 | article | The Journal of Physiology | 10.1113/jp289898 | Impact of mitochondrial haplotypes on adaptation to endurance exercise training: Sex differences and effects of ageing
+2016 | 0 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0000485185.21162.4b | Effects of Mitochondria-Targeted Antioxidant Supplementation on Mitochondrial Adaptations to Endurance Training in Healthy Men: 254 Board #9
+
+## concurrent (23)
+2010 | 236 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0b013e3181c67eec | Concurrent Endurance and Strength Training Not to Failure Optimizes Performance Gains
+2013 | 165 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e318280cc26 | Concurrent Training in Elite Male Runners: The Influence of Strength Versus Muscular Endurance Training on Performance Outcomes
+2010 | 140 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e3181d64e9c | Effects of a Concurrent Strength and Endurance Training on Running Performance and Running Economy in Recreational Marathon Runners
+2012 | 136 | article | International Journal of Sports Medicine | 10.1055/s-0031-1295475 | Neuromuscular and Cardiovascular Adaptations During Concurrent Strength and Endurance Training in Untrained Men
+2011 | 122 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e318207ed66 | Effects of Strength, Endurance, and Concurrent Training on Aerobic Power and Dynamic Neuromuscular Economy in Elderly Men
+2008 | 119 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e3181739f08 | Concurrent Training Enhances Athletes' Strength, Muscle Endurance, and Other Measures
+2014 | 111 | article | European Journal of Applied Physiology | 10.1007/s00421-013-2811-8 | Maximal strength, power, and aerobic endurance adaptations to concurrent strength and sprint interval training
+2012 | 110 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e3182794485 | Concurrent Strength and Endurance Training Effects on Running Economy in Master Endurance Runners
+2023 | 109 | review | Sports Medicine | 10.1007/s40279-023-01943-9 | Concurrent Strength and Endurance Training: A Systematic Review and Meta-Analysis on the Impact of Sex and Training Status
+2013 | 100 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e3181b2cf39 | Performance and Neuromuscular Adaptations Following Differing Ratios of Concurrent Strength and Endurance Training
+2009 | 95 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e3181a0629d | Comparison of Two Lower-Body Modes of Endurance Training on Lower-Body Strength Development While Concurrently Training
+2012 | 93 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e318248ab26 | Hormonal Responses to Concurrent Strength and Endurance Training with Different Exercise Orders
+2009 | 86 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e3181bc191e | Comparison of Resistance and Concurrent Resistance and Endurance Training Regimes in the Development of Strength
+2022 | 84 | article | International Journal of Environmental Research and Public Health | 10.3390/ijerph191710773 | Effects of Running-Specific Strength Training, Endurance Training, and Concurrent Training on Recreational Endurance Athletes’ Performance a
+2016 | 60 | article | European Journal of Sport Science | 10.1080/17461391.2016.1236148 | Effects of strength and endurance exercise order on endocrine responses to concurrent training
+2025 | 45 | review | Healthcare | 10.3390/healthcare13070776 | The Effects of Concurrent Training Versus Aerobic or Resistance Training Alone on Body Composition in Middle-Aged and Older Adults: A System
+2015 | 44 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000001135 | Performance and Endocrine Responses to Differing Ratios of Concurrent Strength and Endurance Training
+2015 | 42 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000001091 | Concurrent Strength and Interval Endurance Training in Elite Water Polo Players
+2021 | 20 | article | Scandinavian Journal of Medicine and Science in Sports | 10.1111/sms.13950 | Concurrent endurance and resistance training enhances muscular adaptations in individuals with metabolic syndrome
+2017 | 5 | article | Journal of Physical Fitness Medicine & Treatment in Sports | 10.19080/jpfmts.2017.01.555563 | Concurrent Strength and Endurance Training
+2020 | 4 | article | Journal of Advances in Sports and Physical Education | 10.36348/jaspe.2020.v03i07.003 | Effects of Concurrent Strength and Endurance Training on Speed
+2022 | 1 | article | International Journal of Physical Education Sports and Health | 10.22271/kheljournal.2022.v9.i1c.2363 | Effects of concurrent strength and endurance training on power
+2019 | 0 | article | International Journal of Physical Education Sports Management and Yogic Sciences | 10.5958/2278-795x.2019.00003.1 | Effects of concurrent strength and endurance training on explosive power
+
+## supp (6)
+2008 | 990 | article | American Journal of Clinical Nutrition | 10.1093/ajcn/87.1.142 | Oral administration of vitamin C decreases muscle mitochondrial biogenesis and hampers training-induced adaptations in endurance performance
+2014 | 416 | article | The Journal of Physiology | 10.1113/jphysiol.2013.267419 | Vitamin C and E supplementation hampers cellular adaptation to endurance training in humans: a double‐blind, randomised, controlled trial
+2015 | 200 | article | Free Radical Biology and Medicine | 10.1016/j.freeradbiomed.2015.10.412 | Vitamin C and E supplementation prevents some of the cellular adaptations to endurance-training in humans
+2020 | 23 | article | Applied Physiology, Nutrition, and Metabolism | 10.1139/apnm-2019-0992 | Caffeine increases peripheral fatigue in low- but not in high-performing cyclists
+2024 | 1 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000003466 | Caffeine Attenuates Exacerbated Central Fatigue during Moderate-Intensity Cycling Exercise in Women with Fibromyalgia
+2016 | 0 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0000485185.21162.4b | Effects of Mitochondria-Targeted Antioxidant Supplementation on Mitochondrial Adaptations to Endurance Training in Healthy Men: 254 Board #9
+
+## taper (5)
+2020 | 40 | article | Journal of Applied Physiology | 10.1152/japplphysiol.00651.2019 | Mechanisms of neuromuscular fatigue and recovery in unilateral versus bilateral maximal voluntary contractions
+2020 | 34 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000002303 | Fatigue and Recovery after Single-Stage versus Multistage Ultramarathon Running
+2016 | 19 | article | PLoS ONE | 10.1371/journal.pone.0163513 | Differential Responses of Post-Exercise Recovery of Leg Blood Flow and Oxygen Uptake Kinetics in HFpEF versus HFrEF
+2020 | 11 | article | Problems of Balneology Physiotherapy and Exercise Therapy | 10.17116/kurort20209704174 | Ornitine-dependent mechanisms of muscle fatigue correction and recovery from physical activity
+2025 | 8 | article | Journal of Functional Morphology and Kinesiology | 10.3390/jfmk10020195 | Effects of 12 Weeks of Interval Block Resistance Training Versus Circuit Resistance Training on Body Composition, Performance, and Autonomic
+
+## threshold (20)
+2009 | 1425 | review | Sports Medicine | 10.2165/00007256-200939060-00003 | Lactate Threshold Concepts: How Valid are They?
+2018 | 78 | article | PLoS ONE | 10.1371/journal.pone.0206846 | Repeatability and predictive value of lactate threshold concepts in endurance sports
+2018 | 56 | article | Experimental Physiology | 10.1113/ep087273 | The magnitude of neuromuscular fatigue is not intensity dependent when cycling above critical power but relates to aerobic and anaerobic cap
+2019 | 27 | article | Experimental Physiology | 10.1113/ep087599 | Hyperoxia speeds pulmonary oxygen uptake kinetics and increases critical power during supine cycling
+2024 | 22 | review | Montenegrin Journal of Sports Science and Medicine | 10.26773/mjssm.240303 | Lactate threshold training to improve longdistance running performance: A narrative review
+2021 | 22 | article | International Journal of Environmental Research and Public Health | 10.3390/ijerph18147573 | Effects of Acute Hypoxia on Lactate Thresholds and High-Intensity Endurance Performance—A Pilot Study
+2025 | 21 | article | International Journal of Sports Physiology and Performance | 10.1123/ijspp.2024-0528 | Elite Aerobic Endurance Performance: Is It Really Related to Lactate Threshold Expressed Relative to Peak Oxygen Uptake?
+2010 | 19 | review | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0000384636.37362.40 | Meta-Analysis Of The Effects Of Pre-Exercise Hypohydration On Endurance Performance, Lactate Threshold And Vo2max
+2021 | 17 | article | Medicina | 10.3390/medicina57101117 | Comparison and Performance Validation of Calculated and Established Anaerobic Lactate Thresholds in Running
+2018 | 17 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000002654 | The Efficacy of the Lactate Threshold: A Sex-Based Comparison
+2025 | 14 | article | European Journal of Applied Physiology | 10.1007/s00421-025-05744-y | Modeling lactate threshold in cycling—influence of sex, maximal oxygen uptake, and cost of cycling in young athletes
+2024 | 7 | review | Science & Sports | 10.1016/j.scispo.2023.09.007 | Physiological factors that affect maximal oxygen uptake and lactate threshold during endurance training
+2025 | 3 | article | Physical Education Theory and Methodology | 10.17309/tmfv.2025.1.12 | The Effect of Endurance Training on Blood Lactate Concentration and Anaerobic Threshold in Bangladeshi Female Handball Athletes
+2009 | 3 | article | Biology of Sport | 10.5604/20831862.890152 | Absolute lactate threshold predicts endurance performance in master athletes
+2025 | 1 | article | AlQalam Journal of Medical and Applied Sciences | 10.54361/ajmas.258138 | The Maximal Oxygen Uptake and Lactate Threshold in Anaerobic Exercise: A Sub-Athletic Case Study
+2026 | 1 | article | Comparative Exercise Physiology | 10.1163/17552559-bja10101 | Comparative physiological and oxidative stress responses to field and laboratory lactate threshold testing in endurance athletes
+2026 | 0 | article | Natural Resources for Human Health | 10.53365/nrfhh.2333 | Lactate Threshold-Guided Training for Physiological Adaptations and Endurance Performance in Competitive Distance Runners
+2026 | 0 | article | International Journal of Physiology Nutrition and Physical Education | 10.22271/journalofsport.2026.v11.i2a.3297 | Effect of pranayama-based breathing exercises on lactate threshold and endurance performance in amateur cyclists
+2026 | 0 | article | German Journal of Sports Medicine | 10.5960/dzsm.2026.683 | Lactate Thresholds in Sports Medicine – an Updated Physiological Perspective on Endurance Exercise
+2025 | 0 | article | Asian Journal of Basic Science & Research | 10.38177/ajbsr.2025.7310 | Physiological Relationship and Differences in VO2 Max, Lactate Threshold, and Peak Blood Lactate between Power and Endurance Athletes
+
+## central (53)
+2008 | 3229 | review | Physiological Reviews | 10.1152/physrev.00015.2007 | Skeletal Muscle Fatigue: Cellular Mechanisms
+2011 | 505 | review | Annals of Physical and Rehabilitation Medicine | 10.1016/j.rehab.2011.01.001 | Neuromuscular fatigue in healthy muscle: Underlying factors and adaptation mechanisms
+2009 | 485 | article | The Journal of Physiology | 10.1113/jphysiol.2008.163303 | Opioid‐mediated muscle afferents inhibit central motor drive and limit peripheral muscle fatigue development in humans
+2009 | 299 | review | Exercise and Sport Sciences Reviews | 10.1097/jes.0b013e3181aa63e2 | Sex Differences and Mechanisms of Task-Specific Muscle Fatigue
+2010 | 266 | review | European Journal of Applied Physiology | 10.1007/s00421-010-1480-0 | Muscle fatigue: from observations in humans to underlying mechanisms studied in intact single muscle fibres
+2020 | 206 | review | Sports | 10.3390/sports8050065 | Mechanisms of Hamstring Strain Injury: Interactions between Fatigue, Muscle Activation and Function
+2015 | 180 | review | European Journal of Applied Physiology | 10.1007/s00421-015-3249-y | Non-local muscle fatigue: effects and possible mechanisms
+2021 | 175 | review | International Journal of Molecular Sciences | 10.3390/ijms222111587 | Molecular Mechanisms of Muscle Fatigue
+2009 | 114 | review | Clinical and Experimental Pharmacology and Physiology | 10.1111/j.1440-1681.2008.05021.x | MECHANISMS OF FATIGUE INDUCED BY ISOMETRIC CONTRACTIONS IN EXERCISING HUMANS AND IN MOUSE ISOLATED SINGLE MUSCLE FIBRES
+2014 | 89 | article | Aging | 10.18632/aging.100696 | Dysregulation of SIRT-1 in aging mice increases skeletal muscle fatigue by a PARP-1-dependent mechanism
+2011 | 87 | article | NeuroImage | 10.1016/j.neuroimage.2011.11.038 | Mechanisms underlying muscle fatigue differ between multiple sclerosis patients and controls: A combined electrophysiological and neuroimagi
+2009 | 86 | article | Multiple Sclerosis Journal | 10.1177/1352458509105383 | Fatigued patients with multiple sclerosis have impaired central muscle activation
+2018 | 79 | article | European Journal of Applied Physiology | 10.1007/s00421-018-3816-0 | Changes in central and peripheral neuromuscular fatigue indices after concentric versus eccentric contractions of the knee extensors
+2013 | 74 | article | Arthritis Care & Research | 10.1002/acr.21845 | Neuromuscular fatigue and exercise capacity in fibromyalgia syndrome
+2015 | 71 | review | Frontiers in Physiology | 10.3389/fphys.2015.00239 | Potential molecular mechanisms underlying muscle fatigue mediated by reactive oxygen and nitrogen species
+2017 | 67 | review | Current Rheumatology Reports | 10.1007/s11926-017-0628-x | Mechanisms Explaining Muscle Fatigue and Muscle Pain in Patients with Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS): a Review 
+2012 | 63 | article | Frontiers in Physiology | 10.3389/fphys.2012.00306 | Hemodialysis Fatigue: Just “Simple” Fatigue or a Syndrome on Its Own Right?
+2018 | 56 | article | Experimental Physiology | 10.1113/ep087273 | The magnitude of neuromuscular fatigue is not intensity dependent when cycling above critical power but relates to aerobic and anaerobic cap
+2016 | 47 | article | The Journal of Physiology | 10.1113/jp271400 | Mechanisms of in vivo muscle fatigue in humans: investigating age‐related fatigue resistance with a computational model
+2018 | 46 | review | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000001666 | Isometric versus Dynamic Measurements of Fatigue: Does Age Matter? A Meta-analysis
+2015 | 44 | review | Experimental Physiology | 10.1113/ep085054 | The effect of metabolic alkalosis on central and peripheral mechanisms associated with exercise‐induced muscle fatigue in humans
+2009 | 43 | article | Journal of Electromyography and Kinesiology | 10.1016/j.jelekin.2009.01.006 | Neuromuscular fatigue following high versus low-intensity eccentric exercise of biceps brachii muscle
+2020 | 40 | article | Journal of Applied Physiology | 10.1152/japplphysiol.00651.2019 | Mechanisms of neuromuscular fatigue and recovery in unilateral versus bilateral maximal voluntary contractions
+2009 | 36 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0b013e318199eb75 | Central Fatigue after Cycling Evaluated Using Peripheral Magnetic Stimulation
+
+## performance (26)
+2008 | 990 | article | American Journal of Clinical Nutrition | 10.1093/ajcn/87.1.142 | Oral administration of vitamin C decreases muscle mitochondrial biogenesis and hampers training-induced adaptations in endurance performance
+2013 | 453 | review | Scandinavian Journal of Medicine and Science in Sports | 10.1111/sms.12104 | Optimizing strength training for running and cycling endurance performance: A review
+2010 | 280 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0b013e3181c0669d | Test of the Classic Model for Predicting Endurance Running Performance
+2008 | 198 | review | European Review of Aging and Physical Activity | 10.1007/s11556-008-0029-2 | Endurance performance in masters athletes
+2010 | 140 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e3181d64e9c | Effects of a Concurrent Strength and Endurance Training on Running Performance and Running Economy in Recreational Marathon Runners
+2021 | 122 | review | Frontiers in Sports and Active Living | 10.3389/fspor.2021.719434 | Under the Hood: Skeletal Muscle Determinants of Endurance Performance
+2016 | 90 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000001088 | Effect of Ischemic Preconditioning on Endurance Performance Does Not Surpass Placebo
+2018 | 56 | article | Experimental Physiology | 10.1113/ep087273 | The magnitude of neuromuscular fatigue is not intensity dependent when cycling above critical power but relates to aerobic and anaerobic cap
+2009 | 36 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0b013e318199eb75 | Central Fatigue after Cycling Evaluated Using Peripheral Magnetic Stimulation
+2020 | 34 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000002303 | Fatigue and Recovery after Single-Stage versus Multistage Ultramarathon Running
+2024 | 30 | article | European Journal of Sport Science | 10.1002/ejsc.12202 | The higher the fraction of maximal oxygen uptake is during interval training, the greater is the cycling performance gain
+2017 | 29 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000001272 | Increased Fatigue Response to Augmented Deceptive Feedback during Cycling Time Trial
+2019 | 27 | article | Experimental Physiology | 10.1113/ep087599 | Hyperoxia speeds pulmonary oxygen uptake kinetics and increases critical power during supine cycling
+2024 | 22 | review | Montenegrin Journal of Sports Science and Medicine | 10.26773/mjssm.240303 | Lactate threshold training to improve longdistance running performance: A narrative review
+2021 | 22 | article | International Journal of Environmental Research and Public Health | 10.3390/ijerph18147573 | Effects of Acute Hypoxia on Lactate Thresholds and High-Intensity Endurance Performance—A Pilot Study
+2025 | 21 | article | International Journal of Sports Physiology and Performance | 10.1123/ijspp.2024-0528 | Elite Aerobic Endurance Performance: Is It Really Related to Lactate Threshold Expressed Relative to Peak Oxygen Uptake?
+2010 | 19 | review | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0000384636.37362.40 | Meta-Analysis Of The Effects Of Pre-Exercise Hypohydration On Endurance Performance, Lactate Threshold And Vo2max
+2025 | 14 | article | European Journal of Applied Physiology | 10.1007/s00421-025-05744-y | Modeling lactate threshold in cycling—influence of sex, maximal oxygen uptake, and cost of cycling in young athletes
+2026 | 7 | article | The Journal of Physiology | 10.1113/jp290315 | Post‐exercise ketone supplementation improves endurance performance and mitochondrial adaptations during an 8‐week endurance training interv
+2024 | 4 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000003506 | Impact of Eccentric versus Concentric Cycling Exercise on Neuromuscular Fatigue and Muscle Damage in Breast Cancer Patients
+2009 | 3 | article | Biology of Sport | 10.5604/20831862.890152 | Absolute lactate threshold predicts endurance performance in master athletes
+2025 | 1 | article | Journal of Thermal Biology | 10.1016/j.jtherbio.2025.104119 | No significant effects of supplementing high-intensity interval training with post-exercise hot water immersion on either temperate enduranc
+2024 | 1 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000003466 | Caffeine Attenuates Exacerbated Central Fatigue during Moderate-Intensity Cycling Exercise in Women with Fibromyalgia
+2023 | 0 | article | The Journal of Physiology | 10.1113/jp285369 | From strength to stamina: an examination of subsequent resistance and endurance training impact on mitochondrial adaptations and endurance p
+
+## master (24)
+2008 | 671 | review | The Journal of Physiology | 10.1113/jphysiol.2007.141879 | Endurance exercise performance in Masters athletes: age‐associated changes and underlying physiological mechanisms
+2008 | 198 | review | European Review of Aging and Physical Activity | 10.1007/s11556-008-0029-2 | Endurance performance in masters athletes
+2011 | 122 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e318207ed66 | Effects of Strength, Endurance, and Concurrent Training on Aerobic Power and Dynamic Neuromuscular Economy in Elderly Men
+2012 | 110 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e3182794485 | Concurrent Strength and Endurance Training Effects on Running Economy in Master Endurance Runners
+2014 | 89 | article | Aging | 10.18632/aging.100696 | Dysregulation of SIRT-1 in aging mice increases skeletal muscle fatigue by a PARP-1-dependent mechanism
+2011 | 87 | article | NeuroImage | 10.1016/j.neuroimage.2011.11.038 | Mechanisms underlying muscle fatigue differ between multiple sclerosis patients and controls: A combined electrophysiological and neuroimagi
+2016 | 47 | article | The Journal of Physiology | 10.1113/jp271400 | Mechanisms of in vivo muscle fatigue in humans: investigating age‐related fatigue resistance with a computational model
+2018 | 46 | review | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000001666 | Isometric versus Dynamic Measurements of Fatigue: Does Age Matter? A Meta-analysis
+2025 | 45 | review | Healthcare | 10.3390/healthcare13070776 | The Effects of Concurrent Training Versus Aerobic or Resistance Training Alone on Body Composition in Middle-Aged and Older Adults: A System
+2014 | 45 | article | European Journal of Preventive Cardiology | 10.1177/2047487314547658 | The oxygen uptake efficiency slope in 1411 Caucasian healthy men and women aged 20–60 years: reference values
+2020 | 34 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000002303 | Fatigue and Recovery after Single-Stage versus Multistage Ultramarathon Running
+2013 | 31 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0b013e3182780b0e | Magnetic Resonance Imaging–Derived Right Ventricular Adaptations to Endurance versus Resistance Training
+2024 | 25 | article | Frontiers in Physiology | 10.3389/fphys.2024.1386537 | In elderly individuals, the effectiveness of sensorimotor training on postural control and muscular strength is comparable to resistance-end
+2012 | 22 | article | The Journal of Physical Fitness and Sports Medicine | 10.7600/jpfsm.1.505 | Mechanisms of exercise-induced muscle damage and fatigue: Intracellular calcium accumulation
+2022 | 18 | article | Obesity | 10.1002/oby.23450 | Metabolic adaptation after combined resistance and aerobic exercise training in older women
+2018 | 17 | article | Applied Physiology, Nutrition, and Metabolism | 10.1139/apnm-2017-0777 | Effect of carbohydrate beverage ingestion on central versus peripheral fatigue: a placebo-controlled, randomized trial in cyclists
+2013 | 7 | article | ACSMʼs Health & Fitness Journal | 10.1249/fit.0b013e3182a06890 | Resistance Training for Older Adults: Targeting Muscular Strength, Power, and Endurance
+2024 | 4 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000003506 | Impact of Eccentric versus Concentric Cycling Exercise on Neuromuscular Fatigue and Muscle Damage in Breast Cancer Patients
+2017 | 4 | article | The Journal of Physiology | 10.1113/jp274163 | Found in ‘transition’: shifting mechanisms of aerobic exercise adaptation in ageing women
+2009 | 3 | article | Biology of Sport | 10.5604/20831862.890152 | Absolute lactate threshold predicts endurance performance in master athletes
+2025 | 1 | article | The Journal of Physiology | 10.1113/jp288185 | Metabolite mysteries: Decoding age‐related muscle fatigue mechanisms at the myofibrillar level
+2008 | 0 | article | Current Cardiovascular Risk Reports | 10.1007/s12170-008-0057-5 | Relative importance of aerobic versus resistance training for healthy aging
+2025 | 0 | article | The Journal of Physiology | 10.1113/jp289898 | Impact of mitochondrial haplotypes on adaptation to endurance exercise training: Sex differences and effects of ageing
+2011 | 0 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0000402679.36085.9d | Determinants Of Peak Oxygen Consumption In Older Adults: Function Or Fatigue?
+
+## nutrition (5)
+2011 | 867 | review | Journal of Sports Sciences | 10.1080/02640414.2011.619204 | Dietary protein for athletes: From requirements to optimum adaptation
+2014 | 88 | review | Sports Medicine | 10.1007/s40279-014-0146-1 | Nutrition and the Adaptation to Endurance Training
+2012 | 23 | article | Neuromuscular Disorders | 10.1016/j.nmd.2012.10.011 | Mechanisms of exertional fatigue in muscle glycogenoses
+2018 | 17 | article | Applied Physiology, Nutrition, and Metabolism | 10.1139/apnm-2017-0777 | Effect of carbohydrate beverage ingestion on central versus peripheral fatigue: a placebo-controlled, randomized trial in cyclists
+2016 | 13 | article | Cell Calcium | 10.1016/j.ceca.2016.06.001 | Reversible oxidation of vicinal-thiols motif in sarcoplasmic reticulum calcium regulatory proteins is involved in muscle fatigue mechanism
+
+## heat (9)
+2014 | 114 | article | American Journal of Physiology-Regulatory, Integrative and Comparative Physiology | 10.1152/ajpregu.00525.2013 | Postexercise whole body heat stress additively enhances endurance training-induced mitochondrial adaptations in mouse skeletal muscle
+2013 | 68 | article | Experimental Physiology | 10.1113/expphysiol.2013.074583 | Voluntary muscle and motor cortical activation during progressive exercise and passively induced hyperthermia
+2020 | 34 | article | Experimental Physiology | 10.1113/ep088485 | Central and peripheral muscle fatigue following repeated‐sprint running in moderate and severe hypoxia
+2021 | 22 | article | International Journal of Environmental Research and Public Health | 10.3390/ijerph18147573 | Effects of Acute Hypoxia on Lactate Thresholds and High-Intensity Endurance Performance—A Pilot Study
+2017 | 20 | article | European Journal of Applied Physiology | 10.1007/s00421-017-3669-y | Effects of high-altitude exposure on supraspinal fatigue and corticospinal excitability and inhibition
+2016 | 5 | article | Experimental Physiology | 10.1113/ep085883 | Hyperthermia and supraspinal fatigue
+2024 | 4 | article | Sports Health: A Multidisciplinary Approach | 10.1177/19417381241249470 | Effect of Heat Acclimatization, Heat Acclimation, and Intermittent Heat Training on Maximal Oxygen Uptake
+2023 | 1 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0000982428.79570.be | Hypoxia And Blood Flow Restriction Increases Peripheral Fatigue During Repeated Sprint Exercise
+2010 | 0 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0000385046.24103.36 | Effect of Resistance Training Combined with Hypoxia on Muscular Strength and Endurance

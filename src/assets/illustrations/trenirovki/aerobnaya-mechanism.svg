@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640" role="img" aria-labelledby="t d">
+  <title id="t">Кислородная цепочка и где тренируется аэробная выносливость</title>
+  <desc id="d">Схема: кислород идёт из лёгких через сердце и кровь к мышцам, где используется митохондриями; VO2max зависит от доставки и извлечения кислорода. Три зоны интенсивности: умеренная, пороговая и высокая. Факты: за 6 недель HIIT добавил 6,2 мл/кг/мин к VO2max против 1,8 у умеренной работы (Inglis 2024); у людей с элитным фитнесом риск смерти в 5 раз ниже, чем у людей с низким (Mandsager 2018).</desc>
+  <defs>
+    <style>
+      .t { font-family: ui-sans-serif, system-ui, 'Segoe UI', Arial, sans-serif; }
+      .title { font-size: 24px; font-weight: 700; fill: #0F172A; letter-spacing: -0.01em; }
+      .sub { font-size: 13.5px; fill: #475569; }
+      .kick { font-size: 12.5px; font-weight: 700; fill: #0E7490; letter-spacing: 0.08em; }
+      .h { font-size: 16px; font-weight: 700; fill: #0F172A; }
+      .c { font-size: 13px; fill: #475569; }
+      .s { font-size: 12.5px; fill: #64748B; }
+      .eq { font-size: 14.5px; font-weight: 600; fill: #155E75; }
+      .chip { font-size: 13.5px; font-weight: 700; fill: #155E75; }
+      .chip2 { font-size: 13.5px; font-weight: 700; fill: #9A3412; }
+      .f { font-size: 13px; fill: #475569; }
+      .fb { font-size: 13px; font-weight: 700; fill: #0E7490; }
+      .fb2 { font-size: 13px; font-weight: 700; fill: #C2410C; }
+      .arrow { fill: none; stroke: #0E7490; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0E7490"/>
+    </marker>
+  </defs>
+
+  <rect width="640" height="640" fill="#FFFFFF"/>
+  <text x="32" y="42" class="t title">Кислородная цепочка: где растёт VO2max</text>
+  <text x="32" y="64" class="t sub">Доставка кислорода к мышцам и его использование — два конца одной цепочки</text>
+
+  <!-- Цепочка -->
+  <rect x="32" y="82" width="576" height="166" rx="18" fill="#ECFEFF"/>
+  <text x="52" y="108" class="t kick">ЦЕПОЧКА ДОСТАВКИ</text>
+
+  <rect x="46" y="122" width="122" height="108" rx="12" fill="#FFFFFF"/>
+  <text x="60" y="148" class="t h">Лёгкие</text>
+  <text x="60" y="172" class="t c">Кислород</text>
+  <text x="60" y="192" class="t c">из воздуха</text>
+  <text x="60" y="212" class="t c">в кровь</text>
+
+  <path d="M 174 176 L 190 176" class="arrow" marker-end="url(#arr)"/>
+
+  <rect x="198" y="122" width="122" height="108" rx="12" fill="#FFFFFF"/>
+  <text x="212" y="148" class="t h">Сердце</text>
+  <text x="212" y="172" class="t c">Ударный объём</text>
+  <text x="212" y="192" class="t c">и частота</text>
+  <text x="212" y="212" class="t c">— насос</text>
+
+  <path d="M 326 176 L 342 176" class="arrow" marker-end="url(#arr)"/>
+
+  <rect x="350" y="122" width="122" height="108" rx="12" fill="#FFFFFF"/>
+  <text x="364" y="148" class="t h">Кровь</text>
+  <text x="364" y="172" class="t c">Гемоглобин</text>
+  <text x="364" y="192" class="t c">и капилляры</text>
+  <text x="364" y="212" class="t c">у мышц</text>
+
+  <path d="M 478 176 L 494 176" class="arrow" marker-end="url(#arr)"/>
+
+  <rect x="502" y="122" width="92" height="108" rx="12" fill="#FFFFFF"/>
+  <text x="514" y="148" class="t h">Мышцы</text>
+  <text x="514" y="172" class="t c">Митохондрии</text>
+  <text x="514" y="192" class="t c">волокна</text>
+  <text x="514" y="212" class="t c">I типа</text>
+
+  <!-- Уравнение -->
+  <rect x="32" y="260" width="576" height="42" rx="12" fill="#CFFAFE"/>
+  <text x="320" y="287" text-anchor="middle" class="t eq">VO2max = доставка O2 сердцем и кровью × извлечение O2 мышцами</text>
+
+  <!-- Зоны -->
+  <rect x="32" y="316" width="576" height="158" rx="18" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="52" y="342" class="t kick">ТРИ ЗОНЫ ИНТЕНСИВНОСТИ</text>
+
+  <rect x="46" y="356" width="176" height="102" rx="12" fill="#FFFFFF"/>
+  <rect x="46" y="356" width="6" height="102" rx="3" fill="#0E7490"/>
+  <text x="64" y="382" class="t h">Умеренная</text>
+  <text x="64" y="402" class="t c">ниже первого порога</text>
+  <text x="64" y="424" class="t c">база, капилляры,</text>
+  <text x="64" y="444" class="t c">экономичность</text>
+
+  <rect x="232" y="356" width="176" height="102" rx="12" fill="#FFFFFF"/>
+  <rect x="232" y="356" width="6" height="102" rx="3" fill="#D97706"/>
+  <text x="250" y="382" class="t h">Пороговая</text>
+  <text x="250" y="402" class="t c">между порогами</text>
+  <text x="250" y="424" class="t c">рабочая зона</text>
+  <text x="250" y="444" class="t c">для 25 мин–3 ч</text>
+
+  <rect x="418" y="356" width="176" height="102" rx="12" fill="#FFFFFF"/>
+  <rect x="418" y="356" width="6" height="102" rx="3" fill="#DC2626"/>
+  <text x="436" y="382" class="t h">Высокая</text>
+  <text x="436" y="402" class="t c">выше критической</text>
+  <text x="436" y="424" class="t c">мощности: VO2max,</text>
+  <text x="436" y="444" class="t c">сердце, митохондрии</text>
+
+  <!-- Факты -->
+  <rect x="32" y="490" width="280" height="92" rx="14" fill="#ECFEFF"/>
+  <text x="46" y="514" class="t chip">6 недель, 84 человека</text>
+  <text x="46" y="538" class="t f"><tspan class="fb">HIIT +6,2</tspan> мл/кг/мин к VO2max</text>
+  <text x="46" y="558" class="t f">умеренная работа — <tspan class="fb2">+1,8</tspan> (не значимо)</text>
+  <text x="46" y="576" class="t s">Inglis et al., 2024 · 3 занятия в неделю</text>
+
+  <rect x="328" y="490" width="280" height="92" rx="14" fill="#FFF7ED"/>
+  <text x="342" y="514" class="t chip2">122 007 человек, 8,4 года</text>
+  <text x="342" y="538" class="t f">Элитный фитнес vs низкий:</text>
+  <text x="342" y="558" class="t f"><tspan class="fb2">HR 0,20</tspan> — риск смерти ниже в 5 раз</text>
+  <text x="342" y="576" class="t s">Mandsager et al., 2018 · наблюдательно</text>
+
+  <!-- Сноска -->
+  <line x1="32" y1="600" x2="608" y2="600" stroke="#DCE5F5" stroke-width="1.5"/>
+  <text x="32" y="622" class="t f"><tspan class="fb">Важно:</tspan> лёгкая база занимает большую часть объёма, но без высокой интенсивности потолок не растёт.</text>
+</svg>

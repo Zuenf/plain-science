@@ -1,0 +1,17 @@
+{
+  "00223751": { "name": "The Journal of Physiology", "quartile": "Q1", "year": 2025, "sjr": 1.476, "cats": ["Sports Science — Q1"] },
+  "01121642": { "name": "Sports Medicine", "quartile": "Q1", "year": 2025, "sjr": 4.065, "cats": ["Orthopedics and Sports Medicine — Q1"] },
+  "01959131": { "name": "Medicine & Science in Sports & Exercise", "quartile": "Q1", "year": 2025, "sjr": 1.481, "cats": ["Physical Therapy, Sports Therapy and Rehabilitation — Q1"] },
+  "03063674": { "name": "British Journal of Sports Medicine", "quartile": "Q1", "year": 2025, "sjr": 4.847, "cats": ["Orthopedics and Sports Medicine — Q1"] },
+  "09057188": { "name": "Scandinavian Journal of Medicine and Science in Sports", "quartile": "Q1", "year": 2025, "sjr": 1.525, "cats": ["Orthopedics and Sports Medicine — Q1", "Physical Therapy, Sports Therapy and Rehabilitation — Q1", "Sports Science — Q1"] },
+  "10648011": { "name": "The Journal of Strength and Conditioning Research", "quartile": "Q1", "year": 2025, "sjr": 1.217, "cats": ["Physical Therapy, Sports Therapy and Rehabilitation — Q1"] },
+  "17155312": { "name": "Applied Physiology, Nutrition, and Metabolism", "quartile": "Q2", "year": 2025, "sjr": 0.756, "cats": ["Endocrinology, Diabetes and Metabolism — Q2", "Medicine (miscellaneous) — Q2", "Nutrition and Dietetics — Q2", "Physiology — Q2", "Physiology (medical) — Q2", "Sports Science — Q3"] },
+  "1664042x": { "name": "Frontiers in Physiology", "quartile": "Q2", "year": 2025, "sjr": 1.065, "cats": ["Physiology — Q2", "Physiology (medical) — Q2"] },
+  "26249367": { "name": "Frontiers in Sports and Active Living", "quartile": "Q1", "year": 2025, "sjr": 0.825, "cats": ["Anthropology — Q1", "Orthopedics and Sports Medicine — Q2", "Physical Therapy, Sports Therapy and Rehabilitation — Q1", "Physiology — Q2", "Public Health, Environmental and Occupational Health — Q2", "Tourism, Leisure and Hospitality Management — Q2"] },
+  "00319333": { "name": "Physiological Reviews", "quartile": "Q1", "year": 2025, "sjr": 11.493, "cats": ["Medicine (miscellaneous) — Q1", "Molecular Biology — Q1", "Physiology — Q1", "Physiology (medical) — Q1"] },
+  "14396319": { "name": "European Journal of Applied Physiology", "quartile": "Q1", "year": 2025, "sjr": 0.985, "cats": ["Medicine (miscellaneous) — Q1", "Orthopedics and Sports Medicine — Q1", "Physiology (medical) — Q2", "Public Health, Environmental and Occupational Health — Q1", "Sports Science — Q2"] },
+  "00209376": { "name": "European Journal of Applied Physiology", "quartile": "Q1", "year": 2025, "sjr": 0.985, "cats": ["Medicine (miscellaneous) — Q1", "Orthopedics and Sports Medicine — Q1", "Physiology (medical) — Q2", "Public Health, Environmental and Occupational Health — Q1", "Sports Science — Q2"] },
+  "00029165": { "name": "American Journal of Clinical Nutrition", "quartile": "Q1", "year": 2025, "sjr": 2.324, "cats": ["Medicine (miscellaneous) — Q1", "Nutrition and Dietetics — Q1"] },
+  "08915849": { "name": "Free Radical Biology and Medicine", "quartile": "Q1", "year": 2025, "sjr": 2.105, "cats": ["Biochemistry — Q1", "Physiology (medical) — Q1"] },
+  "09580670": { "name": "Experimental Physiology", "quartile": "Q2", "year": 2025, "sjr": 0.946, "cats": ["Nutrition and Dietetics — Q2", "Physiology — Q2", "Physiology (medical) — Q2"] }
+}

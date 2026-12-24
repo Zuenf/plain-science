@@ -1,0 +1,151 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+import { buildTree, breadcrumbs, landingUrl, type NavNode } from '../../lib/nav';
+import { url } from '../../lib/url';
+import { slugify } from '../../lib/slug';
+import Depth from '../../components/Depth.astro';
+import Scheme from '../../components/Scheme.astro';
+import Term from '../../components/Term.astro';
+import Chart from '../../components/Chart.astro';
+import Source from '../../components/Source.astro';
+import Quote from '../../components/Quote.astro';
+import Callout from '../../components/Callout.astro';
+import LandingCard from '../../components/LandingCard.astro';
+import GoalSwitcher from '../../components/GoalSwitcher.astro';
+import HowToTrain from '../../components/HowToTrain.astro';
+import TrainingCalculator from '../../components/TrainingCalculator.astro';
+
+export async function getStaticPaths() {
+  const landings = await getCollection('landings');
+  return landings.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+
+const landings = await getCollection('landings');
+const tree = buildTree(landings);
+
+const { Content, headings } = await render(entry);
+
+const components = { Depth, Scheme, Term, Chart, Source, Quote, Callout, GoalSwitcher, HowToTrain, TrainingCalculator };
+
+const data = entry.data;
+const crumbs = breadcrumbs(entry.id, landings);
+const rootName = entry.id.split('/')[0];
+
+const findNode = (nodes: NavNode[], id: string): NavNode | undefined => {
+  for (const n of nodes) {
+    if (n.id === id) return n;
+    const hit = findNode(n.children, id);
+    if (hit) return hit;
+  }
+  return undefined;
+};
+
+const node = findNode(tree, entry.id);
+const kids = node?.children ?? [];
+
+const rawBody = (entry as unknown as { body?: string }).body ?? '';
+
+type TocItem = { id: string; text: string; n?: number };
+const depthItems: (TocItem & { pos: number })[] = [];
+for (const m of rawBody.matchAll(/<Depth\b([^>]*)>/g)) {
+  const attrs = m[1];
+  const n = attrs.match(/\bn=\{\s*(\d+)\s*\}/)?.[1];
+  const title = attrs.match(/\btitle="([^"]+)"/)?.[1] ?? attrs.match(/\btitle='([^']+)'/)?.[1];
+  if (n && title) depthItems.push({ id: `d${n}-${slugify(title)}`, text: title, n: Number(n), pos: m.index ?? 0 });
+}
+const toc: TocItem[] = [
+  ...(rawBody.includes('<HowToTrain') ? [{ id: 'howto-title', text: 'Как тренироваться' }] : []),
+  ...(rawBody.includes('<TrainingCalculator') ? [{ id: 'calc-title', text: 'Калькулятор тренировки' }] : []),
+  ...depthItems.sort((a, b) => a.pos - b.pos).map(({ id, text, n }) => ({ id, text, n })),
+  ...headings.filter((h) => h.depth === 2).map((h) => ({ id: h.slug, text: h.text })),
+];
+
+const th = data.theme;
+const theme = {
+  accent: th.accent,
+  accent2: th.accent2,
+  bg: th.bg,
+  surface: th.surface,
+  text: th.text,
+  fontDisplay: th.fontDisplay,
+  fontBody: th.fontBody,
+  radius: th.radius,
+};
+
+const body = ((entry as unknown as { body?: string }).body ?? '').replace(/<[^>]+>/g, ' ');
+const minutes = data.readingTime ?? Math.max(1, Math.round(body.split(/\s+/).filter(Boolean).length / 180));
+const updated = data.updated
+  ? new Intl.DateTimeFormat('ru', { day: 'numeric', month: 'long', year: 'numeric' }).format(data.updated)
+  : null;
+---
+
+<Base title={data.title} description={data.summary} theme={theme}>
+  <div class:list={['article-wrap', `landing--${rootName}`]}>
+    <div class="shell">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href={url('/')}>Главная</a>
+        {
+          crumbs.map((c) => (
+            <>
+              <span class="sep" aria-hidden="true">/</span>
+              <a href={url(c.url)} aria-current={c.url === landingUrl(entry.id) ? 'page' : undefined}>{c.title}</a>
+            </>
+          ))
+        }
+      </nav>
+
+      <header class="article-head">
+        {data.subtitle && <div class="kicker">{data.subtitle}</div>}
+        <h1>{data.title}</h1>
+        <p class="lead">{data.hook}</p>
+        <div class="article-meta">
+          <span>≈ {minutes} мин чтения</span>
+          {updated && <span>обновлено {updated}</span>}
+          {data.status === 'draft' && <span class="badge">черновик</span>}
+          {data.tags.map((t) => <span class="badge">{t}</span>)}
+        </div>
+      </header>
+
+      <div class:list={['article-grid', { 'article-grid--single': toc.length < 2 }]}>
+        {
+          toc.length > 1 && (
+            <nav class="toc" aria-label="Содержание">
+              <ol>
+                {toc.map((h) => (
+                  <li>
+                    <a href={`#${h.id}`}>
+                      {h.n && <span class="toc__depth">{h.n}</span>}
+                      {h.text}
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+          )
+        }
+        <article class="prose">
+          <Content components={components} />
+        </article>
+      </div>
+
+      {
+        kids.length > 0 && (
+          <section aria-labelledby="subtopics" style="margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid var(--line)">
+            <div class="section-head" style="margin-top:0">
+              <h2 id="subtopics" style="font-size:var(--step-1)">Подтемы</h2>
+              <span class="badge">{kids.length}</span>
+            </div>
+            <div class="cards">
+              {kids.map((child) => (
+                <LandingCard node={child} size="sm" />
+              ))}
+            </div>
+          </section>
+        )
+      }
+    </div>
+  </div>
+</Base>

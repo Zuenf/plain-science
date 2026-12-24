@@ -1,0 +1,21 @@
+---
+interface Props {
+  author?: string;
+  year?: number | string;
+  source?: string;
+  href?: string;
+}
+const { author, year, source, href } = Astro.props;
+const line = [author, year, source].filter(Boolean).join(' · ');
+---
+
+<blockquote>
+  <slot />
+  {
+    line && (
+      <footer>
+        — {href ? <a href={href} target="_blank" rel="noopener">{line}</a> : line}
+      </footer>
+    )
+  }
+</blockquote>

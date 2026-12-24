@@ -1,0 +1,149 @@
+---
+import { schemes, type SchemeName } from '../data/schemes';
+
+interface Props {
+  name: SchemeName;
+}
+
+const data = schemes[Astro.props.name];
+
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+// **жирный** внутри строк — единственная разметка, которую поддерживаем.
+const fmt = (s: string) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+
+const hasVisual = Astro.slots.has('visual');
+---
+
+<div class="scheme" role="group" aria-label={data.title}>
+  <div class="scheme__title">{data.title}</div>
+  {data.subtitle && <div class="scheme__sub">{data.subtitle}</div>}
+
+  {hasVisual && (
+    <div class="scheme__visual">
+      <slot name="visual" />
+    </div>
+  )}
+
+  {
+    data.blocks.map((b) => {
+      if (b.kind === 'formula') {
+        return (
+          <div class="scheme__formula">
+            <Fragment set:html={fmt(b.text)} />
+          </div>
+        );
+      }
+
+      if (b.kind === 'note') {
+        return (
+          <div class:list={['scheme__note', `tone-${b.tone ?? 'accent2'}`]}>
+            {(b.num != null || b.title) && (
+              <div class="scheme__card-head">
+                {b.num != null && <span class="scheme__num">{b.num}</span>}
+                {b.title && <div class="scheme__h">{b.title}</div>}
+              </div>
+            )}
+            <div class="scheme__text">
+              <Fragment set:html={fmt(b.text)} />
+            </div>
+          </div>
+        );
+      }
+
+      if (b.kind === 'chips') {
+        return (
+          <div class="scheme__chips">
+            {b.label && <span class="scheme__chips-label">{b.label}</span>}
+            {b.items.map((it) => (
+              <span class:list={['scheme__pill', `tone-${it.tone ?? b.tone ?? 'accent'}`]}>{it.title}</span>
+            ))}
+          </div>
+        );
+      }
+
+      if (b.kind === 'chain') {
+        return (
+          <div class:list={['scheme__block', 'scheme__block--chain', `tone-${b.tone ?? 'accent'}`]}>
+            {b.kicker && <div class="scheme__kicker">{b.kicker}</div>}
+            <div class="scheme__chain">
+              {b.items.map((it, i) => (
+                <>
+                  {i > 0 && (
+                    <span class="scheme__chain-arrow" aria-hidden="true">
+                      →
+                    </span>
+                  )}
+                  <div class:list={['scheme__card', `tone-${it.tone ?? b.tone ?? 'accent'}`]}>
+                    <div class="scheme__card-head">
+                      {it.num != null && <span class="scheme__num">{it.num}</span>}
+                      {it.title && <div class="scheme__h">{it.title}</div>}
+                    </div>
+                    {it.chip && <div class="scheme__chip">{it.chip}</div>}
+                    {it.lines?.map((l) => (
+                      <div class="scheme__line">
+                        <Fragment set:html={fmt(l)} />
+                      </div>
+                    ))}
+                    {it.source && <div class="scheme__src">{it.source}</div>}
+                  </div>
+                </>
+              ))}
+            </div>
+          </div>
+        );
+      }
+
+      const cols = b.kind === 'cards' ? (b.cols ?? Math.min(b.items.length, 4)) : 1;
+
+      return (
+        <div class:list={['scheme__block', `scheme__block--${b.kind}`, `tone-${b.tone ?? 'accent'}`]}>
+          {b.kicker && <div class="scheme__kicker">{b.kicker}</div>}
+          <div class:list={['scheme__grid', cols > 1 && `scheme__grid--${cols}`]}>
+            {b.items.map((it) => (
+              <div class:list={['scheme__card', `tone-${it.tone ?? b.tone ?? 'accent'}`]}>
+                <div class="scheme__card-head">
+                  {it.num != null && <span class="scheme__num">{it.num}</span>}
+                  {it.title && <div class="scheme__h">{it.title}</div>}
+                </div>
+                {it.chip && <div class="scheme__chip">{it.chip}</div>}
+                {it.lines?.map((l) => (
+                  <div class="scheme__line">
+                    <Fragment set:html={fmt(l)} />
+                  </div>
+                ))}
+                {it.source && <div class="scheme__src">{it.source}</div>}
+              </div>
+            ))}
+          </div>
+        </div>
+      );
+    })
+  }
+
+  {
+    data.facts && data.facts.length > 0 && (
+      <div class="scheme__facts">
+        {data.facts.map((f) => (
+          <div class:list={['scheme__fact', `tone-${f.tone ?? 'accent'}`]}>
+            <div class="scheme__fact-kicker">{f.kicker}</div>
+            {f.lines.map((l) => (
+              <div class="scheme__fact-line">
+                <Fragment set:html={fmt(l)} />
+              </div>
+            ))}
+            {f.source && <div class="scheme__fact-src">{f.source}</div>}
+          </div>
+        ))}
+      </div>
+    )
+  }
+
+  {
+    data.footnote && (
+      <div class="scheme__foot">
+        <strong class="scheme__foot-label">{data.footnote.label}</strong>{' '}
+        <Fragment set:html={fmt(data.footnote.text)} />
+      </div>
+    )
+  }
+</div>

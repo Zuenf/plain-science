@@ -1,0 +1,321 @@
+// Stage 1: harvest candidate papers per landing from OpenAlex.
+// Точный поиск по названию+абстракту, сортировка по релевантности,
+// затем локальный фильтр по теме и переранжирование по цитированиям в год.
+// Usage: node scripts/research-harvest.mjs
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import crypto from 'node:crypto';
+
+// .env (OPENALEX_API_KEY и др.) — простой парсер без зависимостей
+try {
+  const env = await fs.readFile('.env', 'utf8');
+  for (const line of env.split(/\r?\n/)) {
+    const m = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*?)\s*$/);
+    if (m && !process.env[m[1]]) process.env[m[1]] = m[2].replace(/^["']|["']$/g, '');
+  }
+} catch {
+  // .env нет — работаем без него
+}
+
+const MAILTO = 'plain-science@example.com';
+const API_KEY = process.env.OPENALEX_API_KEY || '';
+const CACHE_DIR = 'research/_cache';
+const LOG_FILE = 'research/_harvest.log';
+const log = async (msg) => {
+  console.log(msg);
+  await fs.appendFile(LOG_FILE, `${msg}\n`, 'utf8').catch(() => {});
+};
+const BASE = 'https://api.openalex.org';
+const YEAR = 2026;
+
+const DOMAIN =
+  /(training|exercise|strength|hypertroph|muscle|endurance|aerobic|anaerobic|vo2|power|physical activity|protein|stretch|sprint|resistance|athlet|fatigue|recovery|mortality|health|fitness|load|repetition|set|reps|periodi[sz]ation|concurrent|mitochondri|fat oxidation|lactate|jump|plyometric|grip|walking|steps|sedentary|cardiorespiratory|injur|range of motion|warm-?up|cool-?down|sleep|nutrition)/i;
+
+const OFFTOPIC =
+  /(deep learning|neural network|language model|image (data|segmentation|analysis)|cancer statistics|genome|gene expression|sequenc|echocardiograph|heart failure|atrial fibrillation|arterial hypertension|valvular|coronary|antimicrobial resistance|protein structure|phylogen|microbiome|transcriptom|single-cell|machine learning|algorithm|software)/i;
+
+const LANDINGS = [
+  {
+    slug: 'trenirovki',
+    title: 'Эффективные тренировки',
+    queries: [
+      'progressive overload resistance training',
+      'resistance training volume dose-response',
+      'training frequency resistance training',
+      'periodization resistance training',
+      'rest interval between sets resistance training',
+      'static stretching before exercise performance',
+      'stretching flexibility performance',
+      'warm-up exercise performance',
+      'protein intake resistance training',
+      'protein timing anabolic window',
+      'sleep deprivation exercise performance',
+      'concurrent training interference effect',
+      'exercise order resistance training',
+      'individual responses resistance training',
+      'resistance training progression position stand',
+      'delayed onset muscle soreness',
+      'range of motion resistance training',
+      'technique exercise execution',
+    ],
+  },
+  {
+    slug: 'sila',
+    title: 'Стать сильнее',
+    queries: [
+      'strength training intensity load',
+      'resistance training frequency strength',
+      'periodization strength',
+      'velocity based training strength',
+      'autoregulation resistance training RPE',
+      'training to failure strength',
+      'eccentric training strength',
+      'one repetition maximum reliability',
+      'neural adaptations strength training',
+      'maximal strength determinants',
+    ],
+  },
+  {
+    slug: 'gipetrofiya',
+    title: 'Нарастить мышцы',
+    queries: [
+      'resistance training volume hypertrophy',
+      'dose-response resistance training hypertrophy',
+      'proximity to failure hypertrophy',
+      'load range hypertrophy low versus high load',
+      'training frequency hypertrophy',
+      'lengthened partials hypertrophy',
+      'muscle protein synthesis resistance training',
+      'regional hypertrophy exercise selection',
+      'satellite cells muscle hypertrophy',
+      'mTOR muscle hypertrophy resistance training',
+      'muscle memory myonuclei',
+      'stretch-mediated hypertrophy',
+      'effective repetitions hypertrophy',
+      'exercise variation hypertrophy',
+    ],
+  },
+  {
+    slug: 'vynoslivost',
+    title: 'Дольше не уставать',
+    queries: [
+      'muscular endurance resistance training',
+      'aerobic versus resistance training adaptations',
+      'endurance training mitochondrial adaptations',
+      'central versus peripheral fatigue exercise',
+      'determinants maximal oxygen uptake',
+      'lactate threshold endurance performance',
+      'concurrent training endurance strength',
+      'muscle fatigue mechanisms',
+    ],
+  },
+  {
+    slug: 'aerobnaya',
+    title: 'Не задыхаться',
+    queries: [
+      'high intensity interval training VO2max',
+      'moderate intensity continuous training VO2max',
+      'polarized training endurance',
+      'zone 2 training mitochondrial',
+      'cardiorespiratory fitness mortality',
+      'exercise intensity domains',
+      'endurance training volume response',
+      'interval training protocol',
+    ],
+  },
+  {
+    slug: 'silovaya',
+    title: 'Не закисляться',
+    queries: [
+      'muscular endurance high repetitions resistance training',
+      'resistance training muscular endurance',
+      'metabolic stress hypertrophy',
+      'blood flow restriction training',
+      'lactate resistance training fatigue',
+      'repetitions to failure muscular endurance',
+    ],
+  },
+  {
+    slug: 'moshchnost',
+    title: 'Двигаться мощнее',
+    queries: [
+      'plyometric training meta-analysis',
+      'power training older adults',
+      'rate of force development',
+      'jump training vertical jump',
+      'ballistic training power',
+      'explosive strength training',
+      'velocity loss threshold power',
+      'post-activation performance enhancement',
+    ],
+  },
+  {
+    slug: 'zdorove',
+    title: 'Жить дольше и лучше',
+    queries: [
+      'physical activity all-cause mortality',
+      'resistance training mortality',
+      'muscle strength all-cause mortality',
+      'daily steps mortality',
+      'exercise depression',
+      'resistance training cognitive function',
+      'grip strength mortality',
+      'sedentary behavior mortality',
+      'exercise cancer risk',
+      'cardiorespiratory fitness all-cause mortality',
+    ],
+  },
+];
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function api(url, attempt = 0) {
+  let res;
+  try {
+    res = await fetch(url, { headers: { 'User-Agent': `plain-science/0.1 (mailto:${MAILTO})` } });
+  } catch (err) {
+    if (attempt < 6) {
+      await sleep(2000 * (attempt + 1));
+      return api(url, attempt + 1);
+    }
+    throw err;
+  }
+
+  if (res.status === 429 || res.status === 503) {
+    const retryAfter = Number(res.headers.get('retry-after')) || 0;
+    const bodyText = await res.text().catch(() => '');
+    if (/budget|api key/i.test(bodyText) && !API_KEY) {
+      throw new Error(`OpenAlex: дневной бюджет IP исчерпан (сброс примерно через ${Math.max(1, Math.round(retryAfter / 3600))} ч). Получи бесплатный ключ на https://openalex.org/settings/api и впиши OPENALEX_API_KEY в .env, либо запусти позже`);
+    }
+    const wait = Math.max(retryAfter * 1000, 3000 * (attempt + 1));
+    if (wait > 180_000) throw new Error(`OpenAlex: слишком долгий лимит (${Math.round(wait / 1000)} сек) — прерываю`);
+    if (attempt < 6) {
+      await sleep(wait);
+      return api(url, attempt + 1);
+    }
+    throw new Error(`HTTP ${res.status} after ${attempt} retries: ${bodyText.slice(0, 120)}`);
+  }
+
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return await res.json();
+}
+
+const SELECT = 'id,doi,display_name,publication_year,cited_by_count,type,is_retracted,primary_location,authorships';
+
+async function searchWorks(query, perPage = 30, from = '2008-01-01') {
+  // Кэш по запросу: перезапуск харвеста не теряет уже полученные ответы и не долбит OpenAlex повторно.
+  await fs.mkdir(CACHE_DIR, { recursive: true });
+  const cacheFile = path.join(CACHE_DIR, `${crypto.createHash('sha1').update(`${query}|${perPage}|${from}`).digest('hex').slice(0, 16)}.json`);
+  try {
+    return JSON.parse(await fs.readFile(cacheFile, 'utf8'));
+  } catch {
+    // кэша нет
+  }
+  const params = new URLSearchParams({
+    filter: `title_and_abstract.search:${query},from_publication_date:${from},type:article|review`,
+    sort: 'relevance_score:desc',
+    per_page: String(perPage),
+    select: SELECT,
+    mailto: MAILTO,
+  });
+  if (API_KEY) params.set('api_key', API_KEY);
+  const data = await api(`${BASE}/works?${params}`);
+  const results = data.results ?? [];
+  await fs.writeFile(cacheFile, JSON.stringify(results), 'utf8');
+  return results;
+}
+
+function score(w) {
+  const age = Math.max(1, YEAR - (w.publication_year ?? YEAR));
+  const title = (w.display_name ?? '').toLowerCase();
+  let s = (w.cited_by_count ?? 0) / (1 + 0.12 * age);
+  if (/meta-analysis|systematic review|position stand|umbrella review/.test(title)) s *= 1.35;
+  if (/randomized|randomised|controlled trial/.test(title)) s *= 1.1;
+  return s;
+}
+
+const normTitle = (t) =>
+  (t ?? '')
+    .toLowerCase()
+    .replace(/ё/g, 'е')
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim();
+
+const norm = (w) => ({
+  id: w.id,
+  doi: w.doi ? w.doi.replace('https://doi.org/', '') : null,
+  title: w.display_name,
+  year: w.publication_year,
+  cites: w.cited_by_count ?? 0,
+  type: w.type,
+  venue: w.primary_location?.source?.display_name ?? null,
+  authors: (w.authorships ?? []).slice(0, 6).map((a) => a.author?.display_name).filter(Boolean),
+  score: Math.round(score(w)),
+  queries: [],
+});
+
+await fs.mkdir('research/_candidates', { recursive: true });
+
+const summary = [];
+
+await log(`\n=== harvest start ${new Date().toISOString()} ===`);
+
+for (const landing of LANDINGS) {
+  const pool = new Map();
+  for (const q of landing.queries) {
+    let results = [];
+    try {
+      results = await searchWorks(q, 30);
+    } catch (err) {
+      const msg = String(err.message);
+      if (/дневной бюджет|слишком долгий/.test(msg)) {
+        await log(`  [${landing.slug}] ${msg} — останавливаю харвест`);
+        process.exit(1);
+      }
+      await log(`  [${landing.slug}] ошибка запроса «${q}»: ${msg.slice(0, 120)} — пропускаю`);
+    }
+    let added = 0;
+    for (const w of results) {
+      if (!w.doi || w.is_retracted || !w.display_name) continue;
+      const title = w.display_name;
+      if (!DOMAIN.test(title) || OFFTOPIC.test(title)) continue;
+      if (/preprint/i.test(w.primary_location?.source?.display_name ?? '')) continue;
+      const key = normTitle(title).slice(0, 90);
+      if (pool.has(key)) {
+        pool.get(key).queries.push(q);
+        continue;
+      }
+      const item = norm(w);
+      item.queries.push(q);
+      pool.set(key, item);
+      added++;
+    }
+    await log(`  [${landing.slug}] ${q} → ${results.length} работ, +${added} в пул (всего ${pool.size})`);
+    await sleep(420);
+  }
+
+  const all = [...pool.values()].sort((a, b) => b.score - a.score);
+  const picked = all.slice(0, 16);
+
+  await fs.writeFile(
+    path.join('research/_candidates', `${landing.slug}.json`),
+    JSON.stringify({ slug: landing.slug, title: landing.title, queries: landing.queries, total: all.length, picked, all }, null, 2),
+    'utf8'
+  );
+
+  summary.push({ slug: landing.slug, title: landing.title, found: all.length, picked });
+}
+
+await fs.writeFile('research/_candidates/_summary.json', JSON.stringify(summary, null, 2), 'utf8');
+
+for (const s of summary) {
+  await log(`\n### ${s.slug} — ${s.title}  (в пуле ${s.found}, отобрано ${s.picked.length})`);
+  for (const p of s.picked) {
+    const t = p.title.length > 88 ? p.title.slice(0, 88) + '…' : p.title;
+    await log(`${String(p.score).padStart(4)} | ${p.year} | ${String(p.cites).padStart(5)} | ${t} | ${p.venue ?? '—'} | ${p.doi}`);
+  }
+}
+
+await log(`\n=== harvest done ${new Date().toISOString()} ===`);
+
+console.log('\nSaved: research/_candidates/*.json');

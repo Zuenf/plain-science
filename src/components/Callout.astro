@@ -1,0 +1,24 @@
+---
+interface Props {
+  type?: 'myth' | 'fact' | 'note' | 'warn';
+  title?: string;
+}
+const COLORS: Record<string, string> = {
+  myth: 'var(--danger)',
+  fact: 'var(--ok)',
+  note: 'var(--accent)',
+  warn: 'var(--warn)',
+};
+const LABELS: Record<string, string> = {
+  myth: 'Миф',
+  fact: 'Что говорят данные',
+  note: 'Заметка',
+  warn: 'Осторожно',
+};
+const { type = 'note', title } = Astro.props;
+---
+
+<div class="callout" style={`--callout:${COLORS[type]}`}>
+  <div class="callout__title">{title ?? LABELS[type]}</div>
+  <div><slot /></div>
+</div>

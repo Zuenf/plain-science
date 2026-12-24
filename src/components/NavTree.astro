@@ -1,0 +1,36 @@
+---
+import type { NavNode } from '../lib/nav';
+import { landingUrl } from '../lib/nav';
+import { url } from '../lib/url';
+import { plural } from '../lib/plural';
+
+interface Props {
+  nodes: NavNode[];
+  path: string;
+  depth?: number;
+}
+
+const { nodes, path, depth = 0 } = Astro.props;
+---
+
+<ul class="tree">
+  {
+    nodes.map((node) => (
+      <li>
+        <a
+          href={url(landingUrl(node.id))}
+          aria-current={path.startsWith(landingUrl(node.id)) ? 'page' : undefined}
+          style={`--dot:${node.accent}`}
+        >
+          <span class="tree__dot" aria-hidden="true" />
+          <span>{node.title}</span>
+          {node.status === 'draft' && <small>черновик</small>}
+          {node.children.length > 0 && node.status !== 'draft' && (
+            <small>{node.children.length} {plural(node.children.length, 'подтема', 'подтемы', 'подтем')}</small>
+          )}
+        </a>
+        {node.children.length > 0 && depth < 2 && <Astro.self nodes={node.children} path={path} depth={depth + 1} />}
+      </li>
+    ))
+  }
+</ul>

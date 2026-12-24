@@ -1,0 +1,195 @@
+# aerobnaya — total 192, all 192
+format: year | cites | type | venue | doi | title
+
+2009 | 3905 | article | JAMA | 10.1001/jama.2009.681 | Cardiorespiratory Fitness as a Quantitative Predictor of All-Cause Mortality and Cardiovascular Events in Healthy Men and Women: A Meta-analysis
+2015 | 1304 | review | Sports Medicine | 10.1007/s40279-015-0365-0 | Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analys
+2010 | 862 | review | Journal of Psychopharmacology | 10.1177/1359786810382057 | Review: Mortality trends in the general population: the importance of cardiorespiratory fitness
+2018 | 635 | article | JAMA Network Open | 10.1001/jamanetworkopen.2018.3605 | Association of Cardiorespiratory Fitness With Long-term Mortality Among Adults Undergoing Exercise Treadmill Testing
+2010 | 540 | article | British Journal of Sports Medicine | 10.1136/bjsm.2009.066209 | Comparisons of leisure-time physical activity and cardiorespiratory fitness as predictors of all-cause mortality in men and women
+2017 | 520 | review | Progress in Cardiovascular Diseases | 10.1016/j.pcad.2017.03.001 | Impact of Cardiorespiratory Fitness on All-Cause and Disease-Specific Mortality: Advances Since 2009
+2018 | 487 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000001764 | Resistance Training Volume Enhances Muscle Hypertrophy but Not Strength in Trained Men
+2014 | 463 | review | Sports Medicine | 10.1007/s40279-014-0162-1 | Interference between Concurrent Resistance and Endurance Exercise: Molecular Bases and the Role of Individual Training Variables
+2013 | 450 | review | PLoS ONE | 10.1371/journal.pone.0073182 | VO2max Trainability and High Intensity Interval Training in Humans: A Meta-Analysis
+2014 | 434 | article | Circulation | 10.1161/circulationaha.114.010775 | Cardiac Remodeling in Response to 1 Year of Intensive Endurance Training
+2016 | 403 | article | Journal of Applied Physiology | 10.1152/japplphysiol.00942.2016 | Muscle metabolic and neuromuscular determinants of fatigue during cycling in different exercise intensity domains
+2014 | 394 | article | Frontiers in Physiology | 10.3389/fphys.2014.00033 | Polarized training has greater impact on key endurance variables than threshold, high intensity, or high volume training
+2019 | 386 | review | Journal of science and medicine in sport | 10.1016/j.jsams.2019.01.013 | Effects of different protocols of high intensity interval training for VO2max improvements in adults: A meta-analysis of randomised controlled trials
+2017 | 379 | article | PLoS ONE | 10.1371/journal.pone.0166299 | High-Intensity Interval Training Elicits Higher Enjoyment than Moderate Intensity Continuous Exercise
+2015 | 374 | review | Frontiers in Physiology | 10.3389/fphys.2015.00295 | The training intensity distribution among well-trained and elite endurance athletes
+2014 | 362 | article | PLoS ONE | 10.1371/journal.pone.0101796 | The Road to Gold: Training and Peaking Characteristics in the Year Prior to a Gold Medal Endurance Performance
+2011 | 339 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e318218dd77 | Effect of High-Intensity Interval Training on Cardiovascular Function, V̇o2max, and Muscular Force
+2014 | 324 | review | Annals of Oncology | 10.1093/annonc/mdu250 | Cardiorespiratory fitness as predictor of cancer mortality: a systematic review and meta-analysis
+2018 | 322 | article | Journal of the American College of Cardiology | 10.1016/j.jacc.2018.08.2166 | Cardiorespiratory Fitness and Mortality in Healthy Men and Women
+2022 | 316 | article | Journal of the American College of Cardiology | 10.1016/j.jacc.2022.05.031 | Cardiorespiratory Fitness and Mortality Risk Across the Spectra of Age, Race, and Sex
+2011 | 291 | article | Circulation | 10.1161/circulationaha.110.003236 | Cardiorespiratory Fitness and Classification of Risk of Cardiovascular Disease Mortality
+2010 | 282 | review | Scandinavian Journal of Medicine and Science in Sports | 10.1111/j.1600-0838.2010.01197.x | Effects of strength training on endurance capacity in top‐level endurance athletes
+2011 | 276 | article | The Journal of Physiology | 10.1113/jphysiol.2011.217125 | A prospective randomised longitudinal MRI study of left ventricular adaptation to endurance and resistance exercise training in humans
+2013 | 259 | article | Annals of Surgery | 10.1097/sla.0b013e31828dbac2 | Cardiorespiratory Fitness Predicts Mortality and Hospital Length of Stay After Major Elective Surgery in Older People
+2014 | 193 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000000219 | A Simple Nonexercise Model of Cardiorespiratory Fitness Predicts Long-Term Mortality
+2012 | 185 | article | Journal of Applied Physiology | 10.1152/japplphysiol.00652.2012 | Six weeks of a polarized training-intensity distribution leads to greater physiological and performance adaptations than a threshold model in trained 
+2018 | 179 | article | Journal of the American College of Cardiology | 10.1016/j.jacc.2018.06.045 | Midlife Cardiorespiratory Fitness and the Long-Term Risk of Mortality: 46 Years of Follow-Up
+2015 | 173 | article | Journal of Applied Physiology | 10.1152/japplphysiol.00092.2015 | Females have a blunted cardiovascular response to one year of intensive supervised endurance training
+2015 | 169 | article | International Journal of Sport Nutrition and Exercise Metabolism | 10.1123/ijsnem.2015-0078 | High-Intensity Interval Training and Isocaloric Moderate-Intensity Continuous Training Result in Similar Improvements in Body Composition and Fitness 
+2009 | 167 | review | High Altitude Medicine & Biology | 10.1089/ham.2008.1092 | Endurance Training at Altitude
+2015 | 166 | review | Journal of Sport and Health Science | 10.1016/j.jshs.2015.07.005 | Hypoxic training methods for improving endurance exercise performance
+2014 | 163 | article | PLoS ONE | 10.1371/journal.pone.0098119 | Fibre-Specific Responses to Endurance and Low Volume High Intensity Interval Training: Striking Similarities in Acute and Chronic Adaptation
+2009 | 160 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0b013e31818edac7 | A Prospective Study of Cardiorespiratory Fitness and Breast Cancer Mortality
+2014 | 154 | article | International Journal of Sports Physiology and Performance | 10.1123/ijspp.2012-0350 | Does Polarized Training Improve Performance in Recreational Runners?
+2020 | 139 | review | Current Hypertension Reports | 10.1007/s11906-020-1030-z | Effectiveness of High-Intensity Interval Training Versus Moderate-Intensity Continuous Training in Hypertensive Patients: a Systematic Review and Meta
+2018 | 136 | article | European Journal of Epidemiology | 10.1007/s10654-018-0384-x | The combination of cardiorespiratory fitness and muscle strength, and mortality risk
+2011 | 131 | article | European Journal of Applied Physiology | 10.1007/s00421-011-2112-z | High volume of endurance training impairs adaptations to 12 weeks of strength training in well-trained endurance athletes
+2024 | 117 | review | British Journal of Sports Medicine | 10.1136/bjsports-2024-108748 | Cardiorespiratory fitness, body mass index and mortality: a systematic review and meta-analysis
+2020 | 110 | article | European Heart Journal - Quality of Care and Clinical Outcomes | 10.1093/ehjqcco/qcaa015 | Association of post-diagnosis cardiorespiratory fitness with cause-specific mortality in cancer
+2009 | 110 | article | European Journal of Cancer | 10.1016/j.ejca.2009.07.013 | Cardiorespiratory fitness, lifestyle factors and cancer risk and mortality in Finnish men
+2021 | 108 | review | Experimental Physiology | 10.1113/ep089565 | Biological and methodological factors affecting response variability to endurance training and the influence of exercise intensity prescription
+2011 | 106 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0b013e31822cf717 | Cardiorespiratory Fitness as a Predictor of Dementia Mortality in Men and Women
+2023 | 103 | review | Heliyon | 10.1016/j.heliyon.2023.e16663 | VO2max (VO2peak) in elite athletes under high-intensity interval training: A meta-analysis
+2023 | 100 | review | International Journal of Environmental Research and Public Health | 10.3390/ijerph20053782 | Does Lactate-Guided Threshold Interval Training within a High-Volume Low-Intensity Approach Represent the “Next Step” in the Evolution of Distance Run
+2021 | 99 | review | Journal of Sports Sciences | 10.1080/02640414.2021.1912453 | Interval training versus moderate-intensity continuous training for cardiorespiratory fitness improvements in middle-aged and older adults: a systemat
+2021 | 91 | article | Scandinavian Journal of Medicine and Science in Sports | 10.1111/sms.14101 | Effects of 16 weeks of pyramidal and polarized training intensity distributions in well‐trained endurance runners
+2015 | 90 | article | Schizophrenia Research | 10.1016/j.schres.2015.01.005 | Effects of endurance training on brain structures in chronic schizophrenia patients and healthy controls
+2019 | 89 | article | Frontiers in Physiology | 10.3389/fphys.2019.00707 | The Polarization-Index: A Simple Calculation to Distinguish Polarized From Non-polarized Training Intensity Distributions
+2016 | 89 | article | Applied Physiology, Nutrition, and Metabolism | 10.1139/apnm-2016-0479 | Modified sprint interval training protocols. Part II. Psychological responses
+2010 | 87 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0b013e3181c47b65 | Influence of Cardiorespiratory Fitness on Lung Cancer Mortality
+2020 | 86 | article | Jurnal Kepelatihan Olahraga | 10.17509/jko-upi.v12i1.24008 | Pengaruh Metode Latihan High-Intensity Interval Training (Tabata) terhadap Peningkatan Vo2Max Pelari Jarak Jauh
+2021 | 85 | review | Annals of Physical and Rehabilitation Medicine | 10.1016/j.rehab.2021.101586 | Effect of high-intensity interval training protocols on VO2max and HbA1c level in people with type 2 diabetes: A systematic review and meta-analysis
+2018 | 82 | review | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000002618 | Polarized vs. Threshold Training Intensity Distribution on Endurance Sport Performance: A Systematic Review and Meta-Analysis of Randomized Controlled
+2017 | 82 | article | Scandinavian Journal of Medicine and Science in Sports | 10.1111/sms.12854 | Endurance capacity and neuromuscular fatigue following high‐ vs moderate‐intensity endurance training: A randomized trial
+2010 | 82 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0b013e3181df12bf | Cardiorespiratory Fitness, Adiposity, and All-Cause Mortality in Women
+2019 | 80 | article | Biomédica | 10.7705/biomedica.4451 | Effects of high-intensity interval training compared to moderate-intensity continuous training on maximal oxygen consumption and blood pressure in hea
+2017 | 77 | article | Journal of Human Kinetics | 10.1515/hukin-2017-0031 | IL-6, Antioxidant Capacity and Muscle Damage Markers Following High-Intensity Interval Training Protocols
+2010 | 76 | article | Experimental Physiology | 10.1113/expphysiol.2009.051029 | A hypoxia complement differentiates the muscle response to endurance exercise
+2013 | 75 | article | Hormone and Metabolic Research | 10.1055/s-0033-1347242 | Acute Metabolic, Hormonal, and Psychological Responses to Different Endurance Training Protocols
+2009 | 75 | article | American Journal of Hypertension | 10.1038/ajh.2009.122 | The Joint Effects of Cardiorespiratory Fitness and Adiposity on Mortality Risk in Men With Hypertension
+2022 | 74 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000002871 | Polarized Training Is Optimal for Endurance Athletes
+2015 | 74 | article | PLoS ONE | 10.1371/journal.pone.0135319 | Health-Related Physical Fitness in Healthy Untrained Men: Effects on VO2max, Jump Performance and Flexibility of Soccer and Moderate-Intensity Continu
+2021 | 73 | article | European Journal of Applied Physiology | 10.1007/s00421-021-04676-7 | Individual cardiovascular responsiveness to work-matched exercise within the moderate- and severe-intensity domains
+2019 | 73 | review | Sports Medicine | 10.1007/s40279-019-01185-8 | Effects of Dietary Supplements on Adaptations to Endurance Training
+2016 | 72 | article | Applied Physiology, Nutrition, and Metabolism | 10.1139/apnm-2016-0478 | Modified sprint interval training protocols. Part I. Physiological responses
+2024 | 71 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000003406 | Heavy-, Severe-, and Extreme-, but Not Moderate-Intensity Exercise Increase V̇o2max and Thresholds after 6 wk of Training
+2022 | 71 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000002869 | Polarized Training Is Not Optimal for Endurance Athletes
+2009 | 71 | article | International Journal of Epidemiology | 10.1093/ije/dyp191 | Dietary patterns and the risk of mortality: impact of cardiorespiratory fitness
+2015 | 68 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000001197 | Current Scientific Evidence for a Polarized Cardiovascular Endurance Training Model
+2020 | 65 | article | International Journal of Environmental Research and Public Health | 10.3390/ijerph17051805 | High-Intensity Interval Circuit Training Versus Moderate-Intensity Continuous Training on Cardiorespiratory Fitness in Middle-Aged and Older Women: A 
+2018 | 63 | article | Perceptual and Motor Skills | 10.1177/0031512518754584 | Physiological, Perceptual, and Affective Responses to Six High-Intensity Interval Training Protocols
+2017 | 63 | article | Journal of science and medicine in sport | 10.1016/j.jsams.2017.01.237 | The near-infrared spectroscopy-derived deoxygenated haemoglobin breaking-point is a repeatable measure that demarcates exercise intensity domains
+2012 | 63 | article | Applied Physiology, Nutrition, and Metabolism | 10.1139/h11-155 | Energy expenditure and dietary intake during high-volume and low-volume training periods among male endurance athletes
+2020 | 62 | article | Pflügers Archiv - European Journal of Physiology | 10.1007/s00424-020-02437-7 | Bioenergetics of the VO2 slow component between exercise intensity domains
+2012 | 57 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0b013e31826524be | Cardiorespiratory Fitness, LDL Cholesterol, and CHD Mortality in Men
+2023 | 56 | review | Frontiers in Sports and Active Living | 10.3389/fspor.2023.1258585 | The proportional distribution of training by elite endurance athletes at different intensities during different phases of the season
+2022 | 55 | review | Medicine | 10.1097/md.0000000000032246 | Effects of high-intensity interval training versus moderate-intensity continuous training on blood pressure in patients with hypertension: A meta-anal
+2020 | 53 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000002289 | Cardiorespiratory Fitness Normalized to Fat-Free Mass and Mortality Risk
+2019 | 50 | article | International Journal of Environmental Research and Public Health | 10.3390/ijerph16122088 | Personalized Moderate-Intensity Exercise Training Combined with High-Intensity Interval Training Enhances Training Responsiveness
+2018 | 50 | article | BioResearch open access | 10.1089/biores.2018.0032 | The Impact of Different High-Intensity Interval Training Protocols on Body Composition and Physical Fitness in Healthy Young Adult Females
+2017 | 50 | article | Journal of Human Sport and Exercise | 10.14198/jhse.2017.124.05 | Effects of a high-intensity interval training protocol based on functional exercises on performance and body composition in handball female players
+2020 | 49 | article | Frontiers in Endocrinology | 10.3389/fendo.2020.00097 | Exercise Training in Obese Rats Does Not Induce Browning at Thermoneutrality and Induces a Muscle-Like Signature in Brown Adipose Tissue
+2017 | 49 | article | Jurnal Keolahragaan | 10.21831/jk.v5i2.14875 | Korelasi perubahan nilai VO2max, eritrosit, hemoglobin dan hematokrit setelah latihan high intensity interval training
+2017 | 49 | article | Preventive Medicine | 10.1016/j.ypmed.2017.04.014 | Cardiorespiratory fitness, physical activity and cancer mortality in men
+2022 | 48 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000002968 | Individualized Endurance Training Based on Recovery and Training Status in Recreational Runners
+2019 | 48 | review | International Journal of Sports Physiology and Performance | 10.1123/ijspp.2018-0876 | The Moderating Role of Recovery Durations in High-Intensity Interval-Training Protocols
+2018 | 48 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000002737 | Continuous Moderate-Intensity but Not High-Intensity Interval Training Improves Immune Function Biomarkers in Healthy Young Men
+2017 | 48 | article | Applied Physiology, Nutrition, and Metabolism | 10.1139/apnm-2017-0595 | Modified sprint interval training protocols: physiological and psychological responses to 4 weeks of training
+2014 | 46 | article | European Journal of Applied Physiology | 10.1007/s00421-014-2908-8 | A ‘ramp-sprint’ protocol to characterise indices of aerobic function and exercise intensity domains in a single laboratory test
+2018 | 45 | article | Frontiers in Physiology | 10.3389/fphys.2018.00251 | Influence of Endurance Training During Childhood on Total Hemoglobin Mass
+2023 | 44 | review | Sports Medicine | 10.1007/s40279-023-01815-2 | Effects of High-Intensity Interval Training Protocols on Blood Lactate Levels and Cognition in Healthy Adults: Systematic Review and Meta-Regression
+2021 | 43 | article | Sports | 10.3390/sports9030034 | Recovery from Different High-Intensity Interval Training Protocols: Comparing Well-Trained Women and Men
+2022 | 40 | article | Journal of Exercise Science & Fitness | 10.1016/j.jesf.2022.01.001 | Effects of 8-week high-intensity interval training and moderate-intensity continuous training on bone metabolism in sedentary young females
+2019 | 40 | article | International Journal of Sports Physiology and Performance | 10.1123/ijspp.2018-0722 | Perspectives and Determinants for Training-Intensity Distribution in Elite Endurance Athletes
+2018 | 40 | article | Experimental Physiology | 10.1113/ep086767 | Impact of high‐intensity interval training and moderate‐intensity continuous training on resting and postexercise cardiac troponin T concentration
+2018 | 40 | article | International Journal of Sports Physiology and Performance | 10.1123/ijspp.2018-0040 | Polarized Versus High-Intensity Multimodal Training in Recreational Runners
+2018 | 39 | article | European Journal of Applied Physiology | 10.1007/s00421-018-3910-3 | Change in VO2max and time trial performance in response to high-intensity interval training prescribed using ventilatory threshold
+2018 | 39 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000002374 | Comparison of Sprint Interval and Endurance Training in Team Sport Athletes
+2025 | 38 | article | Frontiers in Physiology | 10.3389/fphys.2025.1554222 | Effects of high-intensity interval training and moderate-intensity continuous training on mitochondrial dynamics in human skeletal muscle
+2019 | 37 | article | European Journal of Applied Physiology | 10.1007/s00421-019-04138-1 | Acute cardiopulmonary responses to strength training, high-intensity interval training and moderate-intensity continuous training
+2024 | 36 | review | European Journal of Applied Physiology | 10.1007/s00421-024-05532-0 | The effects of high-intensity interval training versus moderate-intensity continuous training on athletes’ aerobic endurance performance parameters
+2020 | 35 | article | Journal of Functional Morphology and Kinesiology | 10.3390/jfmk5020041 | The Effects of Short-Term High-Intensity Interval Training and Moderate Intensity Continuous Training on Body Fat Percentage, Abdominal Circumference,
+2021 | 34 | article | European Journal of Applied Physiology | 10.1007/s00421-021-04699-0 | Physiological and performance responses of sprint interval training and endurance training in Gaelic football players
+2022 | 32 | review | Cureus | 10.7759/cureus.30322 | Effects of Aerobic Exercise Versus High-Intensity Interval Training on V̇O2max and Blood Pressure
+2019 | 32 | article | Physiological Reports | 10.14814/phy2.14014 | Exercise tolerance through severe and extreme intensity domains
+2018 | 32 | article | Mayo Clinic Proceedings | 10.1016/j.mayocp.2017.11.020 | Change in Submaximal Cardiorespiratory Fitness and All-Cause Mortality
+2023 | 31 | article | BMJ Open Sport & Exercise Medicine | 10.1136/bmjsem-2023-001601 | Exercise intensity domains determined by heart rate at the ventilatory thresholds in patients with cardiovascular disease: new insights and comparison
+2022 | 31 | article | The Journal of Sports Medicine and Physical Fitness | 10.23736/s0022-4707.22.13589-9 | Effects of two low-volume high-intensity interval training protocols in professional soccer: sprint interval training versus small-sided games
+2018 | 30 | article | Aerospace Medicine and Human Performance | 10.3357/amhp.5217.2019 | Resisted and Endurance High Intensity Interval Training for Combat Preparedness
+2009 | 30 | article | Diabetes Research and Clinical Practice | 10.1016/j.diabres.2009.05.012 | Cardiorespiratory fitness and mortality in diabetic men with and without cardiovascular disease
+2022 | 29 | article | Bioscience Reports | 10.1042/bsr20220798 | Skeletal muscle biochemical origin of exercise intensity domains and their relation to whole-body V̇O2 kinetics
+2018 | 29 | article | COPD: Journal of Chronic Obstructive Pulmonary Disease | 10.1080/15412555.2018.1446926 | Comparison of Effects of Endurance and Strength Training Programs in Patients with COPD
+2014 | 28 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000000435 | Nonexercise Cardiorespiratory Fitness and Mortality in Older Adults
+2024 | 26 | review | Sports Medicine | 10.1007/s40279-024-02034-z | Comparison of Polarized Versus Other Types of Endurance Training Intensity Distribution on Athletes’ Endurance Performance: A Systematic Review with M
+2022 | 26 | article | Scandinavian Journal of Medicine and Science in Sports | 10.1111/sms.14257 | Effects of plyometric training on different 8‐week training intensity distributions in well‐trained endurance runners
+2022 | 23 | article | Scandinavian Journal of Medicine and Science in Sports | 10.1111/sms.14129 | Disturbance of desire‐goal motivational dynamics during different exercise intensity domains
+2020 | 23 | article | International Journal of Sports Medicine | 10.1055/a-1073-8016 | 6-week High-intensity Interval Training (HIIT) of the Lower Extremities Improves VO2max of the Upper Extremities
+2021 | 22 | article | Pflügers Archiv - European Journal of Physiology | 10.1007/s00424-021-02573-8 | Metabolic instability vs fibre recruitment contribution to the $${\dot{V}O_2}$$ slow component in different exercise intensity domains
+2018 | 22 | article | Journal of Visualized Experiments | 10.3791/57788-v | The TreadWheel: Interval Training Protocol for Gently Induced Exercise in Drosophila melanogaster
+2020 | 21 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000002425 | Modeling the Recovery of W′ in the Moderate to Heavy Exercise Intensity Domain
+2019 | 20 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000002081 | Feasibility of Two High-Intensity Interval Training Protocols in Cancer Survivors
+2023 | 18 | article | JUARA: Jurnal Olahraga | 10.33222/juara.v8i1.2813 | The Effect Of High-Intensity Interval Training And Fartlek On Vo2max Players U15 And U23 Pamoso Football School
+2021 | 18 | article | Journal of Applied Physiology | 10.1152/japplphysiol.00881.2020 | mTOR signaling-related microRNAs as cardiac hypertrophy modulators in high-volume endurance training
+2018 | 18 | article | Journal of Sports Sciences | 10.1080/02640414.2018.1527674 | Acute intraocular pressure responses to high-intensity interval-training protocols in men and women
+2024 | 17 | review | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000005033 | Effects of Polarized Training vs. Other Training Intensity Distribution Models on Physiological Variables and Endurance Performance in Different-Level
+2022 | 17 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000003031 | Effects of a 6-wk Sprint Interval Training Protocol at Different Altitudes on Circulating Extracellular Vesicles
+2023 | 16 | article | Jurnal Penelitian Inovatif | 10.54082/jupin.127 | Literature Review: Perbandingan High Intensity Interval Training (HIIT) dengan Circuit Training Terhadap Peningkatan Vo2max pada Atlet Bulutangkis
+2019 | 16 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000003308 | Energy Metabolism in Continuous, High-Intensity, and Sprint Interval Training Protocols With Matched Mean Intensity
+2017 | 16 | article | Applied Physiology, Nutrition, and Metabolism | 10.1139/apnm-2017-0198 | Effect of acute nitrate ingestion on V̇O2 response at different exercise intensity domains
+2023 | 15 | article | Journal of Sports Sciences | 10.1080/02640414.2024.2316504 | Different categories of VO 2 kinetics in the ‘extreme’ exercise intensity domain
+2022 | 15 | article | Gelora: Jurnal Pendidikan Olahraga dan Kesehatan IKIP Mataram | 10.33394/gjpok.v8i2.4921 | PENGARUH LATIHAN HIGH INTENSITY INTERVAL TRAINING (HIIT) TERHADAP PENINGKATAN VO2MAX ATLET
+2022 | 14 | article | International Journal of Environmental Research and Public Health | 10.3390/ijerph192214954 | Acute Effects of Sprint Interval Training and Chronic Effects of Polarized Training (Sprint Interval Training, High Intensity Interval Training, and E
+2020 | 14 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000003619 | Predicting Changes in Maximal Oxygen Uptake in Response to Polarized Training (Sprint Interval Training, High-Intensity Interval Training, and Enduran
+2023 | 13 | review | International Journal of Sports Medicine | 10.1055/a-2044-8952 | Moderate to Vigorous-intensity Continuous Training versus Highintensity Interval Training for Improving VO2max in Women: A Systematic Review and Meta-
+2024 | 13 | article | Journal of Men's Health | 10.22514/jomh.2024.064 | Effects of different rest intervals in high intensity interval training programs on VO2max, body composition, and isokinetic strength and power
+2024 | 12 | article | Journal of Applied Physiology | 10.1152/japplphysiol.00429.2023 | No sex differences in oxygen uptake or extraction kinetics in the moderate or heavy exercise intensity domains
+2022 | 12 | article | Journal of Visualized Experiments | 10.3791/63708 | A Real-World High-Intensity Interval Training Protocol for Cardiorespiratory Fitness Improvement
+2024 | 11 | review | Sports | 10.3390/sports12120326 | The Effect of Polarized Training Intensity Distribution on Maximal Oxygen Uptake and Work Economy Among Endurance Athletes: A Systematic Review
+2025 | 11 | review | Sports Medicine | 10.1007/s40279-025-02261-y | Much Ado About Zone 2: A Narrative Review Assessing the Efficacy of Zone 2 Training for Improving Mitochondrial Capacity and Cardiorespiratory Fitness
+2023 | 11 | article | JOSSAE (Journal of Sport Science and Education) | 10.26740/jossae.v7n2.p127-135 | The Effect of the High-Intensity Interval Training Program in Increasing VO²max Capacity and Heart Rate Recovery
+2022 | 11 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000002924 | Polarized Training Is Not Optimal for Endurance Athletes: Response to Foster and Colleagues
+2021 | 11 | article | Journal of Sports Medicine | 10.1155/2021/5554597 | Effects of High-Intensity Interval Training Protocols on Liver Enzymes and Wellness in Women
+2017 | 11 | article | Obesity | 10.1002/oby.22009 | Cardiorespiratory Fitness, Adiposity, and Cancer Mortality in Men
+2022 | 10 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0000000000002923 | Polarized Training Is Optimal for Endurance Athletes: Response to Burnley, Bearden, and Jones
+2023 | 10 | article | Protein & Cell | 10.1093/procel/pwad041 | Aging-induced YTHDF aggregates impair mitochondrial function by trapping mitochondrial RNAs and suppressing their expression in the brain
+2021 | 10 | article | Physical Education of Students | 10.15561/20755279.2021.0305 | The effect of 8 weeks moderate-intensity continuous training on central hemodynamics and VO2max in non-athlete male
+2020 | 10 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000003282 | Comparison of the Affective Responses to Continuous Training and High-Intensity Interval Training Protocols: Application of the Dual-Mode Model
+2021 | 9 | article | Indian Journal of Forensic Medicine & Toxicology | 10.37506/ijfmt.v15i3.15715 | Comparison of High-Intensity Interval Training and Moderate-Intensity Continuous Training on VO2max and Response Reaction Time in Basketball Referees
+2021 | 8 | article | Applied Physiology, Nutrition, and Metabolism | 10.1139/apnm-2020-1053 | Load-matched acute and chronic exercise induce changes in mitochondrial biogenesis and metabolic markers
+2014 | 8 | article | Journal of Womenʼs Health Physical Therapy | 10.1097/jwh.0000000000000017 | Testing Tabata High-Intensity Interval Training Protocol in Hispanic Obese Women
+2025 | 7 | article | Sports | 10.3390/sports13080245 | Physiological Demands Across Exercise Intensity Domains in Rowing: Implications of Weight Category and Sex Differences
+2023 | 7 | article | The Journal of Sports Medicine and Physical Fitness | 10.23736/s0022-4707.23.15277-7 | Effects of a training intervention tailored to the menstrual cycle on endurance performance and hemodynamics
+2022 | 7 | article | Journal of Visualized Experiments | 10.3791/63328 | Accumulated High-intensity Interval Training Protocol: A New Approach to Study Health Markers in Wistar Rats
+2019 | 7 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000002884 | Demarcating Exercise Intensity Domains in Freestyle Swimming: Is There an Alternative to Incremental Step Test and Beats Below HRmax Method?
+2024 | 6 | article | European Journal of Applied Physiology | 10.1007/s00421-024-05545-9 | Polarized running training adapted to versus contrary to the menstrual cycle phases has similar effects on endurance performance and cardiovascular pa
+2025 | 5 | article | Pedagogy of Physical Culture and Sports | 10.15561/26649837.2025.0206 | Efficiency of high-intensity interval training on VO2max vital capacity and body composition in male swimmers
+2025 | 5 | article | Metabolites | 10.3390/metabo15010017 | The Metabolome Characteristics of Aerobic Endurance Development in Adolescent Male Rowers Using Polarized and Threshold Model: An Original Research
+2024 | 5 | article | Revista Brasileira de Medicina do Esporte | 10.1590/1517-8692202430012021_0311i | CRITICAL SPEED, THRESHOLDS FOR VO2MAX AND BOUNDARIES OF THE SEVERE EXERCISE INTENSITY DOMAIN
+2022 | 5 | review | Revista de Investigación e Innovación en Ciencias de la Salud | 10.46634/riics.136 | Training intensity distribution on running time in amateur endurance runners: a scoping review
+2019 | 5 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000003280 | Acute Demands and Recovery From Common Interval Training Protocols
+2025 | 4 | article | Champions: Education Journal of Sport, Health, and Recreation | 10.59923/champions.v3i2.444 | The Influence of High Intensity Interval Training (HIIT) on VO2Max Endurance in Extracurricular Basketball Participant at SMA
+2025 | 4 | article | Journal of Physiology and Biochemistry | 10.1007/s13105-025-01079-6 | Polarized or threshold training: is there a superior training intensity distribution to improve V̇O2max, endurance capacity and mitochondrial function
+2025 | 4 | article | Journal of Transport & Health | 10.1016/j.jth.2025.102064 | Characterizing intensity of E-biking in the context of the exercise intensity domains framework
+2022 | 4 | article | Journal of Physical Education and Sport | 10.7752/jpes.2022.01027 | Effect of high-intensity interval training vs. moderate-intensity continuous training in young trained cyclists
+2024 | 3 | article | JMIR Formative Research | 10.2196/64437 | Mitochondrial Fitness Science Communication for Aging Adults: Prospective Formative Pilot Study
+2019 | 3 | article | The Journal of Physiology | 10.1113/jp278528 | Exercise – not as hot as you think
+2014 | 3 | article | World Journal of Cardiovascular Diseases | 10.4236/wjcd.2014.410059 | Health Promotion in Cardiac Rehabilitation Patients through the Use of a High-Intensity Interval Training Protocol
+2026 | 2 | article | Frontiers in Physiology | 10.3389/fphys.2026.1832895 | Acute hemodynamic responses to high intensity interval training, moderate intensity continuous training, and vigorous intensity continuous training in
+2025 | 2 | article | Sports Biomechanics | 10.1080/14763141.2025.2513474 | Thoracoabdominal breathing pattern across exercise intensity domains: performance level insights in cyclists
+2012 | 2 | article | International Journal of Sports Medicine | 10.1055/s-0032-1321904 | Oxygen Uptake Kinetics as a Determinant of Exercise Intensity Domains
+2022 | 2 | article | PeerJ | 10.7717/peerj.13199 | Determination of exercise intensity domains during upright versus supine cycling: a methodological study
+2025 | 1 | article | Retos | 10.47197/retos.v73.113264 | The impact of high-intensity interval training on VO2max of futsal student-athletes
+2026 | 1 | article | ACTIVE: Journal of Physical Education, Sport, Health and Recreation | 10.15294/active.v15i2.48805 | Effect of High-Intensity Interval Training (HIIT) on Increasing VO2max in Pemalang Futsal Athletes
+2025 | 1 | article | RCMOS - Revista Científica Multidisciplinar O Saber | 10.51473/rcmos.v1i2.2025.1690 | Treinamento intervalado de alta intensidade (HIIT) vs. Treinamento Contínuo de Intensidade Moderada (MICT) na Otimização da Capacidade Cardiorrespirat
+2022 | 1 | article | Physiologia | 10.3390/physiologia3010001 | Assessing Asymmetry in Exercise Intensity Domains between Lower Limbs in Persons with Multiple Sclerosis: A Pilot Study
+2026 | 1 | article | PLoS ONE | 10.1371/journal.pone.0344711 | Gait adaptations on a treadmill in the moderate exercise intensity domain – Comparison between older adults with and without a history of falls
+2025 | 1 | article | Journal of Functional Morphology and Kinesiology | 10.3390/jfmk10030340 | Effects of a Moderate-Intensity Interval Training Protocol on University Students’ Body Composition: A Pilot Study
+2010 | 1 | article | 法政大学スポーツ健康学研究 | 10.15002/00007229 | Kinetics of cerebral blood flow in the moderate and heavy exercise intensity domains estimated using the transcranial Doppler method
+2026 | 0 | article | COMPETITOR: Jurnal Pendidikan Kepelatihan Olahraga | 10.67322/cpjok.v18i3.1256 | VO₂max Responses to Shuttle-Run High-Intensity Interval Training in School Futsal Players
+2025 | 0 | article | Jurnal Ilmu dan Teknologi Kesehatan | 10.33666/jitk.v16i2.681 | The Impact of High-Intensity Interval Training (HIIT) on VO₂Max Improvement in Futsal Athletes
+2026 | 0 | article | Jurnal Master Penjas & Olahraga | 10.37742/jmpo.v7i1.201 | The Effect of High-Intensity Interval Training on Cardiovascular Endurance (VO₂max) in Badminton Athletes at Mahmuda Club, Padang
+2026 | 0 | article | International Journal of Advanced Multidisciplinary Application | 10.5281/zenodo.19484288 | High-Intensity Interval Training vs. Moderate Continuous Exercise — Effects on VO₂max, Lactate Threshold, Heart Rate Variability, and Body Composition
+2021 | 0 | article | Swiss Sports & Exercise Medicine | 10.34045/sems/2021/1 | Effects of two endurance training protocols (High Intensity Interval Training = HIIT versus Polarized Training = POL) on endurance capacity, heart rat
+2010 | 0 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0000386035.58045.f3 | Characteristic Of Endurance Load Of A Successful Training Program For Chinese Top Speed Skaters
+2024 | 0 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0001054064.55954.ad | Performance Diagnostic Team Work In The Daily Life Of An U23 Canoeing Athlete
+2010 | 0 | article | Nutrition Reviews | 10.1111/j.1753-4887.2010.00349.x | 23rd Marabou Symposium: Nutrition and the Aging Brain
+2026 | 0 | article | European Journal of Sport Science | 10.1002/ejsc.70236 | Movement Dynamics of Treadmill Running Within the Different Exercise Intensity Domains in Male Runners
+2026 | 0 | article | German Journal of Sports Medicine | 10.5960/dzsm.2025.643 | Determination of the Boundary between Heavy to Severe Exercise Intensity Domain in Recreational Triathletes and Cyclists
+2026 | 0 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0001264776.47959.3c | Validity Of Rating Of Perceived Exertion To Prescribe Endurance Training Within Different Exercise Intensity Domains
+2026 | 0 | article | Zenodo (CERN European Organization for Nuclear Research) | 10.5281/zenodo.20828236 | Heart rate responses across moderate, heavy, and severe exercise intensity domains during incremental ramp exercise in healthy young males
+2025 | 0 | article | Sports & Social Psychology | 10.37420/j.ssp.2025.004 | Field based Comparison of Sprint Interval Training Protocols in Recreational Populations for Running
+2022 | 0 | article | Cardiologia Croatica | 10.15836/ccar2022.330 | High-intensity interval training protocol as a structural part of cardiac rehabilitation – advantages and limitations

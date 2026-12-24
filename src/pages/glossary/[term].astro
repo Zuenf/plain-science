@@ -1,0 +1,82 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+import { url } from '../../lib/url';
+
+export async function getStaticPaths() {
+  const terms = await getCollection('glossary');
+  return terms.map((entry) => ({ params: { term: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+
+const data = entry.data;
+const all = await getCollection('glossary');
+const landings = await getCollection('landings');
+
+const seeAlso = data.seeAlso
+  .map((id) => all.find((t) => t.id === id))
+  .filter((t): t is NonNullable<typeof t> => Boolean(t));
+
+const mentionedIn = landings.filter((l) => ((l as unknown as { body?: string }).body ?? '').includes(`id="${entry.id}"`));
+---
+
+<Base title={data.term} description={data.short}>
+  <main id="main" class="shell">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href={url('/')}>Главная</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <a href={url('/glossary/')}>Словарь</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <span>{data.term}</span>
+    </nav>
+
+    <header class="article-head">
+      <div class="kicker">Словарь</div>
+      <h1>{data.term}</h1>
+      <p class="lead">{data.short}</p>
+      {
+        (data.aka.length > 0 || data.tags.length > 0) && (
+          <div class="article-meta">
+            {data.aka.length > 0 && <span>тж. {data.aka.join(', ')}</span>}
+            {data.tags.map((t) => <span class="badge">{t}</span>)}
+          </div>
+        )
+      }
+    </header>
+
+    <div class="prose" style="padding-top:1.5rem">
+      <Content />
+
+      {
+        seeAlso.length > 0 && (
+          <section>
+            <h2>Смотри также</h2>
+            <div class="glossary-list" style="margin:0.75rem 0 0">
+              {seeAlso.map((t) => (
+                <a class="glossary-item" href={url(`/glossary/${t.id}/`)}>
+                  <strong>{t.data.term}</strong>
+                  <span>{t.data.short}</span>
+                </a>
+              ))}
+            </div>
+          </section>
+        )
+      }
+
+      {
+        mentionedIn.length > 0 && (
+          <section>
+            <h2>Где встречается</h2>
+            <ul>
+              {mentionedIn.map((l) => (
+                <li><a href={url(`/l/${l.id}/`)}>{l.data.title}</a></li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+    </div>
+  </main>
+</Base>

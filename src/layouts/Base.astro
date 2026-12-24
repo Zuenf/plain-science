@@ -1,0 +1,158 @@
+---
+import '../styles/global.css';
+import Menu from '../components/Menu.astro';
+import Search from '../components/Search.astro';
+import { getCollection } from 'astro:content';
+import { buildTree } from '../lib/nav';
+import { url } from '../lib/url';
+
+interface Theme {
+  accent?: string;
+  accent2?: string;
+  bg?: string;
+  surface?: string;
+  text?: string;
+  fontDisplay?: string;
+  fontBody?: string;
+  radius?: string;
+}
+
+interface Props {
+  title?: string;
+  description?: string;
+  theme?: Theme;
+}
+
+const {
+  title,
+  description = 'Научные статьи понятным языком: от «на пальцах» до метаданных, со ссылками на оригиналы.',
+  theme,
+} = Astro.props;
+
+const themeStyle = theme
+  ? [
+      theme.accent ? `--landing-accent:${theme.accent}` : '',
+      theme.accent2 ? `--landing-accent2:${theme.accent2}` : '',
+      theme.bg ? `--landing-bg:${theme.bg}` : '',
+      theme.surface ? `--landing-surface:${theme.surface}` : '',
+      theme.text ? `--landing-text:${theme.text}` : '',
+      theme.fontDisplay ? `--landing-font-display:${theme.fontDisplay}` : '',
+      theme.fontBody ? `--landing-font-body:${theme.fontBody}` : '',
+      theme.radius ? `--landing-radius:${theme.radius}` : '',
+    ]
+      .filter(Boolean)
+      .join(';')
+  : undefined;
+
+const landings = await getCollection('landings');
+const tree = buildTree(landings);
+
+const base = import.meta.env.BASE_URL;
+const path = Astro.url.pathname.startsWith(base)
+  ? '/' + Astro.url.pathname.slice(base.length)
+  : Astro.url.pathname;
+---
+
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title ? `${title} — Plain Science` : 'Plain Science — наука понятным языком'}</title>
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    <meta property="og:title" content={title ?? 'Plain Science'} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={title ? 'article' : 'website'} />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f6feb'/%3E%3Cpath d='M9 12h14M9 16h10M9 20h6' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <script is:inline>
+      (() => {
+        try {
+          const saved = localStorage.getItem('plain-science:theme');
+          const legacy = localStorage.getItem('easy-since:theme');
+          const theme = saved ?? legacy;
+          if (!saved && (legacy === 'light' || legacy === 'dark')) {
+            localStorage.setItem('plain-science:theme', legacy);
+          }
+          const system = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : system;
+        } catch {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+  </head>
+  <body class:list={[{ themed: Boolean(theme) }]} style={themeStyle}>
+    <a class="skip" href="#main">К содержанию</a>
+    <div class="progress" data-progress aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <button
+          class="icon-btn"
+          type="button"
+          data-drawer-open
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="portal-menu"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+        <a class="wordmark" href={url('/')}>plain<span>science</span></a>
+        <div class="header-actions">
+          <button
+            class="icon-btn theme-toggle"
+            type="button"
+            data-theme-toggle
+            aria-label="Переключить тему"
+            title="Светлая или тёмная тема"
+            aria-pressed="false"
+          >
+            <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+            </svg>
+            <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2" />
+              <path d="M12 2v2.4M12 19.6V22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M2 12h2.4M19.6 12H22M4.9 19.1l1.7-1.7M17.4 6.6l1.7-1.7" />
+            </svg>
+          </button>
+          <button class="search-trigger" type="button" data-search-open aria-label="Поиск по порталу">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" />
+            </svg>
+            <span>Поиск</span>
+            <kbd>Ctrl K</kbd>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <slot />
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div>
+          <strong>Plain Science</strong> — научные статьи понятным языком.<br />
+          Каждое утверждение — со ссылкой на источник.
+        </div>
+        <div>
+          <a href={url('/glossary/')}>Словарь</a> · <a href={url('/about/')}>О проекте</a>
+        </div>
+      </div>
+    </footer>
+
+    <div id="portal-menu">
+      <Menu tree={tree} path={path} />
+    </div>
+    <Search />
+
+    <script>
+      import '../scripts/ui';
+    </script>
+  </body>
+</html>

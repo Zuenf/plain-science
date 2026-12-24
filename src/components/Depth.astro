@@ -1,0 +1,20 @@
+---
+import { slugify } from '../lib/slug';
+
+interface Props {
+  n: 1 | 2 | 3 | 4 | 5;
+  title: string;
+  label?: string;
+}
+
+const { n, title } = Astro.props;
+const anchor = `d${n}-${slugify(title)}`;
+---
+
+<section class:list={['depth', `depth--${n}`]} data-depth={n}>
+  <h2 id={anchor} class="depth__title">
+    <span class="depth__num" aria-hidden="true">{n}</span>
+    <span class="depth__text">{title}</span>
+  </h2>
+  <slot />
+</section>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 592" width="640" height="592" role="img" aria-labelledby="t d">
+  <title id="t">Три опоры выносливости и четвёртое измерение — устойчивость</title>
+  <desc id="d">Схема: результат в выносливости определяется тремя опорами — двигателем (VO2max), лактатным порогом и экономичностью; по ходу длинной работы они проседают, и устойчивость к этому падению становится четвёртым измерением. Внизу — что прибавляет тренировка и факт о приросте VO2max от интервалов и ровной работы.</desc>
+  <defs>
+    <style>
+      .t { font-family: ui-sans-serif, system-ui, 'Segoe UI', Arial, sans-serif; }
+      .title { font-size: 25px; font-weight: 700; fill: #111827; letter-spacing: -0.01em; }
+      .kick { font-size: 13px; font-weight: 700; fill: #1D4ED8; letter-spacing: 0.08em; }
+      .h { font-size: 18px; font-weight: 700; fill: #111827; }
+      .c { font-size: 14.5px; fill: #4B5563; }
+      .s { font-size: 13.5px; fill: #6B7280; }
+      .eq { font-size: 15.5px; font-weight: 600; fill: #1E3A8A; }
+      .f { font-size: 14.5px; fill: #4B5563; }
+      .fb { font-size: 14.5px; font-weight: 700; fill: #0D9488; }
+      .chip { font-size: 14.5px; font-weight: 600; fill: #1E3A8A; }
+    </style>
+  </defs>
+
+  <rect width="640" height="592" fill="#FFFFFF"/>
+  <text x="32" y="44" class="t title">Почему ты устаёшь и что даёт выносливость</text>
+
+  <!-- Три опоры -->
+  <rect x="32" y="64" width="576" height="208" rx="18" fill="#EEF4FF"/>
+  <text x="52" y="94" class="t kick">ТРИ ОПОРЫ</text>
+
+  <rect x="48" y="108" width="176" height="144" rx="14" fill="#FFFFFF"/>
+  <circle cx="72" cy="136" r="14" fill="#1D4ED8"/>
+  <text x="72" y="142" text-anchor="middle" class="t" font-size="14.5" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="94" y="142" class="t h">Двигатель</text>
+  <text x="64" y="176" class="t c">VO2max: сколько</text>
+  <text x="64" y="200" class="t c">кислорода организм</text>
+  <text x="64" y="224" class="t c">может использовать.</text>
+
+  <rect x="236" y="108" width="176" height="144" rx="14" fill="#FFFFFF"/>
+  <circle cx="260" cy="136" r="14" fill="#1D4ED8"/>
+  <text x="260" y="142" text-anchor="middle" class="t" font-size="14.5" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="282" y="142" class="t h">Порог</text>
+  <text x="252" y="176" class="t c">Какая доля VO2max</text>
+  <text x="252" y="200" class="t c">доступна долго —</text>
+  <text x="252" y="224" class="t c">лактатный порог.</text>
+
+  <rect x="424" y="108" width="176" height="144" rx="14" fill="#FFFFFF"/>
+  <circle cx="448" cy="136" r="14" fill="#1D4ED8"/>
+  <text x="448" y="142" text-anchor="middle" class="t" font-size="14.5" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="470" y="142" class="t h">Экономичность</text>
+  <text x="440" y="176" class="t c">Сколько кислорода</text>
+  <text x="440" y="200" class="t c">стоит каждый метр</text>
+  <text x="440" y="224" class="t c">или каждый ватт.</text>
+
+  <!-- Уравнение -->
+  <rect x="32" y="288" width="576" height="44" rx="12" fill="#E0E9FF"/>
+  <text x="320" y="316" text-anchor="middle" class="t eq">Результат = двигатель × доля на пороге × экономичность</text>
+
+  <!-- Четвёртое измерение -->
+  <rect x="32" y="348" width="576" height="106" rx="16" fill="#E7FBF8"/>
+  <circle cx="60" cy="378" r="13" fill="#0D9488"/>
+  <text x="60" y="383" text-anchor="middle" class="t" font-size="14.5" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="82" y="384" class="t h">Четвёртое измерение: устойчивость</text>
+  <text x="48" y="412" class="t c">Опоры проседают по ходу работы: критическая мощность падает</text>
+  <text x="48" y="436" class="t c">в среднем на 10% за 2 часа — у разных людей от &lt;1% до ~32%.</text>
+
+  <!-- Что прибавляет тренировка -->
+  <text x="32" y="486" class="t s">Что прибавляет тренировка:</text>
+  <rect x="32" y="498" width="180" height="38" rx="10" fill="#F3F6FF" stroke="#C7D2FE"/>
+  <text x="122" y="522" text-anchor="middle" class="t chip">митохондрии</text>
+  <rect x="228" y="498" width="180" height="38" rx="10" fill="#F3F6FF" stroke="#C7D2FE"/>
+  <text x="318" y="522" text-anchor="middle" class="t chip">капилляры</text>
+  <rect x="424" y="498" width="184" height="38" rx="10" fill="#F3F6FF" stroke="#C7D2FE"/>
+  <text x="516" y="522" text-anchor="middle" class="t chip">волокна I типа</text>
+
+  <!-- Сноска -->
+  <line x1="32" y1="550" x2="608" y2="550" stroke="#DCE5F5" stroke-width="1.5"/>
+  <text x="32" y="576" class="t f"><tspan class="fb">Факт:</tspan> интервалы дали +5,5 мл/кг/мин к VO2max, ровная работа — +4,9 (Milanović et al., 2015).</text>
+</svg>

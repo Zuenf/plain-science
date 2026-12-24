@@ -1,0 +1,4047 @@
+{
+  "slug": "moshchnost",
+  "title": "Двигаться мощнее",
+  "queries": [
+    "plyometric training meta-analysis",
+    "power training older adults",
+    "rate of force development",
+    "jump training vertical jump",
+    "ballistic training power",
+    "explosive strength training",
+    "velocity loss threshold power",
+    "post-activation performance enhancement"
+  ],
+  "total": 193,
+  "picked": [
+    {
+      "id": "https://openalex.org/W1599995533",
+      "doi": "10.2165/11538500-000000000-00000",
+      "title": "Developing Maximal Neuromuscular Power: Part 2 – Training Considerations for Improving Maximal Power Production",
+      "year": 2011,
+      "cites": 1215,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Prue Cormie",
+        "Michael R. McGuigan",
+        "Robert Usher Newton"
+      ],
+      "score": 434,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2310600162",
+      "doi": "10.1123/ijspp.2015-0638",
+      "title": "Interpreting Power-Force-Velocity Profiles for Individualized and Specific Training",
+      "year": 2015,
+      "cites": 756,
+      "type": "article",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Jean-Benoît Morin",
+        "Pierre Samozino"
+      ],
+      "score": 326,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2004107350",
+      "doi": "10.1519/jsc.0b013e318196b7c6",
+      "title": "Determining Variables of Plyometric Training for Improving Vertical Jump Height Performance: A Meta-Analysis",
+      "year": 2009,
+      "cites": 578,
+      "type": "review",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Eduardo Saéz-Saez de Villarreal",
+        "Eleftherios Kellis",
+        "William J. Kraemer",
+        "Míkel Izquierdo"
+      ],
+      "score": 257,
+      "queries": [
+        "plyometric training meta-analysis",
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3108262350",
+      "doi": "10.1016/j.jshs.2020.12.005",
+      "title": "The effects of plyometric jump training on physical fitness attributes in basketball players: A meta-analysis",
+      "year": 2020,
+      "cites": 318,
+      "type": "review",
+      "venue": "Journal of Sport and Health Science",
+      "authors": [
+        "Rodrigo Ramírez‐Campillo",
+        "Antônio García‐Hermoso",
+        "Jason Moran",
+        "Hélmi Chaabène",
+        "Yassine Negra",
+        "Aaron Terrence Scanlan"
+      ],
+      "score": 250,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2529051963",
+      "doi": "10.1007/s40279-016-0634-6",
+      "title": "Effect of Plyometric Training on Vertical Jump Performance in Female Athletes: A Systematic Review and Meta-Analysis",
+      "year": 2016,
+      "cites": 386,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Emilija Stojanović",
+        "Vladimir Ristić",
+        "Daniel Travis McMaster",
+        "Zoran Milanović"
+      ],
+      "score": 237,
+      "queries": [
+        "plyometric training meta-analysis",
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2017241141",
+      "doi": "10.1016/j.jsams.2009.08.005",
+      "title": "Does plyometric training improve strength performance? A meta-analysis",
+      "year": 2009,
+      "cites": 530,
+      "type": "review",
+      "venue": "Journal of science and medicine in sport",
+      "authors": [
+        "Eduardo Saéz-Saez de Villarreal",
+        "Bernardo Requena",
+        "Robert Usher Newton"
+      ],
+      "score": 235,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2086011360",
+      "doi": "10.1519/jsc.0b013e318220fd03",
+      "title": "The Effects of Plyometric Training on Sprint Performance: A Meta-Analysis",
+      "year": 2012,
+      "cites": 439,
+      "type": "review",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Eduardo Sáez de Villarreal",
+        "Bernardo Requena",
+        "John Barry Cronin"
+      ],
+      "score": 221,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2079177677",
+      "doi": "10.1249/mss.0b013e3181d2013a",
+      "title": "Adaptations in Athletic Performance after Ballistic Power versus Strength Training",
+      "year": 2010,
+      "cites": 641,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Prue Cormie",
+        "Michael R. McGuigan",
+        "Robert Usher Newton"
+      ],
+      "score": 220,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2346919692",
+      "doi": "10.1123/ijspp.2015-0694",
+      "title": "The Effects of Plyometric Training on Change-of-Direction Ability: A Meta-Analysis",
+      "year": 2016,
+      "cites": 352,
+      "type": "review",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Abbas Asadi",
+        "Hamid Arazi",
+        "Warren B. Young",
+        "Eduardo Sáez de Villarreal"
+      ],
+      "score": 216,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4220964633",
+      "doi": "10.1186/s40798-022-00431-0",
+      "title": "Effects of Plyometric Training on Lower Body Muscle Architecture, Tendon Structure, Stiffness and Physical Performance: A Systematic Review and Meta-analysis",
+      "year": 2022,
+      "cites": 206,
+      "type": "review",
+      "venue": "Sports Medicine - Open",
+      "authors": [
+        "María Ramírez-delaCruz",
+        "Alfredo Bravo‐Sànchez",
+        "Paula Esteban García",
+        "José Fernando Jiménez Díaz",
+        "Javier Abián‐Vicén"
+      ],
+      "score": 188,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4363646669",
+      "doi": "10.1186/s40798-023-00568-6",
+      "title": "Plyometric-Jump Training Effects on Physical Fitness and Sport-Specific Performance According to Maturity: A Systematic Review with Meta-analysis",
+      "year": 2023,
+      "cites": 181,
+      "type": "review",
+      "venue": "Sports Medicine - Open",
+      "authors": [
+        "Rodrigo Ramírez‐Campillo",
+        "Andrew Sortwell",
+        "Jason Moran",
+        "José Roberto Afonso",
+        "Filipe Manuel Clemente",
+        "Rhodri S. Lloyd"
+      ],
+      "score": 180,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3026533790",
+      "doi": "10.25932/publishup-52589",
+      "title": "Effects of plyometric jump training on vertical jump height of volleyball players: a systematic review with meta-analysis of randomized-controlled trial",
+      "year": 2021,
+      "cites": 179,
+      "type": "review",
+      "venue": "PubMed Central",
+      "authors": [
+        "Rodrigo Ramírez‐Campillo",
+        "David Cristobal Andrade",
+        "Pantelis Theodoros Nikolaidis",
+        "Jason Moran",
+        "Filipe Manuel Clemente",
+        "Hélmi Chaabène"
+      ],
+      "score": 166,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2015360746",
+      "doi": "10.1519/jsc.0b013e3181bf0223",
+      "title": "Improving Repeated Sprint Ability in Young Elite Soccer Players: Repeated Shuttle Sprints Vs. Explosive Strength Training",
+      "year": 2010,
+      "cites": 472,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Martin Buchheit",
+        "Alberto Méndez-Villanueva",
+        "Gregory Delhomel",
+        "Matt Brughelli",
+        "Saïd Ahmaïdi"
+      ],
+      "score": 162,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1996066247",
+      "doi": "10.1519/jsc.0b013e3181be305c",
+      "title": "The Role of Rate of Force Development on Vertical Jump Performance",
+      "year": 2010,
+      "cites": 470,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Christopher P McLellan",
+        "Dale Ingham Lovell",
+        "G. C. Gass"
+      ],
+      "score": 161,
+      "queries": [
+        "rate of force development"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3081712174",
+      "doi": "10.1007/s40279-020-01337-1",
+      "title": "Effects of Plyometric Jump Training on Jump and Sprint Performance in Young Male Soccer Players: A Systematic Review and Meta-analysis",
+      "year": 2020,
+      "cites": 202,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Rodrigo Ramírez‐Campillo",
+        "Daniel Castillo",
+        "Javier Raya González",
+        "Jason Moran",
+        "Eduardo Sáez de Villarreal",
+        "Rhodri S. Lloyd"
+      ],
+      "score": 159,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1999552857",
+      "doi": "10.1007/s40279-014-0145-2",
+      "title": "A Brief Review of Strength and Ballistic Assessment Methodologies in Sport",
+      "year": 2014,
+      "cites": 378,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Daniel Travis McMaster",
+        "Nicholas Gill",
+        "John Barry Cronin",
+        "Michael R. McGuigan"
+      ],
+      "score": 155,
+      "queries": [
+        "ballistic training power"
+      ]
+    }
+  ],
+  "all": [
+    {
+      "id": "https://openalex.org/W1599995533",
+      "doi": "10.2165/11538500-000000000-00000",
+      "title": "Developing Maximal Neuromuscular Power: Part 2 – Training Considerations for Improving Maximal Power Production",
+      "year": 2011,
+      "cites": 1215,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Prue Cormie",
+        "Michael R. McGuigan",
+        "Robert Usher Newton"
+      ],
+      "score": 434,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2310600162",
+      "doi": "10.1123/ijspp.2015-0638",
+      "title": "Interpreting Power-Force-Velocity Profiles for Individualized and Specific Training",
+      "year": 2015,
+      "cites": 756,
+      "type": "article",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Jean-Benoît Morin",
+        "Pierre Samozino"
+      ],
+      "score": 326,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2004107350",
+      "doi": "10.1519/jsc.0b013e318196b7c6",
+      "title": "Determining Variables of Plyometric Training for Improving Vertical Jump Height Performance: A Meta-Analysis",
+      "year": 2009,
+      "cites": 578,
+      "type": "review",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Eduardo Saéz-Saez de Villarreal",
+        "Eleftherios Kellis",
+        "William J. Kraemer",
+        "Míkel Izquierdo"
+      ],
+      "score": 257,
+      "queries": [
+        "plyometric training meta-analysis",
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3108262350",
+      "doi": "10.1016/j.jshs.2020.12.005",
+      "title": "The effects of plyometric jump training on physical fitness attributes in basketball players: A meta-analysis",
+      "year": 2020,
+      "cites": 318,
+      "type": "review",
+      "venue": "Journal of Sport and Health Science",
+      "authors": [
+        "Rodrigo Ramírez‐Campillo",
+        "Antônio García‐Hermoso",
+        "Jason Moran",
+        "Hélmi Chaabène",
+        "Yassine Negra",
+        "Aaron Terrence Scanlan"
+      ],
+      "score": 250,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2529051963",
+      "doi": "10.1007/s40279-016-0634-6",
+      "title": "Effect of Plyometric Training on Vertical Jump Performance in Female Athletes: A Systematic Review and Meta-Analysis",
+      "year": 2016,
+      "cites": 386,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Emilija Stojanović",
+        "Vladimir Ristić",
+        "Daniel Travis McMaster",
+        "Zoran Milanović"
+      ],
+      "score": 237,
+      "queries": [
+        "plyometric training meta-analysis",
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2017241141",
+      "doi": "10.1016/j.jsams.2009.08.005",
+      "title": "Does plyometric training improve strength performance? A meta-analysis",
+      "year": 2009,
+      "cites": 530,
+      "type": "review",
+      "venue": "Journal of science and medicine in sport",
+      "authors": [
+        "Eduardo Saéz-Saez de Villarreal",
+        "Bernardo Requena",
+        "Robert Usher Newton"
+      ],
+      "score": 235,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2086011360",
+      "doi": "10.1519/jsc.0b013e318220fd03",
+      "title": "The Effects of Plyometric Training on Sprint Performance: A Meta-Analysis",
+      "year": 2012,
+      "cites": 439,
+      "type": "review",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Eduardo Sáez de Villarreal",
+        "Bernardo Requena",
+        "John Barry Cronin"
+      ],
+      "score": 221,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2079177677",
+      "doi": "10.1249/mss.0b013e3181d2013a",
+      "title": "Adaptations in Athletic Performance after Ballistic Power versus Strength Training",
+      "year": 2010,
+      "cites": 641,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Prue Cormie",
+        "Michael R. McGuigan",
+        "Robert Usher Newton"
+      ],
+      "score": 220,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2346919692",
+      "doi": "10.1123/ijspp.2015-0694",
+      "title": "The Effects of Plyometric Training on Change-of-Direction Ability: A Meta-Analysis",
+      "year": 2016,
+      "cites": 352,
+      "type": "review",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Abbas Asadi",
+        "Hamid Arazi",
+        "Warren B. Young",
+        "Eduardo Sáez de Villarreal"
+      ],
+      "score": 216,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4220964633",
+      "doi": "10.1186/s40798-022-00431-0",
+      "title": "Effects of Plyometric Training on Lower Body Muscle Architecture, Tendon Structure, Stiffness and Physical Performance: A Systematic Review and Meta-analysis",
+      "year": 2022,
+      "cites": 206,
+      "type": "review",
+      "venue": "Sports Medicine - Open",
+      "authors": [
+        "María Ramírez-delaCruz",
+        "Alfredo Bravo‐Sànchez",
+        "Paula Esteban García",
+        "José Fernando Jiménez Díaz",
+        "Javier Abián‐Vicén"
+      ],
+      "score": 188,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4363646669",
+      "doi": "10.1186/s40798-023-00568-6",
+      "title": "Plyometric-Jump Training Effects on Physical Fitness and Sport-Specific Performance According to Maturity: A Systematic Review with Meta-analysis",
+      "year": 2023,
+      "cites": 181,
+      "type": "review",
+      "venue": "Sports Medicine - Open",
+      "authors": [
+        "Rodrigo Ramírez‐Campillo",
+        "Andrew Sortwell",
+        "Jason Moran",
+        "José Roberto Afonso",
+        "Filipe Manuel Clemente",
+        "Rhodri S. Lloyd"
+      ],
+      "score": 180,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3026533790",
+      "doi": "10.25932/publishup-52589",
+      "title": "Effects of plyometric jump training on vertical jump height of volleyball players: a systematic review with meta-analysis of randomized-controlled trial",
+      "year": 2021,
+      "cites": 179,
+      "type": "review",
+      "venue": "PubMed Central",
+      "authors": [
+        "Rodrigo Ramírez‐Campillo",
+        "David Cristobal Andrade",
+        "Pantelis Theodoros Nikolaidis",
+        "Jason Moran",
+        "Filipe Manuel Clemente",
+        "Hélmi Chaabène"
+      ],
+      "score": 166,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2015360746",
+      "doi": "10.1519/jsc.0b013e3181bf0223",
+      "title": "Improving Repeated Sprint Ability in Young Elite Soccer Players: Repeated Shuttle Sprints Vs. Explosive Strength Training",
+      "year": 2010,
+      "cites": 472,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Martin Buchheit",
+        "Alberto Méndez-Villanueva",
+        "Gregory Delhomel",
+        "Matt Brughelli",
+        "Saïd Ahmaïdi"
+      ],
+      "score": 162,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1996066247",
+      "doi": "10.1519/jsc.0b013e3181be305c",
+      "title": "The Role of Rate of Force Development on Vertical Jump Performance",
+      "year": 2010,
+      "cites": 470,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Christopher P McLellan",
+        "Dale Ingham Lovell",
+        "G. C. Gass"
+      ],
+      "score": 161,
+      "queries": [
+        "rate of force development"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3081712174",
+      "doi": "10.1007/s40279-020-01337-1",
+      "title": "Effects of Plyometric Jump Training on Jump and Sprint Performance in Young Male Soccer Players: A Systematic Review and Meta-analysis",
+      "year": 2020,
+      "cites": 202,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Rodrigo Ramírez‐Campillo",
+        "Daniel Castillo",
+        "Javier Raya González",
+        "Jason Moran",
+        "Eduardo Sáez de Villarreal",
+        "Rhodri S. Lloyd"
+      ],
+      "score": 159,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1999552857",
+      "doi": "10.1007/s40279-014-0145-2",
+      "title": "A Brief Review of Strength and Ballistic Assessment Methodologies in Sport",
+      "year": 2014,
+      "cites": 378,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Daniel Travis McMaster",
+        "Nicholas Gill",
+        "John Barry Cronin",
+        "Michael R. McGuigan"
+      ],
+      "score": 155,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4206360360",
+      "doi": "10.1007/s40279-021-01627-2",
+      "title": "Comparison of Weightlifting, Traditional Resistance Training and Plyometrics on Strength, Power and Speed: A Systematic Review with Meta-Analysis",
+      "year": 2022,
+      "cites": 169,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Stephanie J. Morris",
+        "Jon L. Oliver",
+        "Jason S. Pedley",
+        "Guy Gregory Haff",
+        "Rhodri S. Lloyd"
+      ],
+      "score": 154,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2061241425",
+      "doi": "10.1519/jsc.0b013e3181c7c5fd",
+      "title": "Short-Term Effects of Complex and Contrast Training in Soccer Players' Vertical Jump, Sprint, and Agility Abilities",
+      "year": 2010,
+      "cites": 437,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "José Vilaça‐Alves",
+        "António Rebelo",
+        "Catarina Gavião Abrantes",
+        "Jaime E. Sampaio"
+      ],
+      "score": 150,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2341537356",
+      "doi": "10.1519/jsc.0000000000001444",
+      "title": "Age-Related Variation in Male Youth Athletes' Countermovement Jump After Plyometric Training: A Meta-Analysis of Controlled Trials",
+      "year": 2016,
+      "cites": 212,
+      "type": "review",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Jason Moran",
+        "Gavin R. H. Sandercock",
+        "Rodrigo Ramírez‐Campillo",
+        "César M. P. Meylan",
+        "Jay A. Collison",
+        "Dave A. Parry"
+      ],
+      "score": 143,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2779853494",
+      "doi": "10.1111/cpf.12495",
+      "title": "Physiological and methodological aspects of rate of force development assessment in human skeletal muscle",
+      "year": 2017,
+      "cites": 292,
+      "type": "review",
+      "venue": "Clinical Physiology and Functional Imaging",
+      "authors": [
+        "David Rodríguez‐Rosell",
+        "Fernando Pareja‐Blanco",
+        "Per Aagaard",
+        "Juan José González‐Badillo"
+      ],
+      "score": 140,
+      "queries": [
+        "rate of force development"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3135330784",
+      "doi": "10.3389/fphys.2021.636140",
+      "title": "Effects of Plyometric Jump Training on Physical Fitness in Amateur and Professional Volleyball: A Meta-Analysis",
+      "year": 2021,
+      "cites": 153,
+      "type": "review",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Rodrigo Ramírez‐Campillo",
+        "Antonio García-de-Alcaráz",
+        "Hélmi Chaabène",
+        "Jason Moran",
+        "Yassine Negra",
+        "Urs Granacher"
+      ],
+      "score": 129,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2099638061",
+      "doi": "10.1111/j.1600-0838.2009.00933.x",
+      "title": "Early and late rate of force development: differential adaptive responses to resistance training?",
+      "year": 2010,
+      "cites": 368,
+      "type": "article",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Lars Louis Andersen",
+        "Jesper Løvind Andersen",
+        "Mette Kreutzfeldt Zebis",
+        "Per Aagaard"
+      ],
+      "score": 126,
+      "queries": [
+        "rate of force development"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1977738377",
+      "doi": "10.1249/mss.0b013e3181cf818d",
+      "title": "Influence of Strength on Magnitude and Mechanisms of Adaptation to Power Training",
+      "year": 2010,
+      "cites": 334,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Prue Cormie",
+        "Michael R. McGuigan",
+        "Robert Usher Newton"
+      ],
+      "score": 114,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2098832237",
+      "doi": "10.1093/gerona/63.1.83",
+      "title": "Strength Versus Muscle Power-Specific Resistance Training in Community-Dwelling Older Adults",
+      "year": 2008,
+      "cites": 347,
+      "type": "article",
+      "venue": "The Journals of Gerontology Series A",
+      "authors": [
+        "Timothy R. Henwood",
+        "Stephan P. Riek",
+        "Dennis R. Taaffe"
+      ],
+      "score": 110,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1851976753",
+      "doi": "10.1111/j.1600-0838.2007.00732.x",
+      "title": "Explosive heavy‐resistance training in old and very old adults: changes in rapid muscle force, strength and power",
+      "year": 2008,
+      "cites": 348,
+      "type": "article",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Paolo Caserotti",
+        "Per Aagaard",
+        "J. Buttrup Larsen",
+        "Lis Puggaard"
+      ],
+      "score": 110,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4318612340",
+      "doi": "10.3390/sports11020033",
+      "title": "A Systematic Review with Meta-Analysis on the Effects of Plyometric-Jump Training on the Physical Fitness of Combat Sport Athletes",
+      "year": 2023,
+      "cites": 105,
+      "type": "review",
+      "venue": "Sports",
+      "authors": [
+        "Alex Ojeda-Aravena",
+        "Tomás Herrera-Valenzuela",
+        "Pablo Antonio Valdés-Badilla",
+        "Eduardo Báez-San Martín",
+        "Rohit Kumar Thapa",
+        "Rodrigo Ramírez‐Campillo"
+      ],
+      "score": 104,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4280534808",
+      "doi": "10.1001/jamanetworkopen.2022.11623",
+      "title": "Comparison of Power Training vs Traditional Strength Training on Physical Function in Older Adults: A Systematic Review and Meta-analysis",
+      "year": 2022,
+      "cites": 114,
+      "type": "review",
+      "venue": "JAMA Network Open",
+      "authors": [
+        "Anoop T. Balachandran",
+        "James Steele",
+        "Daniel Angielczyk",
+        "Mark Belio",
+        "Brad Jon Schoenfeld",
+        "Norberto N. Quiles"
+      ],
+      "score": 104,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2617435615",
+      "doi": "10.1519/jsc.0000000000001994",
+      "title": "Influence of Maturation Stage on Agility Performance Gains After Plyometric Training: A Systematic Review and Meta-analysis",
+      "year": 2017,
+      "cites": 154,
+      "type": "review",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Abbas Asadi",
+        "Hamid Arazi",
+        "Rodrigo Ramírez‐Campillo",
+        "Jason Moran",
+        "Míkel Izquierdo"
+      ],
+      "score": 100,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4402681870",
+      "doi": "10.3389/fphys.2024.1427291",
+      "title": "Meta-analysis of the effect of plyometric training on the athletic performance of youth basketball players",
+      "year": 2024,
+      "cites": 86,
+      "type": "review",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Jingyi Zhou",
+        "Xin Wang",
+        "Lei Hao",
+        "Xiao-Wen Ran",
+        "Wei Wei"
+      ],
+      "score": 94,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4317425954",
+      "doi": "10.3390/ijerph20031849",
+      "title": "Meta-Analysis of the Effects of Plyometric Training on Lower Limb Explosive Strength in Adolescent Athletes",
+      "year": 2023,
+      "cites": 95,
+      "type": "review",
+      "venue": "International Journal of Environmental Research and Public Health",
+      "authors": [
+        "Lunxin Chen",
+        "Zhiyong Zhang",
+        "Zijing Huang",
+        "Qun Yang",
+        "Chong Gao",
+        "Hongshen Ji"
+      ],
+      "score": 94,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3014867037",
+      "doi": "10.1080/02640414.2020.1745503",
+      "title": "Effects of plyometric jump training in female soccer player’s vertical jump height: A systematic review with meta-analysis",
+      "year": 2020,
+      "cites": 117,
+      "type": "review",
+      "venue": "Journal of Sports Sciences",
+      "authors": [
+        "Rodrigo Ramírez‐Campillo",
+        "Javier Sánchez-Sánchez",
+        "Blanca Romero‐Moraleda",
+        "Javier Yanci",
+        "Antônio García‐Hermoso",
+        "Filipe Manuel Clemente"
+      ],
+      "score": 92,
+      "queries": [
+        "plyometric training meta-analysis",
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4384500698",
+      "doi": "10.1371/journal.pone.0288340",
+      "title": "Effects of plyometric training on technical skill performance among athletes: A systematic review and meta-analysis",
+      "year": 2023,
+      "cites": 83,
+      "type": "review",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Nuannuan Deng",
+        "Kim Geok Soh",
+        "Borhannudin Abdullah",
+        "Dandan Huang",
+        "Wensheng Xiao",
+        "Huange Liu"
+      ],
+      "score": 82,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2884672674",
+      "doi": "10.1519/jsc.0000000000002768",
+      "title": "A Meta-Analysis of Plyometric Training in Female Youth: Its Efficacy and Shortcomings in the Literature",
+      "year": 2018,
+      "cites": 116,
+      "type": "review",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Jason Moran",
+        "Cain C. T. Clark",
+        "Rodrigo Ramírez‐Campillo",
+        "Michael J. Davies",
+        "Benjamin Drury"
+      ],
+      "score": 80,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3182386625",
+      "doi": "10.3389/fnhum.2021.701916",
+      "title": "Rate of Force Development as an Indicator of Neuromuscular Fatigue: A Scoping Review",
+      "year": 2021,
+      "cites": 128,
+      "type": "review",
+      "venue": "Frontiers in Human Neuroscience",
+      "authors": [
+        "Samuel D’Emanuele",
+        "Nicola Angelo Maffiuletti",
+        "Cantor Tarperi",
+        "Alberto Rainoldi",
+        "Federico F. Schena",
+        "Gennaro Boccia"
+      ],
+      "score": 80,
+      "queries": [
+        "rate of force development"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2032718429",
+      "doi": "10.1007/s00421-013-2781-x",
+      "title": "Maximal and explosive strength training elicit distinct neuromuscular adaptations, specific to the training stimulus",
+      "year": 2013,
+      "cites": 206,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Neale Anthony Tillin",
+        "Jonathan P. Folland"
+      ],
+      "score": 80,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3133657924",
+      "doi": "10.7717/peerj.11004",
+      "title": "Plyometric jump training effects on the physical fitness of individual-sport athletes: a systematic review with meta-analysis",
+      "year": 2021,
+      "cites": 89,
+      "type": "review",
+      "venue": "PeerJ",
+      "authors": [
+        "Sílvia Solé",
+        "Rodrigo Ramírez‐Campillo",
+        "David Cristobal Andrade",
+        "Javier Sánchez-Sánchez"
+      ],
+      "score": 75,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2125326148",
+      "doi": "10.1093/gerona/glu156",
+      "title": "Comparative Effects of Light or Heavy Resistance Power Training for Improving Lower Extremity Power and Physical Performance in Mobility-Limited Older Adults",
+      "year": 2014,
+      "cites": 182,
+      "type": "article",
+      "venue": "The Journals of Gerontology Series A",
+      "authors": [
+        "Kieran F. Reid",
+        "Kimberly I. Martin",
+        "Gheorghe D. Doros",
+        "David J. Clark",
+        "Cynthia Hau",
+        "Carolynn Patten"
+      ],
+      "score": 75,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2186325074",
+      "doi": "10.1136/bjsports-2015-094951",
+      "title": "Olympic weightlifting training improves vertical jump height in sportspeople: a systematic review with meta-analysis",
+      "year": 2015,
+      "cites": 129,
+      "type": "review",
+      "venue": "British Journal of Sports Medicine",
+      "authors": [
+        "Daniel A. Hackett",
+        "Timothy B. Davies",
+        "Najeebullah Soomro",
+        "Mark Halaki"
+      ],
+      "score": 75,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3216304546",
+      "doi": "10.1007/s40279-021-01598-4",
+      "title": "Upper-Body Post-activation Performance Enhancement for Athletic Performance: A Systematic Review with Meta-analysis and Recommendations for Future Research",
+      "year": 2021,
+      "cites": 89,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Mitchell James Finlay",
+        "Craig Alan Bridge",
+        "Matt P. Greig",
+        "Richard Michael Page"
+      ],
+      "score": 75,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2059770094",
+      "doi": "10.1519/jsc.0b013e31824f233e",
+      "title": "Effects of Weightlifting vs. Kettlebell Training on Vertical Jump, Strength, and Body Composition",
+      "year": 2012,
+      "cites": 198,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "William H. Otto",
+        "Jared W. Coburn",
+        "Lee E. Brown",
+        "Barry A. Spiering"
+      ],
+      "score": 74,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1890476256",
+      "doi": "10.1111/sms.12241",
+      "title": "Rate of force development as a measure of muscle damage",
+      "year": 2014,
+      "cites": 179,
+      "type": "article",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Luis Peñailillo",
+        "Anthony J. Blazevich",
+        "Hideo Numazawa",
+        "Kazunori Nosaka"
+      ],
+      "score": 73,
+      "queries": [
+        "rate of force development"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2794326717",
+      "doi": "10.1080/02640414.2018.1434746",
+      "title": "Effects of weightlifting exercise, traditional resistance and plyometric training on countermovement jump performance: a meta-analysis",
+      "year": 2018,
+      "cites": 103,
+      "type": "review",
+      "venue": "Journal of Sports Sciences",
+      "authors": [
+        "Ricardo Paes de Barros Berton",
+        "Manoel E. Lixandrão",
+        "Cláudio Machado Pinto e Silva",
+        "Valmor Alberto Augusto Tricoli"
+      ],
+      "score": 71,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2646111554",
+      "doi": "10.1519/ssc.0000000000000193",
+      "title": "Roles of Maximal Strength and Rate of Force Development in Maximizing Muscular Power",
+      "year": 2016,
+      "cites": 150,
+      "type": "article",
+      "venue": "Strength and conditioning journal",
+      "authors": [
+        "Christopher B. Taber",
+        "Christopher R. Bellon",
+        "Heather Abbott",
+        "Garett E. Bingham"
+      ],
+      "score": 68,
+      "queries": [
+        "rate of force development"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2059366099",
+      "doi": "10.1016/j.arr.2013.03.001",
+      "title": "The biomechanical mechanism of how strength and power training improves walking speed in old adults remains unknown",
+      "year": 2013,
+      "cites": 167,
+      "type": "review",
+      "venue": "Ageing Research Reviews",
+      "authors": [
+        "Chantal M.I. Beijersbergen",
+        "Urs Granacher",
+        "Anthony A. Vandervoort",
+        "Paul DeVita",
+        "Tibor Hortobágyi"
+      ],
+      "score": 65,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W123894298",
+      "doi": "10.1123/japa.17.4.416",
+      "title": "Lower Extremity Muscle Function after Strength or Power Training in Older Adults",
+      "year": 2009,
+      "cites": 194,
+      "type": "article",
+      "venue": "Journal of Aging and Physical Activity",
+      "authors": [
+        "Anthony P. Marsh",
+        "Michael E. Miller",
+        "W. Jack Rejeski",
+        "Stacy L. Hutton",
+        "Stephen B. Kritchevsky"
+      ],
+      "score": 64,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2055491866",
+      "doi": "10.1519/jsc.0b013e318181a3d0",
+      "title": "Effect of Olympic and Traditional Resistance Training on Vertical Jump Improvement in High School Boys",
+      "year": 2008,
+      "cites": 202,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Brian T Channell",
+        "J.P. Barfield"
+      ],
+      "score": 64,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2055162675",
+      "doi": "10.1519/jsc.0b013e3181e274ab",
+      "title": "Vertical Jump Biomechanics after Plyometric, Weight Lifting, and Combined (Weight Lifting + Plyometric) Training",
+      "year": 2010,
+      "cites": 177,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Fotini Arabatzi",
+        "Eleftherios Kellis",
+        "Eduardo Saéz-Saez de Villarreal"
+      ],
+      "score": 61,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2945990836",
+      "doi": "10.1123/ijspp.2018-1008",
+      "title": "The Effects of 10%, 20%, and 30% Velocity Loss Thresholds on Kinetic, Kinematic, and Repetition Characteristics During the Barbell Back Squat",
+      "year": 2019,
+      "cites": 111,
+      "type": "article",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Jonathon J. S. Weakley",
+        "Carlos Ramírez‐López",
+        "Shaun J. McLaren",
+        "Nicholas Dalton‐Barron",
+        "Dan Weaving",
+        "Ben L. Jones"
+      ],
+      "score": 60,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3207476204",
+      "doi": "10.3389/fphys.2021.730945",
+      "title": "Effects of Plyometric Jump Training on Balance Performance in Healthy Participants: A Systematic Review With Meta-Analysis",
+      "year": 2021,
+      "cites": 67,
+      "type": "review",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Akhilesh Kumar Ramachandran",
+        "Utkarsh Singh",
+        "Rodrigo Ramírez‐Campillo",
+        "Filipe Manuel Clemente",
+        "José Roberto Afonso",
+        "Urs Granacher"
+      ],
+      "score": 57,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1993792107",
+      "doi": "10.1519/jsc.0b013e31815eee9e",
+      "title": "Comparing Short-Term Complex and Compound Training Programs on Vertical Jump Height and Power Output",
+      "year": 2008,
+      "cites": 173,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Jason P. Mihalik",
+        "Jeremiah Libby",
+        "Cláudio L. Battaglini",
+        "Robert G. McMurray"
+      ],
+      "score": 55,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3158439101",
+      "doi": "10.1007/s40279-021-01479-w",
+      "title": "Effects of Plyometric Jump Training on Repeated Sprint Ability in Athletes: A Systematic Review and Meta-Analysis",
+      "year": 2021,
+      "cites": 60,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Rodrigo Ramírez‐Campillo",
+        "Paulo Gentil",
+        "Yassine Negra",
+        "Jozo Grgić",
+        "Olivier Girard"
+      ],
+      "score": 51,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4290991958",
+      "doi": "10.1186/s11556-022-00297-x",
+      "title": "Effectiveness of power training compared to strength training in older adults: a systematic review and meta-analysis",
+      "year": 2022,
+      "cites": 55,
+      "type": "review",
+      "venue": "European Review of Aging and Physical Activity",
+      "authors": [
+        "Mohamed el Hadouchi",
+        "Henri Kiers",
+        "Ralph de Vries",
+        "Cindy Veenhof",
+        "Jaap H. van Dieën"
+      ],
+      "score": 50,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2307250096",
+      "doi": "10.1519/jsc.0000000000001048",
+      "title": "Rate of Force Development, Muscle Architecture, and Performance in Young Competitive Track and Field Throwers",
+      "year": 2015,
+      "cites": 117,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Nikolaos D. Zaras",
+        "Angeliki-Nikoletta E. Stasinaki",
+        "Spyridon K. Methenitis",
+        "Argyro A. Krase",
+        "Giorgos P. Karampatsos",
+        "Giorgos V. Georgiadis"
+      ],
+      "score": 50,
+      "queries": [
+        "rate of force development"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2035070548",
+      "doi": "10.1007/s00421-012-2440-7",
+      "title": "Neuromuscular adaptations during combined strength and endurance training in endurance runners: maximal versus explosive strength training or a mix of both",
+      "year": 2012,
+      "cites": 134,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Ritva S. Taipale",
+        "Jussi Mikkola",
+        "Ville Vesterinen",
+        "Ari T. Nummela",
+        "K. Häkkinen"
+      ],
+      "score": 50,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2099655003",
+      "doi": "10.1186/1477-7525-6-45",
+      "title": "Enhancing quality of life in older adults: A comparison of muscular strength and power training",
+      "year": 2008,
+      "cites": 156,
+      "type": "article",
+      "venue": "Health and Quality of Life Outcomes",
+      "authors": [
+        "Jeffrey A. Katula",
+        "W. Jack Rejeski",
+        "Anthony P. Marsh"
+      ],
+      "score": 49,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3044970075",
+      "doi": "10.5114/biolsport.2020.96318",
+      "title": "Post-activation performance enhancement (PAPE) after a single-bout of high-intensity flywheel resistance training",
+      "year": 2020,
+      "cites": 84,
+      "type": "article",
+      "venue": "Biology of Sport",
+      "authors": [
+        "Sergio Maroto‐Izquierdo",
+        "Iker Javier Bautista",
+        "Fernando Martin-Rivera"
+      ],
+      "score": 49,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3216008350",
+      "doi": "10.1371/journal.pone.0260866",
+      "title": "Comparison of post-activation performance enhancement (PAPE) after isometric and isotonic exercise on vertical jump performance",
+      "year": 2021,
+      "cites": 76,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Salvador Vargas-Molina",
+        "Ulises Ramirez-Salgado",
+        "Iván Chulvi‐Medrano",
+        "Leandro Carbone",
+        "Sergio Maroto‐Izquierdo",
+        "Javier Benítez‐Porres"
+      ],
+      "score": 48,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4406766405",
+      "doi": "10.1186/s13102-025-01059-9",
+      "title": "A meta-analysis of the effects of plyometric training on muscle strength and power in martial arts athletes",
+      "year": 2025,
+      "cites": 39,
+      "type": "review",
+      "venue": "BMC Sports Science, Medicine and Rehabilitation",
+      "authors": [
+        "Qin Yuan",
+        "Nuannuan Deng",
+        "Kim Geok Soh"
+      ],
+      "score": 47,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2128165936",
+      "doi": "10.1093/gerona/63.7.751",
+      "title": "Detraining and Retraining in Older Adults Following Long-Term Muscle Power or Muscle Strength Specific Training",
+      "year": 2008,
+      "cites": 150,
+      "type": "article",
+      "venue": "The Journals of Gerontology Series A",
+      "authors": [
+        "Timothy R. Henwood",
+        "Dennis R. Taaffe"
+      ],
+      "score": 47,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3005925195",
+      "doi": "10.2478/hukin-2019-0087",
+      "title": "A Meta-Analysis on the Effect of Complex Training on Vertical Jump Performance",
+      "year": 2020,
+      "cites": 58,
+      "type": "review",
+      "venue": "Journal of Human Kinetics",
+      "authors": [
+        "Jeffrey Cayaban Pagaduan",
+        "Haris Pojskić"
+      ],
+      "score": 46,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4365455171",
+      "doi": "10.3389/fphys.2023.1072798",
+      "title": "Effects of plyometric training on kicking performance in soccer players: A systematic review and meta-analysis",
+      "year": 2023,
+      "cites": 44,
+      "type": "review",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Yeqin Zhang",
+        "Danyang Li",
+        "Miguel-Ángel Gómez-Ruano",
+        "Daniel Memmert",
+        "Chunman Li",
+        "Ming Fu"
+      ],
+      "score": 44,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3014755573",
+      "doi": "10.1139/apnm-2020-0021",
+      "title": "Is power training effective to produce muscle hypertrophy in older adults? A systematic review and meta-analysis",
+      "year": 2020,
+      "cites": 55,
+      "type": "review",
+      "venue": "Applied Physiology, Nutrition, and Metabolism",
+      "authors": [
+        "Lucas B. R. Orssatto",
+        "Ewertton de Souza Bezerra",
+        "Anthony J. Shield",
+        "Gabriel Siqueira Trajano"
+      ],
+      "score": 43,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2756072195",
+      "doi": "10.1080/02640414.2017.1376900",
+      "title": "Effect of different velocity loss thresholds during a power-oriented resistance training program on the mechanical capacities of lower-body muscles",
+      "year": 2017,
+      "cites": 89,
+      "type": "article",
+      "venue": "Journal of Sports Sciences",
+      "authors": [
+        "Alejandro Pérez‐Castilla",
+        "Amador García‐Ramos",
+        "Paulino Padial",
+        "Antonio J. Morales‐Artacho",
+        "Belén Feriche"
+      ],
+      "score": 43,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2023921022",
+      "doi": "10.1519/jsc.0b013e3181d6dc0d",
+      "title": "Comparisons of Peak Ground Reaction Force and Rate of Force Development During Variations of the Power Clean",
+      "year": 2010,
+      "cites": 119,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Paul Comfort",
+        "Mark Allen",
+        "Phillip Graham‐Smith"
+      ],
+      "score": 41,
+      "queries": [
+        "rate of force development"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2736524165",
+      "doi": "10.1519/jsc.0000000000002150",
+      "title": "Fiber Type Composition and Rate of Force Development in Endurance- and Resistance-Trained Individuals",
+      "year": 2017,
+      "cites": 85,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Spyridon K. Methenitis",
+        "Konstantinos M. Spengos",
+        "Nikolaos D. Zaras",
+        "Angeliki-Nikoletta E. Stasinaki",
+        "George K. Papadimas",
+        "Giorgos P. Karampatsos"
+      ],
+      "score": 41,
+      "queries": [
+        "rate of force development"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2167315515",
+      "doi": "10.1123/japa.20.2.171",
+      "title": "Effects of Strength and Power Training on Neuromuscular Variables in Older Adults",
+      "year": 2012,
+      "cites": 108,
+      "type": "article",
+      "venue": "Journal of Aging and Physical Activity",
+      "authors": [
+        "Lilian França Wallerstein",
+        "Valmor Alberto Augusto Tricoli",
+        "Renato Barroso",
+        "André Luíz Félix Rodacki",
+        "Luciano Russo",
+        "André Yui Aihara"
+      ],
+      "score": 40,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2904684417",
+      "doi": "10.1519/ssc.0000000000000442",
+      "title": "Systematic Review and Meta-Analysis on the Effect of Contrast Training on Vertical Jump Performance",
+      "year": 2018,
+      "cites": 58,
+      "type": "review",
+      "venue": "Strength and conditioning journal",
+      "authors": [
+        "Jeffrey Cayaban Pagaduan",
+        "Brad Jon Schoenfeld",
+        "Haris Pojskić"
+      ],
+      "score": 40,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2891965752",
+      "doi": "10.1519/jsc.0000000000002814",
+      "title": "How to Improve Change-of-Direction Speed in Junior Team Sport Athletes—Horizontal, Vertical, Maximal, or Explosive Strength Training?",
+      "year": 2018,
+      "cites": 79,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Sebastian Keller",
+        "André Koob",
+        "Dino Corak",
+        "Valerian von Schöning",
+        "Dennis‐Peter Born"
+      ],
+      "score": 40,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1524122914",
+      "doi": "10.70252/culd5534",
+      "title": "Power Training: Can it Improve Functional Performance in Older Adults? A Systematic Review",
+      "year": 2009,
+      "cites": 85,
+      "type": "review",
+      "venue": "International journal of exercise science",
+      "authors": [
+        "John Rice",
+        "Justin Keogh"
+      ],
+      "score": 38,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1988894900",
+      "doi": "10.1016/j.gaitpost.2013.07.122",
+      "title": "Sensitivity of sensor-based sit-to-stand peak power to the effects of training leg strength, leg power and balance in older adults",
+      "year": 2013,
+      "cites": 98,
+      "type": "article",
+      "venue": "Gait & Posture",
+      "authors": [
+        "G. Ruben H. Regterschot",
+        "Marjanne Folkersma",
+        "Wei Zhang",
+        "Heribert Baldus",
+        "Martin J. Stevens",
+        "Wiebren Zijlstra"
+      ],
+      "score": 38,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3101372279",
+      "doi": "10.1123/ijspp.2019-0974",
+      "title": "Rate of Force Development, Muscle Architecture, and Performance in Elite Weightlifters",
+      "year": 2020,
+      "cites": 65,
+      "type": "article",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Nikolaos D. Zaras",
+        "Angeliki-Nikoletta E. Stasinaki",
+        "Polyxeni Spiliopoulou",
+        "Giannis Arnaoutis",
+        "Marios Hadjicharalambous",
+        "Gerasimos D. Terzis"
+      ],
+      "score": 38,
+      "queries": [
+        "rate of force development"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2047540836",
+      "doi": "10.1519/jsc.0000000000000759",
+      "title": "In-Season Effect of a Combined Repeated Sprint and Explosive Strength Training Program on Elite Junior Tennis Players",
+      "year": 2014,
+      "cites": 92,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Jaime Fernández-Fernández",
+        "David Sanz Rivas",
+        "Mark S. Kovacs",
+        "Manuel Moya‐Ramón"
+      ],
+      "score": 38,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4403688910",
+      "doi": "10.3390/app14219664",
+      "title": "The Impact of Post-Activation Performance Enhancement Protocols on Vertical Jumps: Systematic Review",
+      "year": 2024,
+      "cites": 35,
+      "type": "review",
+      "venue": "Applied Sciences",
+      "authors": [
+        "Krzysztof Kasicki",
+        "Łukasz Rydzik",
+        "Tadeusz Ambroży",
+        "Michał Spieszny",
+        "Piotr Michał Koteja"
+      ],
+      "score": 38,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2035759852",
+      "doi": "10.1159/000332207",
+      "title": "Effects of Strength Training versus Power Training on Physical Performance in Prefrail Community-Dwelling Older Adults",
+      "year": 2011,
+      "cites": 104,
+      "type": "article",
+      "venue": "Gerontology",
+      "authors": [
+        "Michael Drey",
+        "Astrid Zech",
+        "Ellen Freiberger",
+        "Thomas Bertsch",
+        "Wolfgang J. C. Uter",
+        "Cornel Christian Sieber"
+      ],
+      "score": 37,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2057477808",
+      "doi": "10.1519/jsc.0000000000000691",
+      "title": "Barbell Deadlift Training Increases the Rate of Torque Development and Vertical Jump Performance in Novices",
+      "year": 2014,
+      "cites": 88,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Brennan J. Thompson",
+        "Matt S. Stock",
+        "JoCarol E. Shields",
+        "Micheal J. Luera",
+        "Ibrahim K Munayer",
+        "Jacob A. Mota"
+      ],
+      "score": 36,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3165894045",
+      "doi": "10.1519/jsc.0000000000004067",
+      "title": "Resistance Training With Different Velocity Loss Thresholds Induce Similar Changes in Strength and Hypertrophy",
+      "year": 2024,
+      "cites": 45,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Vidar S. Andersen",
+        "Gøran Paulsen",
+        "Nicolay Stien",
+        "Martin Baarholm",
+        "Olivier Seynnes",
+        "Atle Hole Sæterbakken"
+      ],
+      "score": 36,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1982621551",
+      "doi": "10.1519/jsc.0b013e3181821abb",
+      "title": "Eight Weeks of Ballistic Exercise Improves Power Independently of Changes in Strength and Muscle Fiber Type Expression",
+      "year": 2008,
+      "cites": 111,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Jason B. Winchester",
+        "Jeffrey M. McBride",
+        "Margaret A. Maher",
+        "Richard P. Mikat",
+        "Brian K. Allen",
+        "Dennis E Kline"
+      ],
+      "score": 35,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2107420740",
+      "doi": "10.1123/ijspp.6.4.455",
+      "title": "The Effect of Cluster Loading on Force, Velocity, and Power During Ballistic Jump Squat Training",
+      "year": 2011,
+      "cites": 93,
+      "type": "article",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Keir T. Hansen",
+        "John Barry Cronin",
+        "Michael J. Newton"
+      ],
+      "score": 33,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1986645878",
+      "doi": "10.1152/japplphysiol.01155.2007",
+      "title": "Increased central facilitation of antagonist reciprocal inhibition at the onset of dorsiflexion following explosive strength training",
+      "year": 2008,
+      "cites": 104,
+      "type": "article",
+      "venue": "Journal of Applied Physiology",
+      "authors": [
+        "Svend Sparre Geertsen",
+        "Jesper Lundbye‐Jensen",
+        "Jens Bo Nielsen"
+      ],
+      "score": 33,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1970338021",
+      "doi": "10.1519/jsc.0b013e3182a361b8",
+      "title": "High-Speed Power Training in Older Adults: A Shift of the External Resistance at Which Peak Power Is Produced",
+      "year": 2013,
+      "cites": 83,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Stephen P. Sayers",
+        "Kyle Gibson"
+      ],
+      "score": 32,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1973431057",
+      "doi": "10.1080/10255842.2013.815839",
+      "title": "Eccentric rate of force development determines jumping performance",
+      "year": 2013,
+      "cites": 82,
+      "type": "article",
+      "venue": "Computer Methods in Biomechanics & Biomedical Engineering",
+      "authors": [
+        "Guillaume Laffaye",
+        "P. Wagner"
+      ],
+      "score": 32,
+      "queries": [
+        "rate of force development"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4415513006",
+      "doi": "10.3389/fphys.2025.1683281",
+      "title": "The effects of plyometric training on athletic’ jump performance: a systematic review and meta-analysis",
+      "year": 2025,
+      "cites": 26,
+      "type": "review",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Shuzhen Ma",
+        "Diliang Wang",
+        "Kim Geok Soh",
+        "Xinzhi Wang",
+        "Yanqi Xu",
+        "Qiang Tu"
+      ],
+      "score": 31,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3162421898",
+      "doi": "10.5114/biolsport.2022.104916",
+      "title": "Body composition adaptations to lower-body plyometric training: a systematic review and meta-analysis",
+      "year": 2021,
+      "cites": 37,
+      "type": "review",
+      "venue": "Biology of Sport",
+      "authors": [
+        "Rodrigo Ramírez‐Campillo",
+        "Felipe García‐Pinillos",
+        "Pantelis Theodoros Nikolaidis",
+        "Filipe Manuel Clemente",
+        "Paulo Gentil",
+        "Antônio García‐Hermoso"
+      ],
+      "score": 31,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2163515247",
+      "doi": "10.1123/japa.16.4.393",
+      "title": "Effect of Power-Training Intensity on the Contribution of Force and Velocity to Peak Power in Older Adults",
+      "year": 2008,
+      "cites": 97,
+      "type": "article",
+      "venue": "Journal of Aging and Physical Activity",
+      "authors": [
+        "Nathan J. de Vos",
+        "Nalin A. Singh",
+        "Dale A. Ross",
+        "Theodora M. Stavrinos",
+        "Rhonda Orr",
+        "Maria A. Fiatarone Singh"
+      ],
+      "score": 31,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2317958898",
+      "doi": "10.1055/s-0031-1286293",
+      "title": "Pre Vertical Jump Performance to Regulate the Training Volume",
+      "year": 2011,
+      "cites": 86,
+      "type": "article",
+      "venue": "International Journal of Sports Medicine",
+      "authors": [
+        "João Gustavo Claudino",
+        "Bruno Mezêncio",
+        "Rafael Soncin",
+        "Jacielle Carolina Ferreira",
+        "Bruno Pena Couto",
+        "Leszek Antoni Szmuchrowski"
+      ],
+      "score": 31,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2036699317",
+      "doi": "10.1519/jsc.0b013e31827de6f1",
+      "title": "Influence of Ballistic Bench Press on Upper Body Power Output in Professional Rugby Players",
+      "year": 2012,
+      "cites": 81,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Daniel J. West",
+        "Daniel J. Cunningham",
+        "Blair T. Crewther",
+        "Christian John Cook",
+        "Liam Patrick Kilduff"
+      ],
+      "score": 30,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2067703366",
+      "doi": "10.1007/s00421-008-0750-6",
+      "title": "Unilateral arm strength training improves contralateral peak force and rate of force development",
+      "year": 2008,
+      "cites": 90,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Michael Adamson",
+        "Niall Macquaide",
+        "Jan Helgerud",
+        "Jan Hoff",
+        "Ole Johan Kemi"
+      ],
+      "score": 28,
+      "queries": [
+        "rate of force development"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2091585387",
+      "doi": "10.1519/jsc.0b013e3181639f8f",
+      "title": "The Effect of Short-Term VertiMax vs. Depth Jump Training on Vertical Jump Performance",
+      "year": 2008,
+      "cites": 87,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "LaKeysha S McClenton",
+        "Lee E. Brown",
+        "Jared W. Coburn",
+        "Robert D. Kersey"
+      ],
+      "score": 28,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4282005676",
+      "doi": "10.1038/s41598-022-13003-9",
+      "title": "The effects of post-activation performance enhancement and different warm-up protocols on swim start performance",
+      "year": 2022,
+      "cites": 42,
+      "type": "article",
+      "venue": "Scientific Reports",
+      "authors": [
+        "Marko Đurović",
+        "Nikola Stojanović",
+        "Nenad Stojiljković",
+        "Dajana Karaula",
+        "Tomislav Okičić"
+      ],
+      "score": 28,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4284665611",
+      "doi": "10.1186/s13102-022-00519-w",
+      "title": "The impact of resistance exercise range of motion on the magnitude of upper-body post-activation performance enhancement",
+      "year": 2022,
+      "cites": 41,
+      "type": "article",
+      "venue": "BMC Sports Science, Medicine and Rehabilitation",
+      "authors": [
+        "Michał Krzysztofik",
+        "Robert Trybulski",
+        "Bartosz Trąbka",
+        "Dawid Perenc",
+        "Konrad Łuszcz",
+        "Adam Zając"
+      ],
+      "score": 28,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2728989620",
+      "doi": "10.1055/s-0043-103469",
+      "title": "Effects of In-Season Explosive Strength Training on Maximal Leg Strength, Jumping, Sprinting, and Intermittent Aerobic Performance in Male Handball Athletes",
+      "year": 2017,
+      "cites": 56,
+      "type": "article",
+      "venue": "Sportverletzung · Sportschaden",
+      "authors": [
+        "Souhail Hermassi",
+        "Mohamed Souhaiel Chelly",
+        "Georg Fieseler",
+        "Thomas Bartels",
+        "Stephan D. Schulze",
+        "Karl-Stefan Delank"
+      ],
+      "score": 27,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2039228864",
+      "doi": "10.2147/cia.s59310",
+      "title": "The effects of strength and power training on single-step balance recovery in older adults: a preliminary study",
+      "year": 2014,
+      "cites": 63,
+      "type": "article",
+      "venue": "Clinical Interventions in Aging",
+      "authors": [
+        "Anthony P. Marsh",
+        "Eric Haakonssen",
+        "Michael L. Madigan",
+        "Michael E. Miller",
+        "Joseph Zaccaria",
+        "Derek N. Pamukoff"
+      ],
+      "score": 26,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4384695058",
+      "doi": "10.3389/fphys.2023.1217045",
+      "title": "Post-activation performance enhancement of flywheel training on lower limb explosive power performance",
+      "year": 2023,
+      "cites": 35,
+      "type": "article",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Keqi Fu",
+        "Lingying Chen",
+        "Eric Tsz‐Chun Poon",
+        "Rou Wang",
+        "Qian Li",
+        "Haochong Liu"
+      ],
+      "score": 26,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3215660729",
+      "doi": "10.2478/hukin-2021-0085",
+      "title": "Effects of Post-Activation Performance Enhancement (PAPE) Induced by a Plyometric Protocol on Deceleration Performance",
+      "year": 2021,
+      "cites": 41,
+      "type": "article",
+      "venue": "Journal of Human Kinetics",
+      "authors": [
+        "Gianmarco Ciocca",
+        "Harald Tschan",
+        "Antonio Tessitore"
+      ],
+      "score": 26,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2807649735",
+      "doi": "10.1016/j.apmr.2018.04.032",
+      "title": "Feasibility of Ballistic Strength Training in Subacute Stroke: A Randomized, Controlled, Assessor-Blinded Pilot Study",
+      "year": 2018,
+      "cites": 45,
+      "type": "article",
+      "venue": "Archives of Physical Medicine and Rehabilitation",
+      "authors": [
+        "Genevieve Tolé",
+        "Ross Allan Clark",
+        "Anne Elizabeth Holland",
+        "Benjamin F. Mentiplay",
+        "Carly Davis",
+        "Cristie Windfeld-Lund"
+      ],
+      "score": 25,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2528508340",
+      "doi": "10.1123/ijspp.2016-0015",
+      "title": "The Effect of Maximal- and Explosive-Strength Training on Performance Indicators in Cyclists",
+      "year": 2016,
+      "cites": 55,
+      "type": "article",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Kris Beattie",
+        "Brian P. Carson",
+        "Mark Lyons",
+        "Ian C. Kenny"
+      ],
+      "score": 25,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2964563769",
+      "doi": "10.23736/s0022-4707.17.07316-9",
+      "title": "The effects of two different explosive strength training programs on vertical jump performance in basketball",
+      "year": 2018,
+      "cites": 49,
+      "type": "article",
+      "venue": "The Journal of Sports Medicine and Physical Fitness",
+      "authors": [
+        "Simone Ciacci",
+        "Sandro Bartolomei"
+      ],
+      "score": 25,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4415961812",
+      "doi": "10.1111/sms.70162",
+      "title": "Post‐Activation Performance Enhancement in Strength and Power Sports—A Narrative Review",
+      "year": 2025,
+      "cites": 28,
+      "type": "review",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Oliver Rokkjær Olsen",
+        "Jens Bojsen‐Møller",
+        "Per Aagaard"
+      ],
+      "score": 25,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4286633806",
+      "doi": "10.3389/fphys.2022.840722",
+      "title": "Post-Activation Performance Enhancement: Save Time With Active Intra-Complex Recovery Intervals",
+      "year": 2022,
+      "cites": 37,
+      "type": "article",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Robert Trybulski",
+        "Piotr Makar",
+        "Dan Iulian Alexe",
+        "Silvius Stanciu",
+        "Rafał Piwowar",
+        "Michał Wilk"
+      ],
+      "score": 25,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2058402540",
+      "doi": "10.1519/jsc.0b013e31815f5729",
+      "title": "The Effects of Combined Ballistic and Heavy Resistance Training on Maximal Lower- and Upper-Body Strength in Recreationally Trained Men",
+      "year": 2008,
+      "cites": 76,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Gerald T. Mangine",
+        "Nicholas A. Ratamess",
+        "Jay R. Hoffman",
+        "Avery D. Faigenbaum",
+        "Jie Kang",
+        "Aristomen Chilakos"
+      ],
+      "score": 24,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2743890278",
+      "doi": "10.1016/j.exger.2017.08.009",
+      "title": "Power training using pneumatic machines vs. plate-loaded machines to improve muscle power in older adults",
+      "year": 2017,
+      "cites": 48,
+      "type": "article",
+      "venue": "Experimental Gerontology",
+      "authors": [
+        "Anoop T. Balachandran",
+        "Kristine M. Gandia",
+        "Kevin Allen Jacobs",
+        "David L. Streiner",
+        "Moataz A. Eltoukhy",
+        "Joseph F. Signorile"
+      ],
+      "score": 23,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2044914151",
+      "doi": "10.1519/jsc.0b013e3181c7c640",
+      "title": "Whole-Body Vibration Training Increases Vertical Jump Height in a Dance Population",
+      "year": 2010,
+      "cites": 63,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Matthew Alexander Wyon",
+        "Danielle Guinan",
+        "Adam Hawkey"
+      ],
+      "score": 22,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2049507863",
+      "doi": "10.1519/jsc.0b013e3182a16d73",
+      "title": "Mixed Maximal and Explosive Strength Training in Recreational Endurance Runners",
+      "year": 2013,
+      "cites": 54,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Ritva S. Taipale",
+        "Jussi Mikkola",
+        "Tiina Salo",
+        "Laura Hokka",
+        "Ville Vesterinen",
+        "William J. Kraemer"
+      ],
+      "score": 21,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2048946223",
+      "doi": "10.1590/1517-86922014200201568",
+      "title": "Explosive strength training improves speed and agility in wheelchair basketball athletes",
+      "year": 2014,
+      "cites": 51,
+      "type": "article",
+      "venue": "Revista Brasileira de Medicina do Esporte",
+      "authors": [
+        "Tarık Özmen",
+        "Bekir Yüktaşır",
+        "Necmiye Ün Yıldırım",
+        "Birol Yalçın",
+        "Mark E. T. Willems"
+      ],
+      "score": 21,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2143573164",
+      "doi": "10.1002/mus.24229",
+      "title": "Assessment of the rate of force development scaling factor for the hip muscles",
+      "year": 2014,
+      "cites": 48,
+      "type": "article",
+      "venue": "Muscle & Nerve",
+      "authors": [
+        "Nicola C. Casartelli",
+        "Romuald Lepers",
+        "Nicola Angelo Maffiuletti"
+      ],
+      "score": 20,
+      "queries": [
+        "rate of force development"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3043035826",
+      "doi": "10.1007/s11332-020-00671-1",
+      "title": "Effect of ballistic and power training on performance adaptations of élite table tennis players",
+      "year": 2020,
+      "cites": 34,
+      "type": "article",
+      "venue": "Sport Sciences for Health",
+      "authors": [
+        "Ali Zaferanieh",
+        "Amir Hossein Haghighi",
+        "Seyed Alireza Hosseini Kakhak",
+        "Ali Maleki",
+        "Emiliano Cè",
+        "Fabio Esposito"
+      ],
+      "score": 20,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3172026789",
+      "doi": "10.5114/biolsport.2022.106150",
+      "title": "Short-term in-season ballistic training improves power, muscle volume and throwing velocity in junior handball players. A randomized control trial",
+      "year": 2021,
+      "cites": 29,
+      "type": "article",
+      "venue": "Biology of Sport",
+      "authors": [
+        "Rachid Bouagina",
+        "Johnny Padulo",
+        "Akram Fray",
+        "Alin Cornel Larion",
+        "Hatem Abidi",
+        "Mokhtar Chtara"
+      ],
+      "score": 20,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4294612163",
+      "doi": "10.5114/biolsport.2023.119284",
+      "title": "Optimal velocity loss threshold for inducing post activation potentiation in track and field athletes",
+      "year": 2022,
+      "cites": 30,
+      "type": "article",
+      "venue": "Biology of Sport",
+      "authors": [
+        "Zihang Yuan",
+        "Kaifang Liao",
+        "Yumei Zhang",
+        "Mengyuan Han",
+        "Chris John Bishop",
+        "Zhili Chen"
+      ],
+      "score": 20,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4295094596",
+      "doi": "10.3390/app12189054",
+      "title": "Effects of Post-Activation Performance Enhancement on Jump Performance in Elite Volleyball Players",
+      "year": 2022,
+      "cites": 29,
+      "type": "article",
+      "venue": "Applied Sciences",
+      "authors": [
+        "Sebastian Masel",
+        "Marcin Maciejczyk"
+      ],
+      "score": 20,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2043270579",
+      "doi": "10.1080/15438620902900351",
+      "title": "Effect of Various Training Modalities on Vertical Jump",
+      "year": 2009,
+      "cites": 58,
+      "type": "article",
+      "venue": "Research in Sports Medicine",
+      "authors": [
+        "Kevin M. Carlson",
+        "Marshall Magnusen",
+        "Peter Walters"
+      ],
+      "score": 19,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4387458505",
+      "doi": "10.1038/s41598-023-44075-w",
+      "title": "Post-activation performance enhancement effect of drop jump on long jump performance during competition",
+      "year": 2023,
+      "cites": 26,
+      "type": "article",
+      "venue": "Scientific Reports",
+      "authors": [
+        "Devisson dos Santos Silva",
+        "Daniel Alexandre Boullosa",
+        "Erika Vitoria Moura Pereira",
+        "Micael Deivison de Jesus Alves",
+        "Matheus Santos de Sousa Fernandes",
+        "Georgian Bădicu"
+      ],
+      "score": 19,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1964215492",
+      "doi": "10.2174/1874609810801010062",
+      "title": "High Velocity Power Training in Older Adults",
+      "year": 2008,
+      "cites": 57,
+      "type": "article",
+      "venue": "Current Aging Science",
+      "authors": [
+        "Stephen P. Sayers"
+      ],
+      "score": 18,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2088085538",
+      "doi": "10.1155/2012/426278",
+      "title": "Effects of High-Speed Power Training on Muscle Performance and Braking Speed in Older Adults",
+      "year": 2012,
+      "cites": 48,
+      "type": "article",
+      "venue": "Journal of Aging Research",
+      "authors": [
+        "Stephen P. Sayers",
+        "Kyle Gibson"
+      ],
+      "score": 18,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2529180822",
+      "doi": "10.1007/s00421-016-3484-x",
+      "title": "Improvement in functional performance with high-speed power training in older adults is optimized in those with the highest training velocity",
+      "year": 2016,
+      "cites": 40,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Stephen P. Sayers",
+        "Kyle Gibson",
+        "James Bryan Mann"
+      ],
+      "score": 18,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4224984004",
+      "doi": "10.2478/hukin-2022-0062",
+      "title": "Post-Activation Performance Enhancement in Sprinters: Effects of Hard Versus Sand Surfaces",
+      "year": 2022,
+      "cites": 27,
+      "type": "article",
+      "venue": "Journal of Human Kinetics",
+      "authors": [
+        "Lucas Adriano Pereira",
+        "Daniel Alexandre Boullosa",
+        "Túlio Bernardo Macedo Alfano Moura",
+        "Valter P. Mercer",
+        "Victor Fernandes",
+        "Chris John Bishop"
+      ],
+      "score": 18,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2087162315",
+      "doi": "10.1080/02701367.2012.10599857",
+      "title": "Effect of Strength Training on Rate of Force Development in Older Women",
+      "year": 2012,
+      "cites": 45,
+      "type": "article",
+      "venue": "Research Quarterly for Exercise and Sport",
+      "authors": [
+        "André Luiz Demantova Gurjão",
+        "Lílian Teresa Bucken Gobbi",
+        "Nelson Hilário Carneiro",
+        "Raquel Gonçalves",
+        "Rodrigo Ferreira de Moura",
+        "Edílson Serpeloni Cyrino"
+      ],
+      "score": 17,
+      "queries": [
+        "rate of force development"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2972736818",
+      "doi": "10.2478/hukin-2019-0052",
+      "title": "Rest Redistribution Functions as a Free and Ad-Hoc Equivalent to Commonly Used Velocity-Based Training Thresholds During Clean Pulls at Different Loads",
+      "year": 2019,
+      "cites": 31,
+      "type": "article",
+      "venue": "Journal of Human Kinetics",
+      "authors": [
+        "Ivan Jukić",
+        "James J. Tufano"
+      ],
+      "score": 17,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4382465759",
+      "doi": "10.3389/fspor.2023.1209960",
+      "title": "Temporal response of post-activation performance enhancement induced by a plyometric conditioning activity",
+      "year": 2023,
+      "cites": 23,
+      "type": "article",
+      "venue": "Frontiers in Sports and Active Living",
+      "authors": [
+        "Marcos Vinicius Casais Barreto",
+        "Juliana Ferreira da Silva Telles",
+        "Marcela Rodrigues de Castro",
+        "Thiago Teixeira Mendes",
+        "Caio Portela Rodrigues",
+        "Víctor Hugo de Freitas"
+      ],
+      "score": 17,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2759208119",
+      "doi": "10.1519/jsc.0000000000002060",
+      "title": "“Ballistic Six” Upper-Extremity Plyometric Training for the Pediatric Volleyball Players",
+      "year": 2017,
+      "cites": 34,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Elif Turgut",
+        "Özge Çınar Medeni",
+        "Filiz Fatma Çolakoğlu",
+        "Gul Y. Baltaci"
+      ],
+      "score": 16,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2128245280",
+      "doi": "10.1123/japa.19.2.117",
+      "title": "Stair-Ascent Performance in Elderly Women: Effect of Explosive Strength Training",
+      "year": 2011,
+      "cites": 44,
+      "type": "article",
+      "venue": "Journal of Aging and Physical Activity",
+      "authors": [
+        "Anders Holsgaard‐Larsen",
+        "Paolo Caserotti",
+        "Lis Puggaard",
+        "Per Aagaard"
+      ],
+      "score": 16,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2728213679",
+      "doi": "10.1103/physrevb.96.094301",
+      "title": "Ab initio electronic stopping power and threshold effect of channeled slow light ions in HfO2",
+      "year": 2017,
+      "cites": 34,
+      "type": "article",
+      "venue": "Physical review. B./Physical review. B",
+      "authors": [
+        "Chang-Kai Li",
+        "Feng Wang",
+        "Bin Liao",
+        "Xiaoping Ouyang",
+        "Zhang Feng-Shou"
+      ],
+      "score": 16,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2794093434",
+      "doi": "10.1016/j.gaitpost.2018.03.036",
+      "title": "Lower extremity power training improves healthy old adults’ gait biomechanics",
+      "year": 2018,
+      "cites": 30,
+      "type": "article",
+      "venue": "Gait & Posture",
+      "authors": [
+        "Azusa Uematsu",
+        "Tibor Hortobágyi",
+        "Kazushi Tsuchiya",
+        "Norio Kadono",
+        "Hirofumi Kobayashi",
+        "Tomoya Ogawa"
+      ],
+      "score": 15,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4319655835",
+      "doi": "10.1123/ijspp.2022-0161",
+      "title": "Effects of Low- Versus High-Velocity-Loss Thresholds With Similar Training Volume on Maximal Strength and Hypertrophy in Highly Trained Individuals",
+      "year": 2023,
+      "cites": 20,
+      "type": "article",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Roger B. Myrholt",
+        "Paul André Solberg",
+        "Henrik Pettersen",
+        "Olivier Seynnes",
+        "Gøran Paulsen"
+      ],
+      "score": 15,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3164882199",
+      "doi": "10.1123/ijspp.2020-0692",
+      "title": "Dose–Response Relationship Between Velocity Loss During Resistance Training and Changes in the Squat Force–Velocity Relationship",
+      "year": 2021,
+      "cites": 24,
+      "type": "article",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Julián Alcázar",
+        "Pedro Jesús Cornejo‐Daza",
+        "Juan Sánchez‐Valdepeñas",
+        "Luis M. Alegre",
+        "Fernando Pareja‐Blanco"
+      ],
+      "score": 15,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4361000982",
+      "doi": "10.1186/s13102-023-00657-9",
+      "title": "Antagonist activation exercises elicit similar post-activation performance enhancement as agonist activities on throwing performance",
+      "year": 2023,
+      "cites": 21,
+      "type": "article",
+      "venue": "BMC Sports Science, Medicine and Rehabilitation",
+      "authors": [
+        "Anna Pisz",
+        "Dušan Blažek",
+        "Radim Jebavý",
+        "Dominik Kolinger",
+        "Michał Wilk",
+        "Michał Krzysztofik"
+      ],
+      "score": 15,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2330012105",
+      "doi": "10.1519/ssc.0b013e3182474b3a",
+      "title": "Training the Vertical Jump to Head the Ball in Soccer",
+      "year": 2012,
+      "cites": 38,
+      "type": "article",
+      "venue": "Strength and conditioning journal",
+      "authors": [
+        "Antonio Paoli",
+        "Antonino Bianco",
+        "Antonio Palma",
+        "Giuseppe Marcolin"
+      ],
+      "score": 14,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2822720426",
+      "doi": "10.1080/02640414.2018.1496517",
+      "title": "Power output in traditional and ballistic bench press in elite athletes: Influence of training background",
+      "year": 2018,
+      "cites": 28,
+      "type": "article",
+      "venue": "Journal of Sports Sciences",
+      "authors": [
+        "Irineu Loturco",
+        "Lucas Adriano Pereira",
+        "Ronaldo Kobal",
+        "Michael R. McGuigan"
+      ],
+      "score": 14,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3204041739",
+      "doi": "10.3390/ijerph181910154",
+      "title": "Unilateral and Bilateral Post-Activation Performance Enhancement on Jump Performance and Agility",
+      "year": 2021,
+      "cites": 22,
+      "type": "article",
+      "venue": "International Journal of Environmental Research and Public Health",
+      "authors": [
+        "Alejandro Escobar Hincapié",
+        "Carlos Alberto Agudelo Velásquez",
+        "Mariluz Ortiz Uribe",
+        "Camilo Andrés García Torres",
+        "Andrés Rojas-Jaramillo"
+      ],
+      "score": 14,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2791825165",
+      "doi": "10.2147/cia.s157911",
+      "title": "Feasibility of a community-based Functional Power Training program for older adults",
+      "year": 2018,
+      "cites": 24,
+      "type": "article",
+      "venue": "Clinical Interventions in Aging",
+      "authors": [
+        "Queenie Lin Ling Tan",
+        "Lilian Min Yen Chye",
+        "Daniella Hui Min Ng",
+        "Mei Sian Chong",
+        "Tze Pin Ng",
+        "Shiou Liang Wee"
+      ],
+      "score": 12,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3186422349",
+      "doi": "10.3390/ijerph18157735",
+      "title": "Effects of Power and Ballistic Training on Table Tennis Players’ Electromyography Changes",
+      "year": 2021,
+      "cites": 18,
+      "type": "article",
+      "venue": "International Journal of Environmental Research and Public Health",
+      "authors": [
+        "Amir Hossein Haghighi",
+        "Ali Zaferanieh",
+        "Seyed Alireza Hosseini Kakhak",
+        "Ali Maleki",
+        "Fabio Esposito",
+        "Emiliano Cè"
+      ],
+      "score": 11,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2623633884",
+      "doi": "10.1249/mss.0000000000001345",
+      "title": "Power Training–induced Increases in Muscle Activation during Gait in Old Adults",
+      "year": 2017,
+      "cites": 20,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Chantal M.I. Beijersbergen",
+        "Urs Granacher",
+        "Martijn Gäbler",
+        "Paul DeVita",
+        "Tibor Hortobágyi"
+      ],
+      "score": 10,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3083518049",
+      "doi": "10.3390/ijerph17186509",
+      "title": "Velocity Loss Thresholds Reliably Control Kinetic and Kinematic Outputs during Free Weight Resistance Training",
+      "year": 2020,
+      "cites": 18,
+      "type": "article",
+      "venue": "International Journal of Environmental Research and Public Health",
+      "authors": [
+        "Madison A. Pearson",
+        "Amador García‐Ramos",
+        "Matthew A. Morrison",
+        "Carlos Ramírez‐López",
+        "Nicholas Dalton‐Barron",
+        "Jonathon J. S. Weakley"
+      ],
+      "score": 10,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2327930009",
+      "doi": "10.1103/physreva.89.022707",
+      "title": "First-principles study of the threshold effect in the electronic stopping power of LiF and SiO2 for low-velocity protons and helium ions",
+      "year": 2014,
+      "cites": 24,
+      "type": "article",
+      "venue": "Physical Review A",
+      "authors": [
+        "Fei Mao",
+        "Chao Zhang",
+        "Jinxia Dai",
+        "Zhang Feng-Shou"
+      ],
+      "score": 10,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4401927004",
+      "doi": "10.33438/ijdshs.1491209",
+      "title": "Comparative Analysis of Plyometric Training Protocols in Volleyball: A Meta-Analysis",
+      "year": 2024,
+      "cites": 8,
+      "type": "review",
+      "venue": "International Journal of Disabilities Sports & Health Sciences",
+      "authors": [
+        "Sana Sharafat Ali",
+        "Israel Barrutia Barreto",
+        "Alper Cenk Gürkan"
+      ],
+      "score": 9,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2506954893",
+      "doi": "10.1155/2016/7316250",
+      "title": "The Effects of POWER Training in Young and Older Adults after Stroke",
+      "year": 2016,
+      "cites": 20,
+      "type": "article",
+      "venue": "Stroke Research and Treatment",
+      "authors": [
+        "Jennifer L. Hunnicutt",
+        "Stacey E. Aaron",
+        "Aaron E. Embry",
+        "Brian Cence",
+        "Patrick Morgan",
+        "Mark Goodman Bowden"
+      ],
+      "score": 9,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2313615085",
+      "doi": "10.1519/ssc.0b013e318276c36e",
+      "title": "Various Jump Training Styles for Improvement of Vertical Jump Performance",
+      "year": 2013,
+      "cites": 23,
+      "type": "article",
+      "venue": "Strength and conditioning journal",
+      "authors": [
+        "Mike Waller",
+        "Matthew J. Gersick",
+        "Dustin Holman"
+      ],
+      "score": 9,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4394931048",
+      "doi": "10.1177/17479541241244581",
+      "title": "The effects of velocity loss thresholds during resistance training on lower-limb performance enhancement: A systematic review with meta-analysis",
+      "year": 2024,
+      "cites": 7,
+      "type": "review",
+      "venue": "International Journal of Sports Science & Coaching",
+      "authors": [
+        "Bo-Ying Chen",
+        "Wei-Han Chen",
+        "Yu Liu",
+        "Nicholas J. Fiolo",
+        "Philip X. Fuchs",
+        "Chenfu Huang"
+      ],
+      "score": 8,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2009815364",
+      "doi": "10.1103/physreva.81.022902",
+      "title": "Stopping power of fluorides and semiconductor organic films for low-velocity protons",
+      "year": 2010,
+      "cites": 23,
+      "type": "article",
+      "venue": "Physical Review A",
+      "authors": [
+        "Laura N. Serkovic Loli",
+        "Esteban Alejandro Sánchez",
+        "Oscar Grizzi",
+        "N. R. Arista"
+      ],
+      "score": 8,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4413955410",
+      "doi": "10.47447/tjsm.0879",
+      "title": "Beyond the warm-up: Understanding the post-activation performance enhancement",
+      "year": 2025,
+      "cites": 9,
+      "type": "article",
+      "venue": "Turkish Journal of Sports Medicine",
+      "authors": [
+        "Taylan Aytaç",
+        "Ayşe KİN İŞLER"
+      ],
+      "score": 8,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4237586873",
+      "doi": "10.36905/jses.2021.04.08",
+      "title": "Does the warm-up effect subsequent post activation performance enhancement?",
+      "year": 2021,
+      "cites": 12,
+      "type": "article",
+      "venue": "The Journal of Sport and Exercise Science",
+      "authors": [
+        "Mathew O’Grady",
+        "Warren B. Young",
+        "Scott William Talpey",
+        "David George Behm"
+      ],
+      "score": 8,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2345681453",
+      "doi": "10.15314/tjse.20098",
+      "title": "Impact of plyometric training and weight training on vertical jumping ability",
+      "year": 2016,
+      "cites": 16,
+      "type": "article",
+      "venue": "Turkish Journal of Sport and Exercise",
+      "authors": [
+        "Jaswant Singh Thakur",
+        "Mukesh Kumar Mishra",
+        "Vishan Singh Rathore"
+      ],
+      "score": 7,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2052032478",
+      "doi": "10.1080/02640410802199771",
+      "title": "Effect of vibration training on neuromuscular output with ballistic knee extensions",
+      "year": 2008,
+      "cites": 18,
+      "type": "article",
+      "venue": "Journal of Sports Sciences",
+      "authors": [
+        "Jin Luo",
+        "Brian P. McNamara",
+        "Kieran Moran"
+      ],
+      "score": 6,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4321380451",
+      "doi": "10.1590/1517-8692202329012022_0605",
+      "title": "EFFECTS OF EXPLOSIVE STRENGTH TRAINING ON LOWER LIMBS IN TAEKWONDO ATHLETES",
+      "year": 2023,
+      "cites": 8,
+      "type": "article",
+      "venue": "Revista Brasileira de Medicina do Esporte",
+      "authors": [
+        "Dongqiang Zhang",
+        "Shaoyu Wang"
+      ],
+      "score": 6,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4401070578",
+      "doi": "10.1519/jsc.0000000000004874",
+      "title": "Velocity-Based Training Affects Function, Strength, and Power in Persons with Parkinson's Disease",
+      "year": 2024,
+      "cites": 7,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Caleb Calaway",
+        "Kylie J. Martinez",
+        "Ana Raquel Calzada Bichili",
+        "Joseph Caplan",
+        "William Milgrim",
+        "James Bryan Mann"
+      ],
+      "score": 6,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7125687970",
+      "doi": "10.3389/fphys.2025.1746516",
+      "title": "Comparative study of the effects of VBT training with different velocity loss thresholds on lower limb explosive force of adolescent sprinters",
+      "year": 2026,
+      "cites": 6,
+      "type": "article",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Jingmiao Wang",
+        "Zhuo Zeng",
+        "Quanhong Lu",
+        "Song Lin Yuan",
+        "Yunmei Chai"
+      ],
+      "score": 5,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4415812456",
+      "doi": "10.52165/sgj.17.3.397-420",
+      "title": "THE EFFECT OF PLYOMETRIC TRAINING ON GYMNASTS: A SYSTEMATIC REVIEW AND META-ANALYSIS",
+      "year": 2025,
+      "cites": 3,
+      "type": "article",
+      "venue": "Science of Gymnastics Journal",
+      "authors": [
+        "Yeray Rodriguez-Redondo",
+        "Jorge Carlos‐Vivas",
+        "Kiko Francisco León"
+      ],
+      "score": 4,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2068206251",
+      "doi": "10.2478/v10101-012-0020-2",
+      "title": "Effects of vertical, horizontal, and combination depth jump training on long jump performance",
+      "year": 2012,
+      "cites": 10,
+      "type": "article",
+      "venue": "Biomedical Human Kinetics",
+      "authors": [
+        "Dalwinder Singh",
+        "Sukhwinder Singh"
+      ],
+      "score": 4,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2462545717",
+      "doi": "10.1007/s13670-016-0176-7",
+      "title": "The Loss of Power and Need for Power Training in Older Adults",
+      "year": 2016,
+      "cites": 6,
+      "type": "review",
+      "venue": "Current Geriatrics Reports",
+      "authors": [
+        "Mário Inácio"
+      ],
+      "score": 3,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3121376479",
+      "doi": "10.1097/tgr.0000000000000300",
+      "title": "Power Training in Older Adults With Hip Osteoarthritis and Total Hip Arthroplasty",
+      "year": 2021,
+      "cites": 4,
+      "type": "article",
+      "venue": "Topics in Geriatric Rehabilitation",
+      "authors": [
+        "Kevin K. Chui",
+        "Frank T. Tudini",
+        "Marie B. Corkery",
+        "Sheng‐Che Yen"
+      ],
+      "score": 3,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4324102946",
+      "doi": "10.7752/jpes.2023.02056",
+      "title": "Post-activation performance enhancement: Acute effected after activation in kayak sprint",
+      "year": 2023,
+      "cites": 4,
+      "type": "article",
+      "venue": "Journal of Physical Education and Sport",
+      "authors": [
+        "Watunyou Khamros",
+        "Prasit Peepathum",
+        "Tanormsak Senakham",
+        "Sonthaya Sriramatr",
+        "Krirkwit Phongsri"
+      ],
+      "score": 3,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7196929879",
+      "doi": "10.1371/journal.pone.0355738",
+      "title": "Post activation performance enhancement effects on countermovement jumps in men and women",
+      "year": 2026,
+      "cites": 3,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Gabriel Felipe Arantes Bertochi",
+        "Márcio Fernando Tasinafo Júnior",
+        "Leonardo Lima",
+        "Kazunori Nosaka",
+        "Enrico Fuini Puggina"
+      ],
+      "score": 3,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4389434789",
+      "doi": "10.46439/rehabilitation.4.023",
+      "title": "Power training in older adults: A pilot and feasibility study",
+      "year": 2023,
+      "cites": 3,
+      "type": "article",
+      "venue": "Journal of Rehabilitation Research and Practice",
+      "authors": [
+        "Mohamed el Hadouchi",
+        "Henri Kiers",
+        "Brittany A Boerstra",
+        "Roos Pijpers",
+        "Cindy Veenhof",
+        "Jaap H. van Dieën"
+      ],
+      "score": 2,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4249257493",
+      "doi": "10.37506/ijfmt.v14i2.2749",
+      "title": "Effect of Plyometric Training on Vertical and Horizontal Jump in Recreational Athletes Indulging in Jumping Activities",
+      "year": 2020,
+      "cites": 3,
+      "type": "article",
+      "venue": "Indian Journal of Forensic Medicine & Toxicology",
+      "authors": [
+        "Prina Patel"
+      ],
+      "score": 2,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4389254018",
+      "doi": "10.1590/1517-8692202329012022_0696",
+      "title": "EXPLOSIVE STRENGTH TRAINING UNDER LOWER LIMBS IN SOCCER",
+      "year": 2023,
+      "cites": 3,
+      "type": "article",
+      "venue": "Revista Brasileira de Medicina do Esporte",
+      "authors": [
+        "Zuo Xu"
+      ],
+      "score": 2,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4308984135",
+      "doi": "10.1590/1517-8692202329012022_0316",
+      "title": "INFLUENCE OF EXPLOSIVE STRENGTH TRAINING ON LOWER LIMBS OF BADMINTON ATHLETES",
+      "year": 2023,
+      "cites": 3,
+      "type": "article",
+      "venue": "Revista Brasileira de Medicina do Esporte",
+      "authors": [
+        "Bing Xiong"
+      ],
+      "score": 2,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4403491519",
+      "doi": "10.4081/ejtm.2024.12888",
+      "title": "Prescription criteria and effects of explosive strength training in indoor soccer players: a systematic review",
+      "year": 2024,
+      "cites": 2,
+      "type": "review",
+      "venue": "European Journal of Translational Myology",
+      "authors": [
+        "Ana Belén Guzman",
+        "Rubén Vidal-Espinoza",
+        "Luis Urzua-Alul",
+        "Luis Felipe Castelli Correia de Campos",
+        "José Fuentes-López",
+        "Camilo Urra-Albornoz"
+      ],
+      "score": 2,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2503661501",
+      "doi": "10.1515/ijdhd-2015-0011",
+      "title": "Alterations in body composition, capillary glucose and functionality during explosive strength training in older women",
+      "year": 2015,
+      "cites": 5,
+      "type": "article",
+      "venue": "International Journal on Disability and Human Development",
+      "authors": [
+        "Jhon Fredy Ramírez Villada",
+        "Henry Humberto León-Ariza",
+        "Alveiro Sánchez Jiménez",
+        "Celia Mónica Sepúlveda"
+      ],
+      "score": 2,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7153995879",
+      "doi": "10.1371/journal.pone.0347298",
+      "title": "Effect of different velocity loss thresholds during a resistance training program on jump and sprint performances in trained female athletes",
+      "year": 2026,
+      "cites": 2,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Hiroki Kambara",
+        "Kazuhiro Sakamoto",
+        "Yuya Watanabe",
+        "Mitsuo Neya"
+      ],
+      "score": 2,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3124516458",
+      "doi": "10.1097/tgr.0000000000000298",
+      "title": "Power Training in Older Adults With Knee Osteoarthritis",
+      "year": 2021,
+      "cites": 2,
+      "type": "article",
+      "venue": "Topics in Geriatric Rehabilitation",
+      "authors": [
+        "Marie B. Corkery",
+        "Craig P. Hensley",
+        "Margaret K. Danilovich",
+        "Victoria S. Davila",
+        "Kevin K. Chui"
+      ],
+      "score": 1,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7160176993",
+      "doi": "10.26858/cpjok.v18i1.617",
+      "title": "The Effect of Jump Rope Training on Vertical Jump Height in Female Volleyball Extracurricular Students",
+      "year": 2026,
+      "cites": 1,
+      "type": "article",
+      "venue": "COMPETITOR: Jurnal Pendidikan Kepelatihan Olahraga",
+      "authors": [
+        "Intan Nilam Sari",
+        "Noortje Anita Kumaat",
+        "Andun Sudijandoko",
+        "Heri Wahyudi"
+      ],
+      "score": 1,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7166883958",
+      "doi": "10.29359/bjhpa.18.2.02",
+      "title": "The effects of ballistic resistance training on upper-limb power and reaction time in youth épée fencers",
+      "year": 2026,
+      "cites": 1,
+      "type": "article",
+      "venue": "Baltic Journal of Health and Physical Activity",
+      "authors": [
+        "Mahmoud Sallam",
+        "Mazin Hasan Alhasany",
+        "Hachin Chani",
+        "Ghofran Basheer",
+        "Bushra Al-Hammashi",
+        "Gaffar Saad"
+      ],
+      "score": 1,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4406618097",
+      "doi": "10.3390/jfmk10010037",
+      "title": "Effect of Different Reduced Training Frequencies After 12 Weeks of Concurrent Ballistic and Aerobic Training on Muscle Power and Triceps Brachii Muscle Architecture",
+      "year": 2025,
+      "cites": 1,
+      "type": "article",
+      "venue": "Journal of Functional Morphology and Kinesiology",
+      "authors": [
+        "Thomas Mpampoulis",
+        "Spyridon K. Methenitis",
+        "Angeliki-Nikoletta E. Stasinaki",
+        "Nikolaos D. Zaras",
+        "Gregory C. Bogdanis",
+        "Gerasimos D. Terzis"
+      ],
+      "score": 1,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7219580869",
+      "doi": "10.26400/sp/56/6",
+      "title": "The effect of ballistic training using different resistances in the development of explosive power, which is characterized by speed and accuracy of smashing volleyball performance.",
+      "year": 2023,
+      "cites": 1,
+      "type": "article",
+      "venue": "Journal of Sport Science",
+      "authors": [
+        "م.م فراس طه شلال",
+        "م.م فراس حسين فياض",
+        "م. العاب مصطفى حمودي مزهر",
+        "Firas Taha Shalal",
+        "Firas Hussein Fayyad",
+        "Mostafa Hamoudi Mazhar"
+      ],
+      "score": 1,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3025484165",
+      "doi": "10.21608/jass.2014.84785",
+      "title": "Effects of Ballistic Resistance Training on Swimming Start",
+      "year": 2014,
+      "cites": 3,
+      "type": "article",
+      "venue": "Journal of Applied Sports Science",
+      "authors": [
+        "Nashwa Mahmoud Wahdan",
+        "Azza Abdelmonsef"
+      ],
+      "score": 1,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3047366649",
+      "doi": "10.5281/zenodo.3878761",
+      "title": "INVESTIGATION OF THE EFFECTS OF EXPLOSIVE STRENGTH TRAINING ON PHYSICAL AND PHYSIOLOGICAL CAPACITIES OF FUTSAL PLAYERS",
+      "year": 2020,
+      "cites": 2,
+      "type": "article",
+      "venue": "European Journal of Literature, Language and Linguistics Studies - Open Journal Systems",
+      "authors": [
+        "Ömer Zambak"
+      ],
+      "score": 1,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7134888801",
+      "doi": "10.3389/fspor.2026.1772269",
+      "title": "Comparison of post-activation performance enhancement in the lower limbs of short sprinters based on two velocity loss thresholds",
+      "year": 2026,
+      "cites": 1,
+      "type": "article",
+      "venue": "Frontiers in Sports and Active Living",
+      "authors": [
+        "Xiaohan Wang",
+        "Sidan Lu",
+        "Xinsong Cheng",
+        "Junjie He",
+        "Jianheng Wei",
+        "Qihao Sun"
+      ],
+      "score": 1,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7208729506",
+      "doi": "10.3389/fspor.2026.1836628",
+      "title": "Rating of perceived exertion as an indirect indicator of velocity loss during power back squat exercise with moderate loads",
+      "year": 2026,
+      "cites": 1,
+      "type": "article",
+      "venue": "Frontiers in Sports and Active Living",
+      "authors": [
+        "Hanye Zhao",
+        "Takanori Kurokawa",
+        "Masayoshi Tajima",
+        "Zijian Liu",
+        "Junichi Okada"
+      ],
+      "score": 1,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7131364271",
+      "doi": "10.3389/fphys.2026.1725012",
+      "title": "Effect of velocity loss squat induced post-activation performance enhancement on lower limb explosive power in sprinters",
+      "year": 2026,
+      "cites": 1,
+      "type": "article",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Jiawei Sun",
+        "Deng Lin",
+        "Shiyi Xu",
+        "Jianing Gu",
+        "Jiayi Li",
+        "Ruofei Wang"
+      ],
+      "score": 1,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4414083572",
+      "doi": "10.1123/ijspp.2025-0140",
+      "title": "Acute Metabolic and Muscle Oxygenation Responses to Different Eccentric Tempos Under a Fixed Velocity-Loss Threshold in Squat",
+      "year": 2025,
+      "cites": 1,
+      "type": "article",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Kuan-Tsen Yeh",
+        "Hung‐Wen Liu",
+        "Hao-Chien Cheng"
+      ],
+      "score": 1,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7220702365",
+      "doi": "10.3389/fphys.2026.1893020",
+      "title": "Effects of different velocity loss thresholds during resistance training on jump and sprint performance in trained populations: a systematic review and three-level meta-analysis",
+      "year": 2026,
+      "cites": 1,
+      "type": "review",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Jie Zhang",
+        "Shan Zhang",
+        "燕 崔",
+        "Yijie Huang",
+        "Yiran Dan",
+        "Xiuling Wu"
+      ],
+      "score": 1,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7165193515",
+      "doi": "10.5281/zenodo.20748079",
+      "title": "2107113846-sketch/plyometric-cmj-meta-analysis: nitial release – Meta-analysis of plyometric training effects on countermovement jump height",
+      "year": 2026,
+      "cites": 0,
+      "type": "review",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "authors": [
+        "Mike"
+      ],
+      "score": 0,
+      "queries": [
+        "plyometric training meta-analysis"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3003989187",
+      "doi": "10.1249/fit.0000000000000242",
+      "title": "MEDICINE BALL POWER TRAINING EXERCISES FOR OLDER ADULTS",
+      "year": 2016,
+      "cites": 0,
+      "type": "article",
+      "venue": "ACSMʼs Health & Fitness Journal",
+      "authors": [
+        "Christian J. Thompson"
+      ],
+      "score": 0,
+      "queries": [
+        "power training older adults"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7167713628",
+      "doi": "10.5281/zenodo.21265643",
+      "title": "Rate of Force Development & Explosive Load",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "authors": [
+        "Neeraj Mehta"
+      ],
+      "score": 0,
+      "queries": [
+        "rate of force development"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7225466254",
+      "doi": "10.15294/active.v15i3.59200",
+      "title": "Effect of Jump Box Training on Volleyball Athletes’ Vertical Jump Height",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "ACTIVE: Journal of Physical Education, Sport, Health and Recreation",
+      "authors": [
+        "Zakiya Fatan Nahdiyana",
+        "Agus Budi Raharjo"
+      ],
+      "score": 0,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2297199533",
+      "doi": "10.1519/jsc.0000000000001403",
+      "title": "Influence of Knee-to-Feet Jump Training on Vertical Jump and Hang Clean Performance",
+      "year": 2016,
+      "cites": 1,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Laura Stark",
+        "Karla Pickett",
+        "Michael Bird",
+        "Adam C. King"
+      ],
+      "score": 0,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4397038718",
+      "doi": "10.21275/sr23426154026",
+      "title": "Effect of Counter Movement Jump Training on Vertical Jump Performance among Kabaddi Players",
+      "year": 2023,
+      "cites": 0,
+      "type": "article",
+      "venue": "International Journal of Science and Research (IJSR)",
+      "authors": [
+        "Parth M Patel Sarfaraznawaz"
+      ],
+      "score": 0,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7213472863",
+      "doi": "10.67322/cpjok.v18i3.1078",
+      "title": "Effect of Plyometric Skipping and Knee Tuck Jump Training On The Vertical Jump Ability in the Volleyball",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "COMPETITOR: Jurnal Pendidikan Kepelatihan Olahraga",
+      "authors": [
+        "Tangguh Maulana Baharizki",
+        "Agung Wahyudi"
+      ],
+      "score": 0,
+      "queries": [
+        "jump training vertical jump"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4385881516",
+      "doi": "10.22271/kheljournal.2023.v10.i4d.3037",
+      "title": "Influence of ballistic-power training on selected strength parameters and playing ability of cricket players",
+      "year": 2023,
+      "cites": 0,
+      "type": "article",
+      "venue": "International Journal of Physical Education, Sports and Health",
+      "authors": [
+        "M Sankar",
+        "A Mahaboobjan"
+      ],
+      "score": 0,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7160430654",
+      "doi": "10.13140/rg.2.2.33551.34723",
+      "title": "IMPACT OF BALLISTIC SIX PLYOMETRIC TRAINING ON UPPER EXTREMITY POWER IN AMATURE BADMINTON PLAYERS",
+      "year": 2025,
+      "cites": 0,
+      "type": "article",
+      "venue": null,
+      "authors": [
+        "Noopur Bhatt"
+      ],
+      "score": 0,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7110504275",
+      "doi": "10.1249/01.mss.0001261004.06523.bd",
+      "title": "Rotc Physical Training Does Not Confer Benefits To Power In A Resisted-ballistic Exercise Test",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Nadia Havens",
+        "Adam J. Sterczala",
+        "Evan D. Feigel",
+        "Mita T. Lovalekar",
+        "Christopher K. Kargl",
+        "Kelly H. Mroz"
+      ],
+      "score": 0,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4393243446",
+      "doi": "10.24271/jgu.2022.163856619",
+      "title": "The Effect of Ballistic Training with Weights Approach on Explosive Power Improvement, Attention Focus and the Accuracy of Smash serf in Volleyball",
+      "year": 2022,
+      "cites": 0,
+      "type": "article",
+      "venue": "Evaluation Study of Three Diagnostic Methods for Helicobacter pylori Infection",
+      "authors": [
+        "Ali Taha"
+      ],
+      "score": 0,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7247783545",
+      "doi": "10.7575/aiac.ijkss.v.14n.4p.46",
+      "title": "Effects of a Six-Week Ballistic Training Program on Explosive Power and Vault-Related Kinematics in Novice Male University Gymnasts: A Controlled Quasi-Experimental Study",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "International Journal of Kinesiology and Sports Science",
+      "authors": [
+        "Sumaia Ikhwaileh",
+        "Nehad Mohammad Makhadmeh",
+        "Mohammad Abu Al Keshek",
+        "Majdoleen Obeidat",
+        "Basma Abd El-Ghazaw",
+        "Fadi Fayyad"
+      ],
+      "score": 0,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3006910094",
+      "doi": "10.34256/ijpefs2011",
+      "title": "The acute effects of intracomplex rest intervals on rate of force development and ballistic performance responses following strength-power complex training in talent-identified adolescent rugby players",
+      "year": 2020,
+      "cites": 0,
+      "type": "article",
+      "venue": "International Journal of Physical Education, Fitness and Sports",
+      "authors": [
+        "Samuel John Collins",
+        "Jeremy A. Moody",
+        "Joseph I. Esformes"
+      ],
+      "score": 0,
+      "queries": [
+        "ballistic training power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4290679360",
+      "doi": "10.5281/zenodo.569400",
+      "title": "Effect Of Explosive Strength Training On Selected Biomotor Variables Of Collegiate Football Players",
+      "year": 2017,
+      "cites": 0,
+      "type": "article",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "authors": [
+        "Adarsh Murali Adarsh Murali",
+        "M. Rajashekaran"
+      ],
+      "score": 0,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7154569054",
+      "doi": "10.36713/epra27132",
+      "title": "EFFECT OF EXPLOSIVE STRENGTH TRAINING ON SELECTED PHYSICAL FITNESS VARIABLES OF INTERCOLLEGIATE MALE CRICKET BOWLERSEFFECT OF EXPLOSIVE STRENGTH TRAINING ON SELECTED PHYSICAL FITNESS VARIABLES OF INTERCOLLEGIATE MALE CRICKET BOWLERS",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "EPRA International Journal of Multidisciplinary Research (IJMR)",
+      "authors": [
+        "Sri. N.Ajith",
+        "P. Senthilkumar"
+      ],
+      "score": 0,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2469334841",
+      "doi": "10.1249/01.mss.0000486358.39688.0e",
+      "title": "Twelve Weeks Of Explosive Strength Training Increases Both Maximal And Explosive Voluntary Torque Production",
+      "year": 2016,
+      "cites": 0,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Thomas Grant Balshaw",
+        "Garry J. Massey",
+        "Tom Maden‐Wilkinson",
+        "Neale Anthony Tillin",
+        "Jonathan P. Folland"
+      ],
+      "score": 0,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4231631027",
+      "doi": "10.31525/ct1-nct04289844",
+      "title": "Elastic-explosive Strength Training Combined With Active Joint Mobilizations in Basketball Players",
+      "year": 2020,
+      "cites": 0,
+      "type": "article",
+      "venue": "Case Medical Research",
+      "authors": [],
+      "score": 0,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4407113848",
+      "doi": "10.61463/ijset.vol.13.issue1.118",
+      "title": "Impact of Explosive Strength Training on Performance and Injury Prevention in Cricket Fast Bowlers",
+      "year": 2025,
+      "cites": 0,
+      "type": "article",
+      "venue": "International Journal of Science Engineering and Technology",
+      "authors": [
+        "B. Prabakar"
+      ],
+      "score": 0,
+      "queries": [
+        "explosive strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4408329069",
+      "doi": "10.1080/10420150.2025.2474970",
+      "title": "Exploring graphene stopping power for protons. Apparent velocity threshold and unexpected high values in the proton electronic energy loss in monolayer and bilayer graphene films",
+      "year": 2025,
+      "cites": 0,
+      "type": "article",
+      "venue": "Radiation effects and defects in solids",
+      "authors": [
+        "Mario Mery",
+        "Juan David Uribe",
+        "Bernardo Fierro",
+        "Jorge E. Valdés",
+        "Vladimir A. Esaulov"
+      ],
+      "score": 0,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7212385211",
+      "doi": "10.1186/s13102-026-02067-z",
+      "title": "Does baseline strength influence adaptations to velocity loss threshold-based resistance training?",
+      "year": 2026,
+      "cites": 0,
+      "type": "review",
+      "venue": "BMC Sports Science, Medicine and Rehabilitation",
+      "authors": [
+        "Junjie Tao",
+        "Tianyuan He",
+        "Xinjun Chen",
+        "Lin Xie",
+        "Jiaxin He",
+        "Kelin Huo"
+      ],
+      "score": 0,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7207668134",
+      "doi": "10.3389/fphys.2026.1828882",
+      "title": "Delayed lead straight punch performance following resistance priming with different velocity-loss thresholds in highly trained boxers",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Yinkai Zhang",
+        "Xiaoyu Liu",
+        "Jinxuan Bao",
+        "Xinbi Zhang",
+        "Penglin Diao",
+        "Guoding Sun"
+      ],
+      "score": 0,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2062004016",
+      "doi": "10.1016/j.nimb.2009.06.071",
+      "title": "Influence of velocity difference of correlated particles on the stopping power and vicinage effect",
+      "year": 2009,
+      "cites": 1,
+      "type": "article",
+      "venue": "Nuclear Instruments and Methods in Physics Research Section B Beam Interactions with Materials and Atoms",
+      "authors": [
+        "Jean de Dieu Mugiraneza",
+        "Gaolong Zhang",
+        "Xiaoyun Le",
+        "Liying Wang",
+        "Cui-Hua Rong",
+        "Ying Wang"
+      ],
+      "score": 0,
+      "queries": [
+        "velocity loss threshold power"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4412038061",
+      "doi": "10.61186/aassjournal.1475",
+      "title": "Post-Activation Performance Enhancement of Croatian Track and Field Athletes",
+      "year": 2025,
+      "cites": 0,
+      "type": "article",
+      "venue": "Annals of Applied Sport Science",
+      "authors": [
+        "Hrvoje Ajman",
+        "Atila Salaj",
+        "Zoran Spoljaric"
+      ],
+      "score": 0,
+      "queries": [
+        "post-activation performance enhancement"
+      ]
+    }
+  ]
+}

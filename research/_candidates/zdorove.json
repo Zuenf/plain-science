@@ -1,0 +1,5831 @@
+{
+  "slug": "zdorove",
+  "title": "Жить дольше и лучше",
+  "queries": [
+    "physical activity all-cause mortality",
+    "resistance training mortality",
+    "muscle strength all-cause mortality",
+    "daily steps mortality",
+    "exercise depression",
+    "resistance training cognitive function",
+    "grip strength mortality",
+    "sedentary behavior mortality",
+    "exercise cancer risk",
+    "cardiorespiratory fitness all-cause mortality"
+  ],
+  "total": 277,
+  "picked": [
+    {
+      "id": "https://openalex.org/W2139219244",
+      "doi": "10.1001/jama.2009.681",
+      "title": "Cardiorespiratory Fitness as a Quantitative Predictor of All-Cause Mortality and Cardiovascular Events in Healthy Men and Women: A Meta-analysis",
+      "year": 2009,
+      "cites": 3907,
+      "type": "article",
+      "venue": "JAMA",
+      "authors": [
+        "Satoru Kodama",
+        "Kazumi Saito",
+        "Shiro Tanaka",
+        "Miho Maki",
+        "Yoko Yachi",
+        "Mihoko Asumi"
+      ],
+      "score": 1735,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2995753449",
+      "doi": "10.1002/14651858.cd004366.pub7",
+      "title": "Exercise for depression",
+      "year": 2013,
+      "cites": 1792,
+      "type": "review",
+      "venue": "Cochrane Database of Systematic Reviews",
+      "authors": [
+        "Andrew J Clegg",
+        "James Edward Hill",
+        "Donncha S. Mullin",
+        "Catherine Harris",
+        "C Smith",
+        "Catherine Elizabeth Lightbody"
+      ],
+      "score": 700,
+      "queries": [
+        "exercise depression",
+        "exercise depression",
+        "exercise depression",
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4214876227",
+      "doi": "10.1016/s2468-2667(21)00302-9",
+      "title": "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts",
+      "year": 2022,
+      "cites": 762,
+      "type": "review",
+      "venue": "The Lancet Public Health",
+      "authors": [
+        "Amanda E. Paluch",
+        "Shivangi Bajpai",
+        "David R. Bassett",
+        "Mercedes R. Carnethon",
+        "Ulf Ekelund",
+        "Kelly R. Evenson"
+      ],
+      "score": 695,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2399049602",
+      "doi": "10.1016/j.jad.2016.03.063",
+      "title": "Exercise as a treatment for depression: A meta-analysis",
+      "year": 2016,
+      "cites": 1075,
+      "type": "review",
+      "venue": "Journal of Affective Disorders",
+      "authors": [
+        "Siri Kvam",
+        "Catrine Lykkedrang Kleppe",
+        "Inger Hilde Nordhus",
+        "Anders Hovland"
+      ],
+      "score": 660,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2137481992",
+      "doi": "10.1097/hjr.0b013e3282f55e09",
+      "title": "Association of physical activity with all-cause and cardiovascular mortality: a systematic review and meta-analysis",
+      "year": 2008,
+      "cites": 1359,
+      "type": "review",
+      "venue": "European Journal of Cardiovascular Prevention & Rehabilitation",
+      "authors": [
+        "Marc Nocon",
+        "Theresa Hiemann",
+        "Falk Müller‐Riemenschneider",
+        "Frank Thalau",
+        "Stephanie Roll",
+        "Stefan N. Willich"
+      ],
+      "score": 581,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2161532375",
+      "doi": "10.1007/s00702-008-0092-x",
+      "title": "Physical activity, exercise, depression and anxiety disorders",
+      "year": 2008,
+      "cites": 1829,
+      "type": "review",
+      "venue": "Journal of Neural Transmission",
+      "authors": [
+        "Andreas Ströhle"
+      ],
+      "score": 579,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4385684774",
+      "doi": "10.1093/eurjpc/zwad229",
+      "title": "The association between daily step count and all-cause and cardiovascular mortality: a meta-analysis",
+      "year": 2023,
+      "cites": 511,
+      "type": "review",
+      "venue": "European Journal of Preventive Cardiology",
+      "authors": [
+        "Maciej Banach",
+        "Joanna Lewek",
+        "Stanisław Surma",
+        "Peter Edward Penson",
+        "Amirhossein Sahebkar",
+        "Seth Shay Martin"
+      ],
+      "score": 507,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2124173430",
+      "doi": "10.1093/ije/dyr112",
+      "title": "Domains of physical activity and all-cause mortality: systematic review and dose–response meta-analysis of cohort studies",
+      "year": 2011,
+      "cites": 1007,
+      "type": "review",
+      "venue": "International Journal of Epidemiology",
+      "authors": [
+        "G Samitz",
+        "Matthias Egger",
+        "Marcel Zwahlen"
+      ],
+      "score": 486,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2792158605",
+      "doi": "10.1136/bmj.k1651",
+      "title": "Associations of grip strength with cardiovascular, respiratory, and cancer outcomes and all cause mortality: prospective cohort study of half a million UK Biobank participants",
+      "year": 2018,
+      "cites": 952,
+      "type": "article",
+      "venue": "BMJ",
+      "authors": [
+        "Carlos A. Celis-Morales",
+        "Paul I. Welsh",
+        "Donald M. Lyall",
+        "Lewis Steell",
+        "Fanny Emily Petermann-Rocha",
+        "Jana J. Anderson"
+      ],
+      "score": 486,
+      "queries": [
+        "muscle strength all-cause mortality",
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2945136105",
+      "doi": "10.1249/mss.0000000000001939",
+      "title": "Physical Activity, All-Cause and Cardiovascular Mortality, and Cardiovascular Disease",
+      "year": 2019,
+      "cites": 816,
+      "type": "review",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "William E. Kraus",
+        "Kenneth E. Powell",
+        "William L. Haskell",
+        "Kathleen F. Janz",
+        "Wayne W. Campbell",
+        "John Michael Jakicic"
+      ],
+      "score": 443,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3012745165",
+      "doi": "10.1001/jama.2020.1382",
+      "title": "Association of Daily Step Count and Step Intensity With Mortality Among US Adults",
+      "year": 2020,
+      "cites": 747,
+      "type": "article",
+      "venue": "JAMA",
+      "authors": [
+        "Pedro F. Saint‐Maurice",
+        "Richard P. Troiano",
+        "David R. Bassett",
+        "Barry I. Graubard",
+        "Susan A. Carlson",
+        "Eric J. Shiroma"
+      ],
+      "score": 434,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2511876639",
+      "doi": "10.1161/cir.0000000000000440",
+      "title": "Sedentary Behavior and Cardiovascular Morbidity and Mortality: A Science Advisory From the American Heart Association",
+      "year": 2016,
+      "cites": 899,
+      "type": "review",
+      "venue": "Circulation",
+      "authors": [
+        "Deborah Rohm Young",
+        "Marie‐France Hivert",
+        "Sofiya Alhassan",
+        "Sarah M. Camhi",
+        "Jane F. Ferguson",
+        "Peter Todd Katzmarzyk"
+      ],
+      "score": 409,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2156248782",
+      "doi": "10.1378/chest.10-2521",
+      "title": "Physical Activity Is the Strongest Predictor of All-Cause Mortality in Patients With COPD: A prospective cohort study",
+      "year": 2011,
+      "cites": 1132,
+      "type": "article",
+      "venue": "CHEST Journal",
+      "authors": [
+        "Benjamin Waschki",
+        "Anne‐Marie Kirsten",
+        "Olaf Holz",
+        "Kai-Christian Müller",
+        "Thorsten Meyer",
+        "Henrik Watz"
+      ],
+      "score": 404,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4206425173",
+      "doi": "10.3390/ijerph19020874",
+      "title": "A Review on Aging, Sarcopenia, Falls, and Resistance Training in Community-Dwelling Older Adults",
+      "year": 2022,
+      "cites": 583,
+      "type": "review",
+      "venue": "International Journal of Environmental Research and Public Health",
+      "authors": [
+        "Filipe Fernandes Rodrigues",
+        "Christophe Domingos",
+        "Diogo Monteiro",
+        "Pedro Morouço"
+      ],
+      "score": 394,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2136613493",
+      "doi": "10.2190/pm.41.1.c",
+      "title": "Exercise for the Treatment of Depression and Anxiety",
+      "year": 2011,
+      "cites": 1086,
+      "type": "review",
+      "venue": "The International Journal of Psychiatry in Medicine",
+      "authors": [
+        "Peter J. Carek",
+        "Sarah E. Laibstain",
+        "Stephen M. Carek"
+      ],
+      "score": 388,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2754072676",
+      "doi": "10.7326/m17-0212",
+      "title": "Patterns of Sedentary Behavior and Mortality in U.S. Middle-Aged and Older Adults: A National Cohort Study",
+      "year": 2017,
+      "cites": 807,
+      "type": "article",
+      "venue": "Annals of Internal Medicine",
+      "authors": [
+        "Keith M. Diaz",
+        "Virginia J. Howard",
+        "Brent Hutto",
+        "Natalie Colabianchi",
+        "John E. Vena",
+        "Monika M. Safford"
+      ],
+      "score": 388,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    }
+  ],
+  "all": [
+    {
+      "id": "https://openalex.org/W2139219244",
+      "doi": "10.1001/jama.2009.681",
+      "title": "Cardiorespiratory Fitness as a Quantitative Predictor of All-Cause Mortality and Cardiovascular Events in Healthy Men and Women: A Meta-analysis",
+      "year": 2009,
+      "cites": 3907,
+      "type": "article",
+      "venue": "JAMA",
+      "authors": [
+        "Satoru Kodama",
+        "Kazumi Saito",
+        "Shiro Tanaka",
+        "Miho Maki",
+        "Yoko Yachi",
+        "Mihoko Asumi"
+      ],
+      "score": 1735,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2995753449",
+      "doi": "10.1002/14651858.cd004366.pub7",
+      "title": "Exercise for depression",
+      "year": 2013,
+      "cites": 1792,
+      "type": "review",
+      "venue": "Cochrane Database of Systematic Reviews",
+      "authors": [
+        "Andrew J Clegg",
+        "James Edward Hill",
+        "Donncha S. Mullin",
+        "Catherine Harris",
+        "C Smith",
+        "Catherine Elizabeth Lightbody"
+      ],
+      "score": 700,
+      "queries": [
+        "exercise depression",
+        "exercise depression",
+        "exercise depression",
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4214876227",
+      "doi": "10.1016/s2468-2667(21)00302-9",
+      "title": "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts",
+      "year": 2022,
+      "cites": 762,
+      "type": "review",
+      "venue": "The Lancet Public Health",
+      "authors": [
+        "Amanda E. Paluch",
+        "Shivangi Bajpai",
+        "David R. Bassett",
+        "Mercedes R. Carnethon",
+        "Ulf Ekelund",
+        "Kelly R. Evenson"
+      ],
+      "score": 695,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2399049602",
+      "doi": "10.1016/j.jad.2016.03.063",
+      "title": "Exercise as a treatment for depression: A meta-analysis",
+      "year": 2016,
+      "cites": 1075,
+      "type": "review",
+      "venue": "Journal of Affective Disorders",
+      "authors": [
+        "Siri Kvam",
+        "Catrine Lykkedrang Kleppe",
+        "Inger Hilde Nordhus",
+        "Anders Hovland"
+      ],
+      "score": 660,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2137481992",
+      "doi": "10.1097/hjr.0b013e3282f55e09",
+      "title": "Association of physical activity with all-cause and cardiovascular mortality: a systematic review and meta-analysis",
+      "year": 2008,
+      "cites": 1359,
+      "type": "review",
+      "venue": "European Journal of Cardiovascular Prevention & Rehabilitation",
+      "authors": [
+        "Marc Nocon",
+        "Theresa Hiemann",
+        "Falk Müller‐Riemenschneider",
+        "Frank Thalau",
+        "Stephanie Roll",
+        "Stefan N. Willich"
+      ],
+      "score": 581,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2161532375",
+      "doi": "10.1007/s00702-008-0092-x",
+      "title": "Physical activity, exercise, depression and anxiety disorders",
+      "year": 2008,
+      "cites": 1829,
+      "type": "review",
+      "venue": "Journal of Neural Transmission",
+      "authors": [
+        "Andreas Ströhle"
+      ],
+      "score": 579,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4385684774",
+      "doi": "10.1093/eurjpc/zwad229",
+      "title": "The association between daily step count and all-cause and cardiovascular mortality: a meta-analysis",
+      "year": 2023,
+      "cites": 511,
+      "type": "review",
+      "venue": "European Journal of Preventive Cardiology",
+      "authors": [
+        "Maciej Banach",
+        "Joanna Lewek",
+        "Stanisław Surma",
+        "Peter Edward Penson",
+        "Amirhossein Sahebkar",
+        "Seth Shay Martin"
+      ],
+      "score": 507,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2124173430",
+      "doi": "10.1093/ije/dyr112",
+      "title": "Domains of physical activity and all-cause mortality: systematic review and dose–response meta-analysis of cohort studies",
+      "year": 2011,
+      "cites": 1007,
+      "type": "review",
+      "venue": "International Journal of Epidemiology",
+      "authors": [
+        "G Samitz",
+        "Matthias Egger",
+        "Marcel Zwahlen"
+      ],
+      "score": 486,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2792158605",
+      "doi": "10.1136/bmj.k1651",
+      "title": "Associations of grip strength with cardiovascular, respiratory, and cancer outcomes and all cause mortality: prospective cohort study of half a million UK Biobank participants",
+      "year": 2018,
+      "cites": 952,
+      "type": "article",
+      "venue": "BMJ",
+      "authors": [
+        "Carlos A. Celis-Morales",
+        "Paul I. Welsh",
+        "Donald M. Lyall",
+        "Lewis Steell",
+        "Fanny Emily Petermann-Rocha",
+        "Jana J. Anderson"
+      ],
+      "score": 486,
+      "queries": [
+        "muscle strength all-cause mortality",
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2945136105",
+      "doi": "10.1249/mss.0000000000001939",
+      "title": "Physical Activity, All-Cause and Cardiovascular Mortality, and Cardiovascular Disease",
+      "year": 2019,
+      "cites": 816,
+      "type": "review",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "William E. Kraus",
+        "Kenneth E. Powell",
+        "William L. Haskell",
+        "Kathleen F. Janz",
+        "Wayne W. Campbell",
+        "John Michael Jakicic"
+      ],
+      "score": 443,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3012745165",
+      "doi": "10.1001/jama.2020.1382",
+      "title": "Association of Daily Step Count and Step Intensity With Mortality Among US Adults",
+      "year": 2020,
+      "cites": 747,
+      "type": "article",
+      "venue": "JAMA",
+      "authors": [
+        "Pedro F. Saint‐Maurice",
+        "Richard P. Troiano",
+        "David R. Bassett",
+        "Barry I. Graubard",
+        "Susan A. Carlson",
+        "Eric J. Shiroma"
+      ],
+      "score": 434,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2511876639",
+      "doi": "10.1161/cir.0000000000000440",
+      "title": "Sedentary Behavior and Cardiovascular Morbidity and Mortality: A Science Advisory From the American Heart Association",
+      "year": 2016,
+      "cites": 899,
+      "type": "review",
+      "venue": "Circulation",
+      "authors": [
+        "Deborah Rohm Young",
+        "Marie‐France Hivert",
+        "Sofiya Alhassan",
+        "Sarah M. Camhi",
+        "Jane F. Ferguson",
+        "Peter Todd Katzmarzyk"
+      ],
+      "score": 409,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2156248782",
+      "doi": "10.1378/chest.10-2521",
+      "title": "Physical Activity Is the Strongest Predictor of All-Cause Mortality in Patients With COPD: A prospective cohort study",
+      "year": 2011,
+      "cites": 1132,
+      "type": "article",
+      "venue": "CHEST Journal",
+      "authors": [
+        "Benjamin Waschki",
+        "Anne‐Marie Kirsten",
+        "Olaf Holz",
+        "Kai-Christian Müller",
+        "Thorsten Meyer",
+        "Henrik Watz"
+      ],
+      "score": 404,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4206425173",
+      "doi": "10.3390/ijerph19020874",
+      "title": "A Review on Aging, Sarcopenia, Falls, and Resistance Training in Community-Dwelling Older Adults",
+      "year": 2022,
+      "cites": 583,
+      "type": "review",
+      "venue": "International Journal of Environmental Research and Public Health",
+      "authors": [
+        "Filipe Fernandes Rodrigues",
+        "Christophe Domingos",
+        "Diogo Monteiro",
+        "Pedro Morouço"
+      ],
+      "score": 394,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2136613493",
+      "doi": "10.2190/pm.41.1.c",
+      "title": "Exercise for the Treatment of Depression and Anxiety",
+      "year": 2011,
+      "cites": 1086,
+      "type": "review",
+      "venue": "The International Journal of Psychiatry in Medicine",
+      "authors": [
+        "Peter J. Carek",
+        "Sarah E. Laibstain",
+        "Stephen M. Carek"
+      ],
+      "score": 388,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2754072676",
+      "doi": "10.7326/m17-0212",
+      "title": "Patterns of Sedentary Behavior and Mortality in U.S. Middle-Aged and Older Adults: A National Cohort Study",
+      "year": 2017,
+      "cites": 807,
+      "type": "article",
+      "venue": "Annals of Internal Medicine",
+      "authors": [
+        "Keith M. Diaz",
+        "Virginia J. Howard",
+        "Brent Hutto",
+        "Natalie Colabianchi",
+        "John E. Vena",
+        "Monika M. Safford"
+      ],
+      "score": 388,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2130278098",
+      "doi": "10.3945/ajcn.111.019620",
+      "title": "Amount of time spent in sedentary behaviors and cause-specific mortality in US adults",
+      "year": 2012,
+      "cites": 876,
+      "type": "article",
+      "venue": "American Journal of Clinical Nutrition",
+      "authors": [
+        "Charles E. Matthews",
+        "Stephanie M. George",
+        "Steven C. Moore",
+        "Heather R. Bowles",
+        "Aaron E. Blair",
+        "Yikyung Park"
+      ],
+      "score": 327,
+      "queries": [
+        "sedentary behavior mortality",
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2762311171",
+      "doi": "10.1176/appi.ajp.2017.16111223",
+      "title": "Exercise and the Prevention of Depression: Results of the HUNT Cohort Study",
+      "year": 2017,
+      "cites": 666,
+      "type": "article",
+      "venue": "American Journal of Psychiatry",
+      "authors": [
+        "Samuel B. Harvey",
+        "Simon Nygaard Øverland",
+        "Stephani L. Hatch",
+        "Simon C. Wessely",
+        "Arnstein Mykletun",
+        "Matthew H. Hotopf"
+      ],
+      "score": 320,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2049819111",
+      "doi": "10.1055/s-0028-1128150",
+      "title": "Physical Activity and All-cause Mortality: An Updated Meta-analysis with Different Intensity Categories",
+      "year": 2009,
+      "cites": 689,
+      "type": "review",
+      "venue": "International Journal of Sports Medicine",
+      "authors": [
+        "Herbert Löllgen",
+        "Annette Böckenhoff",
+        "Guido Knapp"
+      ],
+      "score": 306,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2159648860",
+      "doi": "10.1093/ije/dyq104",
+      "title": "Non-vigorous physical activity and all-cause mortality: systematic review and meta-analysis of cohort studies",
+      "year": 2010,
+      "cites": 652,
+      "type": "review",
+      "venue": "International Journal of Epidemiology",
+      "authors": [
+        "James Woodcock",
+        "Oscar H. Franco",
+        "Nicola Orsini",
+        "Ian Roberts"
+      ],
+      "score": 301,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3036483363",
+      "doi": "10.1186/s12966-020-00978-9",
+      "title": "Systematic review of the prospective association of daily step counts with risk of mortality, cardiovascular disease, and dysglycemia",
+      "year": 2020,
+      "cites": 361,
+      "type": "review",
+      "venue": "International Journal of Behavioral Nutrition and Physical Activity",
+      "authors": [
+        "Katherine S. Morris Hall",
+        "Eric T. Hyde",
+        "David R. Bassett",
+        "Susan A. Carlson",
+        "Mercedes R. Carnethon",
+        "Ulf Ekelund"
+      ],
+      "score": 283,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3038506903",
+      "doi": "10.1136/bmj.m2031",
+      "title": "Recommended physical activity and all cause and cause specific mortality in US adults: prospective cohort study",
+      "year": 2020,
+      "cites": 470,
+      "type": "article",
+      "venue": "BMJ",
+      "authors": [
+        "Min Zhao",
+        "Sreenivas P. Veeranki",
+        "Costan G. Magnussen",
+        "Bo Xi"
+      ],
+      "score": 273,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4412618373",
+      "doi": "10.1016/s2468-2667(25)00164-1",
+      "title": "Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis",
+      "year": 2025,
+      "cites": 223,
+      "type": "review",
+      "venue": "The Lancet Public Health",
+      "authors": [
+        "Ding Ding",
+        "Binh Nguyen",
+        "Tracy Nau",
+        "Mengyun Luo",
+        "Borja del Pozo Cruz",
+        "Paddy C. Dempsey"
+      ],
+      "score": 269,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4386469908",
+      "doi": "10.1016/j.jacc.2023.07.029",
+      "title": "Relationship of Daily Step Counts to All-Cause Mortality and Cardiovascular Events",
+      "year": 2023,
+      "cites": 355,
+      "type": "review",
+      "venue": "Journal of the American College of Cardiology",
+      "authors": [
+        "Niels A. Stens",
+        "Esmée A. Bakker",
+        "Asier Mañas",
+        "Laurien M. Buffart",
+        "Francisco B. Ortega",
+        "Duck-chul Lee"
+      ],
+      "score": 261,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4391924134",
+      "doi": "10.1016/j.jacc.2023.12.019",
+      "title": "Sex Differences in Association of Physical Activity With All-Cause and Cardiovascular Mortality",
+      "year": 2024,
+      "cites": 322,
+      "type": "article",
+      "venue": "Journal of the American College of Cardiology",
+      "authors": [
+        "Hongwei Ji",
+        "Martha Gulati",
+        "Tzu Yu Huang",
+        "Alan C. Kwan",
+        "David Ouyang",
+        "Joseph E. Ebinger"
+      ],
+      "score": 260,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2160960836",
+      "doi": "10.1007/s11845-010-0633-9",
+      "title": "Effects of exercise and physical activity on depression",
+      "year": 2010,
+      "cites": 743,
+      "type": "review",
+      "venue": "Irish Journal of Medical Science (1971 -)",
+      "authors": [
+        "Petros C. Dinas",
+        "Yiannis Koutedakis",
+        "Andreas D. Flouris"
+      ],
+      "score": 254,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1979017394",
+      "doi": "10.1177/1073858410397054",
+      "title": "The Aging Hippocampus: Interactions between Exercise, Depression, and BDNF",
+      "year": 2011,
+      "cites": 705,
+      "type": "review",
+      "venue": "The Neuroscientist",
+      "authors": [
+        "Kirk I. Erickson",
+        "Destiny L. Miller",
+        "Kathryn A. Roecklein"
+      ],
+      "score": 252,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2592320647",
+      "doi": "10.1016/j.pcad.2017.03.001",
+      "title": "Impact of Cardiorespiratory Fitness on All-Cause and Disease-Specific Mortality: Advances Since 2009",
+      "year": 2017,
+      "cites": 520,
+      "type": "review",
+      "venue": "Progress in Cardiovascular Diseases",
+      "authors": [
+        "Matthew P. Harber",
+        "Leonard A. Kaminsky",
+        "Ross A Arena",
+        "Steven N. Blair",
+        "Barry A. Franklin",
+        "Jonathan N. Myers"
+      ],
+      "score": 250,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2031671195",
+      "doi": "10.1249/mss.0b013e3181c3aa7e",
+      "title": "Sedentary Behaviors Increase Risk of Cardiovascular Disease Mortality in Men",
+      "year": 2010,
+      "cites": 711,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Tatiana Y. Warren",
+        "Vaughn Barry",
+        "Steven P. Hooker",
+        "Xuemei Sui",
+        "Timothy S. Church",
+        "Steven N. Blair"
+      ],
+      "score": 243,
+      "queries": [
+        "sedentary behavior mortality",
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2132526023",
+      "doi": "10.1161/circulationaha.111.038422",
+      "title": "Long-Term Effects of Changes in Cardiorespiratory Fitness and Body Mass Index on All-Cause and Cardiovascular Disease Mortality in Men: The Aerobics Center Longitudinal Study",
+      "year": 2011,
+      "cites": 681,
+      "type": "article",
+      "venue": "Circulation",
+      "authors": [
+        "Duck-chul Lee",
+        "Xuemei Sui",
+        "Enrique G. Artero",
+        "I-min M Lee",
+        "Timothy S. Church",
+        "Paul A. McAuley"
+      ],
+      "score": 243,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3173761420",
+      "doi": "10.1136/bjsports-2021-104046",
+      "title": "Sleep and physical activity in relation to all-cause, cardiovascular disease and cancer mortality risk",
+      "year": 2021,
+      "cites": 367,
+      "type": "article",
+      "venue": "British Journal of Sports Medicine",
+      "authors": [
+        "Bo‐Huei Huang",
+        "Mitch J. Duncan",
+        "Peter A. Cistulli",
+        "Natasha Nassar",
+        "Mark Hamer",
+        "Emmanuel Stamatakis"
+      ],
+      "score": 229,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4287219229",
+      "doi": "10.1161/circulationaha.121.058162",
+      "title": "Long-Term Leisure-Time Physical Activity Intensity and All-Cause and Cause-Specific Mortality: A Prospective Cohort of US Adults",
+      "year": 2022,
+      "cites": 331,
+      "type": "article",
+      "venue": "Circulation",
+      "authors": [
+        "Dong Hoon Lee",
+        "Leandro F. M. Rezende",
+        "Hee‐Kyung Joh",
+        "NaNa Keum",
+        "Gerson Luis de Moraes Ferrari",
+        "Juan Pablo Rey-López"
+      ],
+      "score": 224,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2096489710",
+      "doi": "10.1016/j.jsams.2013.03.010",
+      "title": "Exercise and the treatment of depression: A review of the exercise program variables",
+      "year": 2013,
+      "cites": 573,
+      "type": "review",
+      "venue": "Journal of science and medicine in sport",
+      "authors": [
+        "Robert Stanton",
+        "Peter R. J. Reaburn"
+      ],
+      "score": 224,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4280489349",
+      "doi": "10.1016/j.mayocp.2022.02.029",
+      "title": "Objectively Assessed Cardiorespiratory Fitness and All-Cause Mortality Risk: An Updated Meta-analysis of 37 Cohort Studies Involving 2,258,029 Participants",
+      "year": 2022,
+      "cites": 245,
+      "type": "review",
+      "venue": "Mayo Clinic Proceedings",
+      "authors": [
+        "Jari Antero Laukkanen",
+        "Nzechukwu Michael Isiozor",
+        "Setor Kwadzo Kunutsor"
+      ],
+      "score": 223,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2762920249",
+      "doi": "10.1249/mss.0000000000001448",
+      "title": "Associations of Muscle Mass and Strength with All-Cause Mortality among US Older Adults",
+      "year": 2017,
+      "cites": 452,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Ran Li",
+        "Jin Xia",
+        "X I Zhang",
+        "Wambui G. Gathirua‐Mwangi",
+        "Jianjun Guo",
+        "Yufeng Li"
+      ],
+      "score": 217,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2971936613",
+      "doi": "10.1249/jsr.0000000000000620",
+      "title": "The Role of Exercise in Preventing and Treating Depression",
+      "year": 2019,
+      "cites": 394,
+      "type": "review",
+      "venue": "Current Sports Medicine Reports",
+      "authors": [
+        "Felipe Barreto Schuch",
+        "Brendon Stubbs"
+      ],
+      "score": 214,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2618247655",
+      "doi": "10.1016/j.jamda.2017.03.011",
+      "title": "Association of Grip Strength With Risk of All-Cause Mortality, Cardiovascular Diseases, and Cancer in Community-Dwelling Populations: A Meta-analysis of Prospective Cohort Studies",
+      "year": 2017,
+      "cites": 321,
+      "type": "review",
+      "venue": "Journal of the American Medical Directors Association",
+      "authors": [
+        "Yili Wu",
+        "Weijing Wang",
+        "Tianwei Liu",
+        "Dongfeng Zhang"
+      ],
+      "score": 208,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4404587913",
+      "doi": "10.1001/jamanetworkopen.2024.46802",
+      "title": "Physical Activity and All-Cause Mortality by Age in 4 Multinational Megacohorts",
+      "year": 2024,
+      "cites": 254,
+      "type": "article",
+      "venue": "JAMA Network Open",
+      "authors": [
+        "David Martínez‐Gómez",
+        "Mengyun Luo",
+        "Yü Huang",
+        "Fernando Rodríguez‐Artalejo",
+        "Ulf Ekelund",
+        "Mercedes Sotos‐Prieto"
+      ],
+      "score": 205,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2164972088",
+      "doi": "10.1681/asn.2012070702",
+      "title": "Association between Physical Performance and All-Cause Mortality in CKD",
+      "year": 2013,
+      "cites": 517,
+      "type": "article",
+      "venue": "Journal of the American Society of Nephrology",
+      "authors": [
+        "Baback Roshanravan",
+        "Cassianne Robinson‐Cohen",
+        "Kushang V. Patel",
+        "Ernest Ayers",
+        "Alyson J. Littman",
+        "Ian H. de Boer"
+      ],
+      "score": 202,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2946651999",
+      "doi": "10.1177/2047487319850718",
+      "title": "The association of resistance training with mortality: A systematic review and meta-analysis",
+      "year": 2019,
+      "cites": 263,
+      "type": "review",
+      "venue": "European Journal of Preventive Cardiology",
+      "authors": [
+        "Farzane Saeidifard",
+        "José R. Medina‐Inojosa",
+        "Colin P. West",
+        "Thomas Patrick Olson",
+        "Virend Kristen Somers",
+        "Amanda R. Bonikowske"
+      ],
+      "score": 193,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4296546784",
+      "doi": "10.1001/jamainternmed.2022.4000",
+      "title": "Prospective Associations of Daily Step Counts and Intensity With Cancer and Cardiovascular Disease Incidence and Mortality and All-Cause Mortality",
+      "year": 2022,
+      "cites": 285,
+      "type": "article",
+      "venue": "JAMA Internal Medicine",
+      "authors": [
+        "Borja del Pozo Cruz",
+        "Matthew N. Ahmadi",
+        "I-min M Lee",
+        "Emmanuel Stamatakis"
+      ],
+      "score": 193,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2132064695",
+      "doi": "10.1136/bjsm.2009.066209",
+      "title": "Comparisons of leisure-time physical activity and cardiorespiratory fitness as predictors of all-cause mortality in men and women",
+      "year": 2010,
+      "cites": 540,
+      "type": "article",
+      "venue": "British Journal of Sports Medicine",
+      "authors": [
+        "D.-C. Lee",
+        "Xuemei Sui",
+        "Francisco B. Ortega",
+        "Y-S Kim",
+        "Timothy S. Church",
+        "Richard A. Winett"
+      ],
+      "score": 185,
+      "queries": [
+        "physical activity all-cause mortality",
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2095152426",
+      "doi": "10.1001/jamainternmed.2015.0541",
+      "title": "Effect of Moderate to Vigorous Physical Activity on All-Cause Mortality in Middle-aged and Older Australians",
+      "year": 2015,
+      "cites": 405,
+      "type": "article",
+      "venue": "JAMA Internal Medicine",
+      "authors": [
+        "Klaus Gebel",
+        "Ding Ding",
+        "Tien Chey",
+        "Emmanuel Stamatakis",
+        "Wendy J. Brown",
+        "Adrian Ernest Bauman"
+      ],
+      "score": 175,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3030952704",
+      "doi": "10.1111/cns.13385",
+      "title": "Exercise, brain plasticity, and depression",
+      "year": 2020,
+      "cites": 291,
+      "type": "review",
+      "venue": "CNS Neuroscience & Therapeutics",
+      "authors": [
+        "Jinlei Zhao",
+        "Wanting Jiang",
+        "Xing Wang",
+        "Zhidong Cai",
+        "Zuhong Liu",
+        "Guo‐Rong Liu"
+      ],
+      "score": 169,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2885298491",
+      "doi": "10.1007/s12603-018-1090-9",
+      "title": "Effects of Resistance Exercise Training on Cognitive Function and Physical Performance in Cognitive Frailty: A Randomized Controlled Trial",
+      "year": 2018,
+      "cites": 300,
+      "type": "article",
+      "venue": "The journal of nutrition health & aging",
+      "authors": [
+        "Dong Hyun Yoon",
+        "Jun‐Young Lee",
+        "Wook Jae Song"
+      ],
+      "score": 168,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4417121734",
+      "doi": "10.1038/s41598-025-26356-8",
+      "title": "Dose‒response relationship between physical activity and all-cause mortality in Chinese adults",
+      "year": 2025,
+      "cites": 185,
+      "type": "article",
+      "venue": "Scientific Reports",
+      "authors": [
+        "Feifei Wang",
+        "Yi Wang",
+        "Kaiyue Wang",
+        "Shouling Wu",
+        "Yue Chen",
+        "Yaqi Li"
+      ],
+      "score": 165,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4321328463",
+      "doi": "10.1038/s41467-023-36546-5",
+      "title": "Associations of timing of physical activity with all-cause and cause-specific mortality in a prospective cohort study",
+      "year": 2023,
+      "cites": 195,
+      "type": "article",
+      "venue": "Nature Communications",
+      "authors": [
+        "Hongliang Feng",
+        "Lulu Yang",
+        "Yannis Yan Liang",
+        "Sizhi Ai",
+        "Yaping Liu",
+        "Yue Liu"
+      ],
+      "score": 143,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2168898965",
+      "doi": "10.1016/s0140-6736(14)62349-7",
+      "title": "Grip strength and mortality: a biomarker of ageing?",
+      "year": 2015,
+      "cites": 327,
+      "type": "article",
+      "venue": "The Lancet",
+      "authors": [
+        "Avan Aihie Sayer",
+        "Thomas B. L. Kirkwood"
+      ],
+      "score": 141,
+      "queries": [
+        "muscle strength all-cause mortality",
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2920972742",
+      "doi": "10.1001/jamanetworkopen.2019.0355",
+      "title": "Association of Leisure-Time Physical Activity Across the Adult Life Course With All-Cause and Cause-Specific Mortality",
+      "year": 2019,
+      "cites": 258,
+      "type": "article",
+      "venue": "JAMA Network Open",
+      "authors": [
+        "Pedro F. Saint‐Maurice",
+        "Diarmuid Coughlan",
+        "Scott P. Kelly",
+        "Sarah Kozey Keadle",
+        "Michael Blaise Cook",
+        "Susan A. Carlson"
+      ],
+      "score": 140,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4384207865",
+      "doi": "10.1016/j.ijnurstu.2023.104563",
+      "title": "Sedentary behavior patterns and the risk of non-communicable diseases and all-cause mortality: A systematic review and meta-analysis",
+      "year": 2023,
+      "cites": 141,
+      "type": "review",
+      "venue": "International Journal of Nursing Studies",
+      "authors": [
+        "Jingjie Wu",
+        "Yujia Fu",
+        "Dandan Chen",
+        "Hui Zhang",
+        "Erxu Xue",
+        "Jing Shao"
+      ],
+      "score": 140,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4206495747",
+      "doi": "10.1136/bjsports-2021-104876",
+      "title": "Cardiorespiratory fitness and mortality from all causes, cardiovascular disease and cancer: dose–response meta-analysis of cohort studies",
+      "year": 2022,
+      "cites": 151,
+      "type": "review",
+      "venue": "British Journal of Sports Medicine",
+      "authors": [
+        "Minghui Han",
+        "Ranran Qie",
+        "Xuezhong Shi",
+        "Yongli Yang",
+        "Jie Lu",
+        "Fulan Hu"
+      ],
+      "score": 138,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2081174811",
+      "doi": "10.1007/s10880-008-9105-z",
+      "title": "Exercise and Depression: A Review of Reviews",
+      "year": 2008,
+      "cites": 425,
+      "type": "review",
+      "venue": "Journal of Clinical Psychology in Medical Settings",
+      "authors": [
+        "Amanda Daley"
+      ],
+      "score": 134,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4280529837",
+      "doi": "10.1016/j.amepre.2022.03.020",
+      "title": "Resistance Training and Mortality Risk: A Systematic Review and Meta-Analysis",
+      "year": 2022,
+      "cites": 146,
+      "type": "review",
+      "venue": "American Journal of Preventive Medicine",
+      "authors": [
+        "Prathiyankara Shailendra",
+        "Katherine Lorraine Baldock",
+        "Lok Sze Katrina Li",
+        "Jason A. Bennie",
+        "Terry Boyle"
+      ],
+      "score": 133,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3165265585",
+      "doi": "10.1073/pnas.2104592118",
+      "title": "Coevolutionary phage training leads to greater bacterial suppression and delays the evolution of phage resistance",
+      "year": 2021,
+      "cites": 213,
+      "type": "article",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "authors": [
+        "Joshua M. Borin",
+        "Sarit Avrani",
+        "Jeffrey E. Barrick",
+        "Katherine L. Petrie",
+        "Justin R. Meyer"
+      ],
+      "score": 133,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2970827875",
+      "doi": "10.3390/nu11092043",
+      "title": "GLIM Criteria Using Hand Grip Strength Adequately Predict Six-Month Mortality in Cancer Inpatients",
+      "year": 2019,
+      "cites": 231,
+      "type": "article",
+      "venue": "Nutrients",
+      "authors": [
+        "Victoria Contreras-Bolívar",
+        "Francisco José Sánchez-Torralvo",
+        "María Dolores Martínez Ruiz",
+        "Inmaculada González-Almendros",
+        "Manuel Barrios",
+        "Susana Padín"
+      ],
+      "score": 126,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4311963388",
+      "doi": "10.1161/circulationaha.122.061288",
+      "title": "Prospective Association of Daily Steps With Cardiovascular Disease: A Harmonized Meta-Analysis",
+      "year": 2022,
+      "cites": 137,
+      "type": "review",
+      "venue": "Circulation",
+      "authors": [
+        "Amanda E. Paluch",
+        "Shivangi Bajpai",
+        "Marcel Ballin",
+        "David R. Bassett",
+        "Thomas W. Buford",
+        "Mercedes R. Carnethon"
+      ],
+      "score": 125,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2020412968",
+      "doi": "10.1016/j.jamda.2011.08.005",
+      "title": "Effects of High-Intensity Progressive Resistance Training and Targeted Multidisciplinary Treatment of Frailty on Mortality and Nursing Home Admissions after Hip Fracture: A Randomized Controlled Trial",
+      "year": 2011,
+      "cites": 313,
+      "type": "article",
+      "venue": "Journal of the American Medical Directors Association",
+      "authors": [
+        "Nalin A. Singh",
+        "Susan Quine",
+        "Lindy Maxted Clemson",
+        "Elodie J. Williams",
+        "Dominique A. Williamson",
+        "Theodora M. Stavrinos"
+      ],
+      "score": 123,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4391035301",
+      "doi": "10.1001/jamanetworkopen.2023.50680",
+      "title": "Occupational Sitting Time, Leisure Physical Activity, and All-Cause and Cardiovascular Disease Mortality",
+      "year": 2024,
+      "cites": 149,
+      "type": "article",
+      "venue": "JAMA Network Open",
+      "authors": [
+        "Wayne Gao",
+        "Mattia Sanna",
+        "Yea‐Hung Chen",
+        "Min‐Kuang Tsai",
+        "Chi Pang Wen"
+      ],
+      "score": 120,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2335932996",
+      "doi": "10.1016/j.ijcard.2016.04.068",
+      "title": "Objective measures of the frailty syndrome (hand grip strength and gait speed) and cardiovascular mortality: A systematic review",
+      "year": 2016,
+      "cites": 195,
+      "type": "review",
+      "venue": "International Journal of Cardiology",
+      "authors": [
+        "Vinod Chainani",
+        "Sameer Shaharyar",
+        "Kairavee D Dave",
+        "Vivek Choksi",
+        "Sharmila Ravindranathan",
+        "Ram Hanno"
+      ],
+      "score": 120,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2409216173",
+      "doi": "10.1093/eurheartj/ehw249",
+      "title": "The association between physical activity and risk of mortality is modulated by grip strength and cardiorespiratory fitness: evidence from 498 135 UK-Biobank participants",
+      "year": 2016,
+      "cites": 265,
+      "type": "article",
+      "venue": "European Heart Journal",
+      "authors": [
+        "Carlos A. Celis-Morales",
+        "Donald M. Lyall",
+        "Jana J. Anderson",
+        "Stamatina Iliodromiti",
+        "Yu Fan",
+        "Uduakobong Efanga Ntuk"
+      ],
+      "score": 120,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1975272489",
+      "doi": "10.1111/jgs.12840",
+      "title": "Muscle Strength and Physical Performance as Predictors of Mortality, Hospitalization, and Disability in the Oldest Old",
+      "year": 2014,
+      "cites": 279,
+      "type": "article",
+      "venue": "Journal of the American Geriatrics Society",
+      "authors": [
+        "Delphine Legrand",
+        "Bert Vaes",
+        "Catharina Matheï",
+        "Wim J. Adriaensen",
+        "Gijs Van Pottelbergh",
+        "Jean‐Marie Degryse"
+      ],
+      "score": 114,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2790633013",
+      "doi": "10.1161/jaha.117.007678",
+      "title": "Moderate‐to‐Vigorous Physical Activity and All‐Cause Mortality: Do Bouts Matter?",
+      "year": 2018,
+      "cites": 219,
+      "type": "article",
+      "venue": "Journal of the American Heart Association",
+      "authors": [
+        "Pedro F. Saint‐Maurice",
+        "Richard P. Troiano",
+        "Charles E. Matthews",
+        "William E. Kraus"
+      ],
+      "score": 112,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2502804717",
+      "doi": "10.1016/j.mayocp.2016.05.014",
+      "title": "Long-term Change in Cardiorespiratory Fitness and All-Cause Mortality: A Population-Based Follow-up Study",
+      "year": 2016,
+      "cites": 243,
+      "type": "article",
+      "venue": "Mayo Clinic Proceedings",
+      "authors": [
+        "Jari Antero Laukkanen",
+        "Francesco Zaccardi",
+        "Hassan M. Khan",
+        "Sudhir Kurl",
+        "Sae Young Jae",
+        "Rainer Rauramaa"
+      ],
+      "score": 110,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3093313712",
+      "doi": "10.1139/apnm-2020-0245",
+      "title": "Resistance training and health in adults: an overview of systematic reviews",
+      "year": 2020,
+      "cites": 134,
+      "type": "review",
+      "venue": "Applied Physiology, Nutrition, and Metabolism",
+      "authors": [
+        "Rasha El-Kotob",
+        "Matteo Ponzano",
+        "Jean‐Philippe Chaput",
+        "Ian Janssen",
+        "Michelle E. Kho",
+        "Veronica Joan Poitras"
+      ],
+      "score": 105,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3110774741",
+      "doi": "10.1080/13607863.2020.1857691",
+      "title": "Resistance training improves cognitive function in older adults with different cognitive status: a systematic review and Meta-analysis",
+      "year": 2020,
+      "cites": 133,
+      "type": "review",
+      "venue": "Aging & Mental Health",
+      "authors": [
+        "Hélio José Coelho‐Júnior",
+        "Emanuele Marzetti",
+        "Riccardo Calvani",
+        "Anna Picca",
+        "Hidenori Arai",
+        "Marco Carlos Uchida"
+      ],
+      "score": 104,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2120491546",
+      "doi": "10.1123/japa.20.4.497",
+      "title": "Effect of Resistance-Exercise Training on Cognitive Function in Healthy Older Adults: A Review",
+      "year": 2012,
+      "cites": 274,
+      "type": "review",
+      "venue": "Journal of Aging and Physical Activity",
+      "authors": [
+        "Yu‐Kai Chang",
+        "Chien‐Yu Pan",
+        "Feng‐Tzu Chen",
+        "Chia‐Liang Tsai",
+        "Chi‐Chang Huang"
+      ],
+      "score": 102,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2884255004",
+      "doi": "10.1007/s40520-018-0998-6",
+      "title": "The effect of resistance training on cognitive function in the older adults: a systematic review of randomized clinical trials",
+      "year": 2018,
+      "cites": 135,
+      "type": "review",
+      "venue": "Aging Clinical and Experimental Research",
+      "authors": [
+        "Zhihui Li",
+        "Xin Peng",
+        "Wei Xiang",
+        "Jiaqi Han",
+        "Kun Li"
+      ],
+      "score": 102,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3036176424",
+      "doi": "10.1001/jamaoncol.2020.2045",
+      "title": "Association of Sedentary Behavior With Cancer Mortality in Middle-aged and Older US Adults",
+      "year": 2020,
+      "cites": 176,
+      "type": "article",
+      "venue": "JAMA Oncology",
+      "authors": [
+        "Susan C. Gilchrist",
+        "Virginia J. Howard",
+        "Tomi F. Akinyemiju",
+        "Suzanne E. Judd",
+        "Mary Cushman",
+        "Steven P. Hooker"
+      ],
+      "score": 102,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2406999600",
+      "doi": "10.1200/jco.2015.65.6603",
+      "title": "Exercise and Risk of Cardiovascular Events in Women With Nonmetastatic Breast Cancer",
+      "year": 2016,
+      "cites": 221,
+      "type": "article",
+      "venue": "Journal of Clinical Oncology",
+      "authors": [
+        "Lee W. Jones",
+        "Laurel A. Habel",
+        "Erin K. Weltzien",
+        "Adrienne Castillo",
+        "Dipti Gupta",
+        "Candyce H. Kroenke"
+      ],
+      "score": 100,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2753033431",
+      "doi": "10.1158/0008-5472.can-16-3125",
+      "title": "Exercise-Induced Catecholamines Activate the Hippo Tumor Suppressor Pathway to Reduce Risks of Breast Cancer Development",
+      "year": 2017,
+      "cites": 207,
+      "type": "article",
+      "venue": "Cancer Research",
+      "authors": [
+        "Christine Dethlefsen",
+        "Louise Seier Hansen",
+        "Christian Lillelund",
+        "Christina Andersen",
+        "Julie Gehl",
+        "Jesper Frank Christensen"
+      ],
+      "score": 100,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4406686812",
+      "doi": "10.1136/bjsports-2024-108671",
+      "title": "Association of muscle strength and cardiorespiratory fitness with all-cause and cancer-specific mortality in patients diagnosed with cancer: a systematic review with meta-analysis",
+      "year": 2025,
+      "cites": 81,
+      "type": "review",
+      "venue": "British Journal of Sports Medicine",
+      "authors": [
+        "Francesco Bettariga",
+        "Daniel Abido Galvao",
+        "Dennis R. Taaffe",
+        "Chris John Bishop",
+        "Pedro López",
+        "Luca Maestroni"
+      ],
+      "score": 98,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2539210014",
+      "doi": "10.1111/jgs.14542",
+      "title": "Mediation of Cognitive Function Improvements by Strength Gains After Resistance Training in Older Adults with Mild Cognitive Impairment: Outcomes of the Study of Mental and Resistance Training",
+      "year": 2016,
+      "cites": 210,
+      "type": "article",
+      "venue": "Journal of the American Geriatrics Society",
+      "authors": [
+        "Yorgi Mavros",
+        "Nicola J. Gates",
+        "Guy C. Wilson",
+        "Neha Jain",
+        "Jacinda Meiklejohn",
+        "Henry Brodaty"
+      ],
+      "score": 95,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2166307508",
+      "doi": "10.1183/09031936.00023214",
+      "title": "Changes in physical activity and all-cause mortality in COPD",
+      "year": 2014,
+      "cites": 224,
+      "type": "article",
+      "venue": "European Respiratory Journal",
+      "authors": [
+        "Anouk W. Vaes",
+        "Judith García‐Aymerich",
+        "Jacob Louis Marott",
+        "Marta Benet",
+        "Miriam T. J. Groenen",
+        "Peter Schnohr"
+      ],
+      "score": 92,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2145757755",
+      "doi": "10.2147/cia.s36514",
+      "title": "Enhancing cognitive functioning in the elderly: multicomponent vs resistance training",
+      "year": 2013,
+      "cites": 227,
+      "type": "article",
+      "venue": "Clinical Interventions in Aging",
+      "authors": [
+        "Forte",
+        "Boreham",
+        "Costa Leite",
+        "Giuseppe DE VITO",
+        "Lorraine Brennan",
+        "Gibney"
+      ],
+      "score": 89,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2594654338",
+      "doi": "10.4187/respcare.05306",
+      "title": "Sedentary Behavior Is an Independent Predictor of Mortality in Subjects With COPD",
+      "year": 2017,
+      "cites": 177,
+      "type": "article",
+      "venue": "Respiratory Care",
+      "authors": [
+        "Karina Couto Furlanetto",
+        "Leila Donária",
+        "Lorena Paltanin Schneider",
+        "José Roberto Lopes",
+        "Marcos Samuel Matias Ribeiro",
+        "Karen Barros Parron Fernandes"
+      ],
+      "score": 85,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2765682869",
+      "doi": "10.1161/circulationaha.117.031300",
+      "title": "Accelerometer-Measured Physical Activity and Sedentary Behavior in Relation to All-Cause Mortality: The Women’s Health Study",
+      "year": 2017,
+      "cites": 164,
+      "type": "article",
+      "venue": "Circulation",
+      "authors": [
+        "I-min M Lee",
+        "Eric J. Shiroma",
+        "Kelly R. Evenson",
+        "Masamitsu Kamada",
+        "Andrea Z. LaCroix",
+        "Julie E. Buring"
+      ],
+      "score": 79,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2076184394",
+      "doi": "10.1007/s10654-010-9517-6",
+      "title": "Association between domains of physical activity and all-cause, cardiovascular and cancer mortality",
+      "year": 2010,
+      "cites": 224,
+      "type": "article",
+      "venue": "European Journal of Epidemiology",
+      "authors": [
+        "Christine S. Autenrieth",
+        "Jens J Baumert",
+        "Sebastian Edgar Baumeister",
+        "Beate Fischer",
+        "Annette Peters",
+        "Angela Döring"
+      ],
+      "score": 77,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2100174323",
+      "doi": "10.2215/cjn.03340410",
+      "title": "Low Physical Activity and Risk of Cardiovascular and All-Cause Mortality in Renal Transplant Recipients",
+      "year": 2011,
+      "cites": 216,
+      "type": "article",
+      "venue": "Clinical Journal of the American Society of Nephrology",
+      "authors": [
+        "Dorien M. Zelle",
+        "Eva Corpeleijn",
+        "Ronald P. Stolk",
+        "Mathieu H. G. De Greef",
+        "Rijk O. B. Gans",
+        "Jaap J. Homan van der Heide"
+      ],
+      "score": 77,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2532729589",
+      "doi": "10.1093/aje/kww070",
+      "title": "Associations of Accelerometry-Assessed and Self-Reported Physical Activity and Sedentary Behavior With All-Cause and Cardiovascular Mortality Among US Adults",
+      "year": 2016,
+      "cites": 169,
+      "type": "article",
+      "venue": "American Journal of Epidemiology",
+      "authors": [
+        "Kelly R. Evenson",
+        "Fang Wen",
+        "Amy H. Herring"
+      ],
+      "score": 77,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4361205071",
+      "doi": "10.1001/jamanetworkopen.2023.5174",
+      "title": "Association of Daily Step Patterns With Mortality in US Adults",
+      "year": 2023,
+      "cites": 101,
+      "type": "article",
+      "venue": "JAMA Network Open",
+      "authors": [
+        "Kosuke Inoue",
+        "Yusuke Tsugawa",
+        "Elizabeth Rose Mayeda",
+        "Beate R. Ritz"
+      ],
+      "score": 74,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3209539444",
+      "doi": "10.1002/jcsm.12834",
+      "title": "Adverse muscle composition predicts all‐cause mortality in the UK Biobank imaging study",
+      "year": 2021,
+      "cites": 117,
+      "type": "article",
+      "venue": "Journal of Cachexia, Sarcopenia and Muscle",
+      "authors": [
+        "Jennifer Linge",
+        "Mikael Petersson",
+        "Mikael Fredrik Forsgren",
+        "Arun Jayant Sanyal",
+        "Olof Dahlqvist Leinhard"
+      ],
+      "score": 73,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2891617806",
+      "doi": "10.3920/bm2017.0193",
+      "title": "Effect of combined bifidobacteria supplementation and resistance training on cognitive function, body composition and bowel habits of healthy elderly subjects",
+      "year": 2018,
+      "cites": 143,
+      "type": "article",
+      "venue": "Beneficial Microbes",
+      "authors": [
+        "Takuya Inoue",
+        "Yodai Kobayashi",
+        "Naoko Mori",
+        "M. Sakagawa",
+        "Jin‐zhong Xiao",
+        "Toshio Moritani"
+      ],
+      "score": 73,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2205332533",
+      "doi": "10.1016/j.mhpa.2015.12.004",
+      "title": "Preferences for exercise as a treatment for depression",
+      "year": 2015,
+      "cites": 168,
+      "type": "article",
+      "venue": "Mental health and physical activity",
+      "authors": [
+        "Andrew M. Busch",
+        "Joseph T. Ciccolo",
+        "Ajeng J. Puspitasari",
+        "Sanaz Nosrat",
+        "James W. Whitworth",
+        "Matthew Stults‐Kolehmainen"
+      ],
+      "score": 72,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2320860130",
+      "doi": "10.1016/j.clnu.2016.03.020",
+      "title": "Handgrip strength is an independent predictor of all-cause mortality in maintenance dialysis patients",
+      "year": 2016,
+      "cites": 157,
+      "type": "article",
+      "venue": "Clinical Nutrition",
+      "authors": [
+        "Bárbara Perez Vogt",
+        "Mariana Clementoni Costa Borges",
+        "Cassiana Regina de Góes",
+        "Jacqueline Costa Teixeira Caramori"
+      ],
+      "score": 71,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2794824984",
+      "doi": "10.1007/s10654-018-0384-x",
+      "title": "The combination of cardiorespiratory fitness and muscle strength, and mortality risk",
+      "year": 2018,
+      "cites": 136,
+      "type": "article",
+      "venue": "European Journal of Epidemiology",
+      "authors": [
+        "Youngwon Kim",
+        "Tom White",
+        "Katrien Wijndaele",
+        "Kate L. Westgate",
+        "Stephen J. Sharp",
+        "Jørn Wulff Helge"
+      ],
+      "score": 69,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3193902749",
+      "doi": "10.1007/s40279-021-01535-5",
+      "title": "The Central Mechanisms of Resistance Training and Its Effects on Cognitive Function",
+      "year": 2021,
+      "cites": 111,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Zi-Siong Chow",
+        "Ashleigh T. Moreland",
+        "Helen Macpherson",
+        "Wei‐Peng Teo"
+      ],
+      "score": 69,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2028595931",
+      "doi": "10.14336/ad.2013.0400256",
+      "title": "Impact of Resistance Circuit Training on Neuromuscular, Cardiorespiratory and Body Composition Adaptations in the Elderly",
+      "year": 2013,
+      "cites": 173,
+      "type": "review",
+      "venue": "Aging and Disease",
+      "authors": [
+        "Salvador Romero‐Arenas",
+        "Miryam Martínez-Pascual",
+        "Pedro E. Alcaráz"
+      ],
+      "score": 68,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2105454468",
+      "doi": "10.1371/journal.pone.0141274",
+      "title": "Objectively Measured Daily Steps and Subsequent Long Term All-Cause Mortality: The Tasped Prospective Cohort Study",
+      "year": 2015,
+      "cites": 156,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Terence Dwyer",
+        "Angela Pezic",
+        "Cong Sun",
+        "Jenny Cochrane",
+        "Alison Venn",
+        "Velandai K. Srikanth"
+      ],
+      "score": 67,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2220239354",
+      "doi": "10.1556/2006.4.2015.034",
+      "title": "A study on the relationship between compulsive exercise, depression and anxiety",
+      "year": 2015,
+      "cites": 155,
+      "type": "article",
+      "venue": "Journal of Behavioral Addictions",
+      "authors": [
+        "Aviv Malkiel Weinstein",
+        "Gavriel Maayan",
+        "Yitzhak Weinstein"
+      ],
+      "score": 67,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4392627072",
+      "doi": "10.1136/bjsports-2023-107221",
+      "title": "Do the associations of daily steps with mortality and incident cardiovascular disease differ by sedentary time levels? A device-based cohort study",
+      "year": 2024,
+      "cites": 82,
+      "type": "article",
+      "venue": "British Journal of Sports Medicine",
+      "authors": [
+        "Matthew N. Ahmadi",
+        "Leandro F. M. Rezende",
+        "Gerson Luis de Moraes Ferrari",
+        "Borja del Pozo Cruz",
+        "I-min M Lee",
+        "Emmanuel Stamatakis"
+      ],
+      "score": 66,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2758822577",
+      "doi": "10.1016/j.exger.2017.09.012",
+      "title": "A minimal dose approach to resistance training for the older adult; the prophylactic for aging",
+      "year": 2017,
+      "cites": 130,
+      "type": "review",
+      "venue": "Experimental Gerontology",
+      "authors": [
+        "James Peter Fisher",
+        "James Steele",
+        "Paulo Gentil",
+        "Jürgen Gießing",
+        "Wayne L. Westcott"
+      ],
+      "score": 63,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2199275482",
+      "doi": "10.1016/j.jamda.2015.11.003",
+      "title": "Associations of Walking Speed, Grip Strength, and Standing Balance With Total and Cause-Specific Mortality in a General Population of Japanese Elders",
+      "year": 2015,
+      "cites": 147,
+      "type": "article",
+      "venue": "Journal of the American Medical Directors Association",
+      "authors": [
+        "Yu Nofuji",
+        "Shoji Shinkai",
+        "Yu Taniguchi",
+        "Hidenori Amano",
+        "Mariko Nishi",
+        "Hiroshi Murayama"
+      ],
+      "score": 63,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2916257208",
+      "doi": "10.1136/bjsports-2018-099093",
+      "title": "Dose-response associations of cardiorespiratory fitness with all-cause mortality and incidence and mortality of cancer and cardiovascular and respiratory diseases: the UK Biobank cohort study",
+      "year": 2019,
+      "cites": 109,
+      "type": "article",
+      "venue": "British Journal of Sports Medicine",
+      "authors": [
+        "Lewis Steell",
+        "Frederick Ka Wing Ho",
+        "Anne Sillars",
+        "Fanny Emily Petermann-Rocha",
+        "Hiu Li",
+        "Donald M. Lyall"
+      ],
+      "score": 59,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W92855703",
+      "doi": "10.1016/j.amepre.2013.10.021",
+      "title": "Sedentary Behavior and Mortality in Older Women: The Women's Health Initiative",
+      "year": 2014,
+      "cites": 142,
+      "type": "article",
+      "venue": "American Journal of Preventive Medicine",
+      "authors": [
+        "Rebecca A. Seguin‐Fowler",
+        "David M. Büchner",
+        "Jingmin Liu",
+        "Matthew A. Allison",
+        "Todd Matthew Manini",
+        "Ching-Yun Wang"
+      ],
+      "score": 58,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2086565550",
+      "doi": "10.1136/bjsports-2011-090529",
+      "title": "Physical activity and all-cause mortality in older women and men",
+      "year": 2012,
+      "cites": 154,
+      "type": "article",
+      "venue": "British Journal of Sports Medicine",
+      "authors": [
+        "Wendy J. Brown",
+        "Deirdre McLaughlin",
+        "Janni Leung",
+        "Kieran A McCaul",
+        "Leon A Flicker",
+        "Osvaldo P. Almeida"
+      ],
+      "score": 57,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2145424308",
+      "doi": "10.1002/bjs.9551",
+      "title": "Cardiopulmonary exercise testing for the prediction of morbidity risk after rectal cancer surgery",
+      "year": 2014,
+      "cites": 138,
+      "type": "article",
+      "venue": "British journal of surgery",
+      "authors": [
+        "Malcolm A. West",
+        "Matthew G. Parry",
+        "Daniel T. Lythgoe",
+        "Christopher P. Barben",
+        "Graham John Kemp",
+        "Michael P. W. Grocott"
+      ],
+      "score": 57,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3024378384",
+      "doi": "10.3390/ijerph17103435",
+      "title": "Effects of Combined Resistance and Power Training on Cognitive Function in Older Women: A Randomized Controlled Trial",
+      "year": 2020,
+      "cites": 87,
+      "type": "article",
+      "venue": "International Journal of Environmental Research and Public Health",
+      "authors": [
+        "Hélio José Coelho‐Júnior",
+        "Ivan de Oliveira Gonçalves",
+        "Ricardo Aurélio Carvalho Sampaio",
+        "Priscila Yukari Sewo Sampaio",
+        "Eduardo Lusa Cadore",
+        "Riccardo Calvani"
+      ],
+      "score": 56,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2069702946",
+      "doi": "10.1038/ijo.2013.214",
+      "title": "Obesity and muscle strength as long-term determinants of all-cause mortality—a 33-year follow-up of the Mini-Finland Health Examination Survey",
+      "year": 2013,
+      "cites": 136,
+      "type": "article",
+      "venue": "International Journal of Obesity",
+      "authors": [
+        "Sari Stenholm",
+        "Neil K. Mehta",
+        "Irma T. Elo",
+        "Markku Heliövaara",
+        "Seppo V. P. Koskinen",
+        "Arpo Aromaa"
+      ],
+      "score": 53,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3196026051",
+      "doi": "10.1093/bmb/ldab019",
+      "title": "Why exercise has a crucial role in cancer prevention, risk reduction and improved outcomes",
+      "year": 2021,
+      "cites": 85,
+      "type": "review",
+      "venue": "British Medical Bulletin",
+      "authors": [
+        "Robert Thomas",
+        "Stacey A. Kenfield",
+        "Yuuki Yanagisawa",
+        "Robert Usher Newton"
+      ],
+      "score": 53,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2003111050",
+      "doi": "10.1053/j.ajkd.2014.10.019",
+      "title": "Progressive Resistance Exercise Training in CKD: A Feasibility Study",
+      "year": 2014,
+      "cites": 126,
+      "type": "article",
+      "venue": "American Journal of Kidney Diseases",
+      "authors": [
+        "Emma L Watson",
+        "Neil Greening",
+        "João L. Viana",
+        "Jaspreet Aulakh",
+        "Danielle H. Bodicoat",
+        "Jonathan Barratt"
+      ],
+      "score": 52,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2559415602",
+      "doi": "10.1186/s12877-016-0381-4",
+      "title": "Gender differences in the association between grip strength and mortality in older adults: results from the KORA-age study",
+      "year": 2016,
+      "cites": 114,
+      "type": "article",
+      "venue": "BMC Geriatrics",
+      "authors": [
+        "Marjan Arvandi",
+        "Barbara Strasser",
+        "Christa Meisinger",
+        "Konstantinos A. Volaklis",
+        "Raffaella Matteucci Gothe",
+        "Uwe Siebert"
+      ],
+      "score": 52,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2969807562",
+      "doi": "10.1016/j.ypmed.2019.105799",
+      "title": "Sex- and age-specific associations between cardiorespiratory fitness, CVD morbidity and all-cause mortality in 266.109 adults",
+      "year": 2019,
+      "cites": 96,
+      "type": "article",
+      "venue": "Preventive Medicine",
+      "authors": [
+        "Elin Ekblom‐Bak",
+        "Bjorn T. Ekblom",
+        "Jonas K. Söderling",
+        "Mats Börjesson",
+        "Victoria Blom",
+        "Lena Viktoria Kallings"
+      ],
+      "score": 52,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2345689257",
+      "doi": "10.1016/j.mayocp.2016.04.002",
+      "title": "Sex Differences in Cardiorespiratory Fitness and All-Cause Mortality: The Henry Ford ExercIse Testing (FIT) Project",
+      "year": 2016,
+      "cites": 114,
+      "type": "article",
+      "venue": "Mayo Clinic Proceedings",
+      "authors": [
+        "Mouaz Husayn Al-Mallah",
+        "Stephen Paul Juraschek",
+        "Seamus Paul Whelton",
+        "Zeina Dardari",
+        "Jonathan K. Ehrman",
+        "Erin D. Michos"
+      ],
+      "score": 52,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1555428096",
+      "doi": "10.1016/j.jacc.2011.12.019",
+      "title": "Calf Muscle Characteristics, Strength Measures, and Mortality in Peripheral Arterial Disease: A longitudinal study",
+      "year": 2012,
+      "cites": 134,
+      "type": "article",
+      "venue": "Journal of the American College of Cardiology",
+      "authors": [
+        "Mary McGrae McDermott",
+        "Kiang Liu",
+        "Lü Tian",
+        "Jack M. Guralnik",
+        "Michael H. Criqui",
+        "Yihua Liao"
+      ],
+      "score": 50,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1975697943",
+      "doi": "10.1016/j.jvs.2007.09.033",
+      "title": "Physical activity is a predictor of all-cause mortality in patients with intermittent claudication",
+      "year": 2008,
+      "cites": 154,
+      "type": "article",
+      "venue": "Journal of Vascular Surgery",
+      "authors": [
+        "Andrew William Gardner",
+        "Polly S. Montgomery",
+        "Donald E. Parker"
+      ],
+      "score": 49,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2145436068",
+      "doi": "10.1053/j.ackd.2007.10.004",
+      "title": "A Comparison of Aerobic Exercise and Resistance Training in Patients With and Without Chronic Kidney Disease",
+      "year": 2008,
+      "cites": 155,
+      "type": "article",
+      "venue": "Advances in Chronic Kidney Disease",
+      "authors": [
+        "Irfan Ahmed Moinuddin",
+        "David J. Leehey"
+      ],
+      "score": 49,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2223452931",
+      "doi": "10.4278/ajhp.150515-arb-882",
+      "title": "Light-Intensity Physical Activity and All-Cause Mortality",
+      "year": 2016,
+      "cites": 105,
+      "type": "article",
+      "venue": "American Journal of Health Promotion",
+      "authors": [
+        "Paul Dinneen Loprinzi"
+      ],
+      "score": 48,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4306156496",
+      "doi": "10.3389/fpsyg.2022.870561",
+      "title": "Resistance Training Combined With Cognitive Training Increases Brain Derived Neurotrophic Factor and Improves Cognitive Function in Healthy Older Adults",
+      "year": 2022,
+      "cites": 71,
+      "type": "article",
+      "venue": "Frontiers in Psychology",
+      "authors": [
+        "Luz Albany Arcila Castaño",
+        "Vivian Castillo de Lima",
+        "João Francisco Barbieri",
+        "Erick Guilherme Peixoto de Lucena",
+        "Arthur Fernandes Gáspari",
+        "Hidenori Arai"
+      ],
+      "score": 48,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2792264790",
+      "doi": "10.2147/cia.s152946",
+      "title": "Reference values of hand-grip dynamometry and the relationship between low strength and mortality in older Chileans",
+      "year": 2018,
+      "cites": 94,
+      "type": "article",
+      "venue": "Clinical Interventions in Aging",
+      "authors": [
+        "Lydia Lera M",
+        "Cecilia Albala",
+        "Bárbara D. Leyton",
+        "Carlos Márquez",
+        "Bárbara Angel B",
+        "Rodrigo Saguez"
+      ],
+      "score": 48,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1781390904",
+      "doi": "10.1111/j.1532-5415.2010.03154.x",
+      "title": "Heterogeneity in Rate of Decline in Grip, Hip, and Knee Strength and the Risk of All‐Cause Mortality: The Women's Health and Aging Study II",
+      "year": 2010,
+      "cites": 136,
+      "type": "article",
+      "venue": "Journal of the American Geriatrics Society",
+      "authors": [
+        "Qian‐Li Xue",
+        "Brock A. Beamer",
+        "Paulo H. M. Chaves",
+        "Jack M. Guralnik",
+        "Linda P. Fried"
+      ],
+      "score": 47,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2064304906",
+      "doi": "10.4103/0971-4065.73442",
+      "title": "Effects of aerobic exercise and resistance training on lipid profiles and inflammation status in patients on maintenance hemodialysis",
+      "year": 2010,
+      "cites": 134,
+      "type": "article",
+      "venue": "Indian Journal of Nephrology",
+      "authors": [
+        "Suzan Sanavi",
+        "Reza Afshar",
+        "L Shegarfy",
+        "Nader Shavandi"
+      ],
+      "score": 46,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3194064292",
+      "doi": "10.1093/gerona/glab230",
+      "title": "Impact of Relative Muscle Power on Hospitalization and All-Cause Mortality in Older Adults",
+      "year": 2021,
+      "cites": 73,
+      "type": "article",
+      "venue": "The Journals of Gerontology Series A",
+      "authors": [
+        "José Losa‐Reyna",
+        "Julián Alcázar",
+        "José Antonio Carranza Carnicero",
+        "Ana Alfaro‐Acha",
+        "Carmen Castillo Gallego",
+        "Cristina Rosado-Artalejo"
+      ],
+      "score": 46,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3023893188",
+      "doi": "10.1016/j.mayocp.2019.12.030",
+      "title": "Prognostic Relevance of Cardiorespiratory Fitness as Assessed by Submaximal Exercise Testing for All-Cause Mortality: A UK Biobank Prospective Study",
+      "year": 2020,
+      "cites": 79,
+      "type": "article",
+      "venue": "Mayo Clinic Proceedings",
+      "authors": [
+        "Jari Antero Laukkanen",
+        "Setor Kwadzo Kunutsor",
+        "Thomas E. Yates",
+        "Peter Willeit",
+        "Urho M. Kujala",
+        "Hassan M. Khan"
+      ],
+      "score": 46,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2138729831",
+      "doi": "10.5664/jcsm.27074",
+      "title": "Lack of Regular Exercise, Depression, and Degree of Apnea are Predictors of Excessive Daytime Sleepiness in Patients with Sleep Apnea: Sex Differences",
+      "year": 2008,
+      "cites": 142,
+      "type": "article",
+      "venue": "Journal of Clinical Sleep Medicine",
+      "authors": [
+        "Maria Basta",
+        "Hung-Mo Lin",
+        "Slobodanka Pejovic",
+        "Alexios Sarrigiannidis",
+        "Edward O. Bixler",
+        "Alexandros N. Vgontzas"
+      ],
+      "score": 45,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2085378190",
+      "doi": "10.1097/hcr.0000000000000105",
+      "title": "A Systematic Review of Resistance Training Versus Endurance Training in COPD",
+      "year": 2015,
+      "cites": 75,
+      "type": "review",
+      "venue": "Journal of Cardiopulmonary Rehabilitation and Prevention",
+      "authors": [
+        "Ulrik Winning Iepsen",
+        "Karsten Juhl Jørgensen",
+        "Thomas Jørgen Ringbaek",
+        "Henrik Hansen",
+        "Conni Skrubbeltrang",
+        "Peter E. Lange"
+      ],
+      "score": 44,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2593604274",
+      "doi": "10.1007/s40520-017-0740-9",
+      "title": "Effects of feedback-based balance and core resistance training vs. Pilates training on cognitive functions in older women with mild cognitive impairment: a pilot randomized controlled trial",
+      "year": 2017,
+      "cites": 83,
+      "type": "article",
+      "venue": "Aging Clinical and Experimental Research",
+      "authors": [
+        "Zrinka Greblo",
+        "Valerija Križanić",
+        "Nejc Šarabon",
+        "Goran Marković"
+      ],
+      "score": 44,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2113046738",
+      "doi": "10.2522/ptj.20130270",
+      "title": "Relationship Between Lower Extremity Muscle Strength and All-Cause Mortality in Japanese Patients Undergoing Dialysis",
+      "year": 2014,
+      "cites": 104,
+      "type": "article",
+      "venue": "Physical Therapy",
+      "authors": [
+        "Ryota Matsuzawa",
+        "Atsuhiko Matsunaga",
+        "Guoqin Wang",
+        "Shuhei Yamamoto",
+        "Toshiki Kutsuna",
+        "Akira Ishii"
+      ],
+      "score": 43,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3199777466",
+      "doi": "10.1002/jcsm.12778",
+      "title": "Associations of low hand grip strength with 1 year mortality of cancer cachexia: a multicentre observational study",
+      "year": 2021,
+      "cites": 69,
+      "type": "article",
+      "venue": "Journal of Cachexia, Sarcopenia and Muscle",
+      "authors": [
+        "Mengmeng Song",
+        "Qi Zhang",
+        "Meng Tang",
+        "Xi Zhang",
+        "Guo‐Tian Ruan",
+        "Xiaowei Zhang"
+      ],
+      "score": 43,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2739586383",
+      "doi": "10.3945/ajcn.117.156851",
+      "title": "Independent and joint associations of grip strength and adiposity with all-cause and cardiovascular disease mortality in 403,199 adults: the UK Biobank study",
+      "year": 2017,
+      "cites": 89,
+      "type": "article",
+      "venue": "American Journal of Clinical Nutrition",
+      "authors": [
+        "Youngwon Kim",
+        "Katrien Wijndaele",
+        "Duck-chul Lee",
+        "Stephen J. Sharp",
+        "Nicholas J. Wareham",
+        "Søren Brage"
+      ],
+      "score": 43,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2464573660",
+      "doi": "10.1007/s12609-016-0218-3",
+      "title": "Reducing the Risk of Breast Cancer Recurrence: an Evaluation of the Effects and Mechanisms of Diet and Exercise",
+      "year": 2016,
+      "cites": 95,
+      "type": "review",
+      "venue": "Current Breast Cancer Reports",
+      "authors": [
+        "Christina Marie Dieli-Conwright",
+        "Kyuwan Lee",
+        "Jacqueline L. Kiwata"
+      ],
+      "score": 43,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2145564658",
+      "doi": "10.4278/ajhp.081125-quan-292",
+      "title": "Effects of Resistance Training on Functional Ability in Elderly Individuals",
+      "year": 2011,
+      "cites": 117,
+      "type": "article",
+      "venue": "American Journal of Health Promotion",
+      "authors": [
+        "Mariane M. Fahlman",
+        "Nancy H. McNevin",
+        "Debra Boardley",
+        "Amy L. Morgan",
+        "Robert V. Topp"
+      ],
+      "score": 42,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2120944348",
+      "doi": "10.1093/aje/kwu142",
+      "title": "Physical Activity, Sedentary Behavior, and Cause-Specific Mortality in Black and White Adults in the Southern Community Cohort Study",
+      "year": 2014,
+      "cites": 103,
+      "type": "article",
+      "venue": "American Journal of Epidemiology",
+      "authors": [
+        "Charles E. Matthews",
+        "Sarah S. Cohen",
+        "Jay H. Fowke",
+        "Xijing Han",
+        "Qian Xiao",
+        "Maciej S. Buchowski"
+      ],
+      "score": 42,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1985076560",
+      "doi": "10.1136/thoraxjnl-2012-202764",
+      "title": "Skeletal muscle molecular responses to resistance training and dietary supplementation in COPD",
+      "year": 2013,
+      "cites": 106,
+      "type": "article",
+      "venue": "Thorax",
+      "authors": [
+        "Despina Constantin",
+        "Manoj K. Menon",
+        "Linzy Houchen‐Wolloff",
+        "Michael D.L. Morgan",
+        "Sally Singh",
+        "Paul Leonard Greenhaff"
+      ],
+      "score": 41,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2065422476",
+      "doi": "10.1097/jes.0b013e3181c5cd5a",
+      "title": "Balancing Lymphedema Risk: Exercise Versus Deconditioning for Breast Cancer Survivors",
+      "year": 2009,
+      "cites": 125,
+      "type": "article",
+      "venue": "Exercise and Sport Sciences Reviews",
+      "authors": [
+        "Kathryn H. Schmitz"
+      ],
+      "score": 41,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2888835911",
+      "doi": "10.14336/ad.2018.0325",
+      "title": "Prospective Views for Whey Protein and/or Resistance Training Against Age-related Sarcopenia",
+      "year": 2018,
+      "cites": 79,
+      "type": "review",
+      "venue": "Aging and Disease",
+      "authors": [
+        "Yuxiao Liao",
+        "Zhao Peng",
+        "Liangkai Chen",
+        "Yan Zhang",
+        "Qian Cheng",
+        "Andreas Klaus Nussler"
+      ],
+      "score": 40,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2805973436",
+      "doi": "10.1186/s12889-018-5434-5",
+      "title": "Daily step count and all-cause mortality in a sample of Japanese elderly people: a cohort study",
+      "year": 2018,
+      "cites": 75,
+      "type": "article",
+      "venue": "BMC Public Health",
+      "authors": [
+        "Naofumi Yamamoto",
+        "Hideo Miyazaki",
+        "Mieko Shimada",
+        "Naoki Nakagawa",
+        "Susumu S. Sawada",
+        "Mamoru Nishimuta"
+      ],
+      "score": 38,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2799846305",
+      "doi": "10.1177/1179546818771894",
+      "title": "Associations of Grip Strength and Change in Grip Strength With All-Cause and Cardiovascular Mortality in a European Older Population",
+      "year": 2018,
+      "cites": 75,
+      "type": "article",
+      "venue": "Clinical Medicine Insights: Cardiology",
+      "authors": [
+        "Orawan Prasitsiriphon",
+        "Wiraporn Pothisiri"
+      ],
+      "score": 38,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3158961371",
+      "doi": "10.1111/sms.13980",
+      "title": "Cardiorespiratory fitness and all‐cause mortality in adults diagnosed with cancer systematic review and meta‐analysis",
+      "year": 2021,
+      "cites": 45,
+      "type": "review",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Yasmín Ezzatvar",
+        "Robinson Ramírez‐Vélez",
+        "Mikel Lopez Saez de Asteasu",
+        "Nicolás Martínez‐Velilla",
+        "Fabrício Zambom-Ferraresi",
+        "Felipe Lobelo"
+      ],
+      "score": 38,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2747944204",
+      "doi": "10.1016/j.ahj.2017.08.022",
+      "title": "Cardiorespiratory fitness versus physical activity as predictors of all-cause mortality in men",
+      "year": 2017,
+      "cites": 76,
+      "type": "article",
+      "venue": "American Heart Journal",
+      "authors": [
+        "Taryn Davidson",
+        "Baruch Vainshelboim",
+        "Peter F Kokkinos",
+        "Jonathan N. Myers",
+        "Robert R. Ross"
+      ],
+      "score": 37,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4399787299",
+      "doi": "10.1016/j.ypmed.2024.108047",
+      "title": "Daily steps and all-cause mortality: An umbrella review and meta-analysis",
+      "year": 2024,
+      "cites": 33,
+      "type": "review",
+      "venue": "Preventive Medicine",
+      "authors": [
+        "Eva Rodríguez‐Gutiérrez",
+        "Ana Isabel Torres-Costoso",
+        "Borja del Pozo Cruz",
+        "Sergio Núñez de Arenas‐Arroyo",
+        "Carlos Pascual‐Morena",
+        "Bruno Bizzozero‐Peroni"
+      ],
+      "score": 36,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3026415420",
+      "doi": "10.1111/sms.13726",
+      "title": "Step by step: Association of device‐measured daily steps with all‐cause mortality—A prospective cohort Study",
+      "year": 2020,
+      "cites": 62,
+      "type": "article",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Bjørge Herman Hansen",
+        "Knut Eirik Dalene",
+        "Ulf Ekelund",
+        "Morten Wang Fagerland",
+        "Elin Kolle",
+        "Jostein Steene‐Johannessen"
+      ],
+      "score": 36,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2141966112",
+      "doi": "10.2217/ahe.10.46",
+      "title": "Exercise in Aging: Its Important Role in Mortality, Obesity and Insulin Resistance",
+      "year": 2010,
+      "cites": 101,
+      "type": "article",
+      "venue": "Aging Health",
+      "authors": [
+        "Alice S. Ryan"
+      ],
+      "score": 35,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2164505669",
+      "doi": "10.2522/ptj.20110403",
+      "title": "Global Muscle Strength But Not Grip Strength Predicts Mortality and Length of Stay in a General Population in a Surgical Intensive Care Unit",
+      "year": 2012,
+      "cites": 92,
+      "type": "article",
+      "venue": "Physical Therapy",
+      "authors": [
+        "Jeanette J. Lee",
+        "Karen Waak",
+        "Martina Grosse-Sundrup",
+        "Feifei Xue",
+        "Jarone Lee",
+        "Daniel Chipman"
+      ],
+      "score": 34,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4225145203",
+      "doi": "10.1186/s11556-022-00291-3",
+      "title": "Physical activity and sedentary behavior trajectories and their associations with quality of life, disability, and all-cause mortality",
+      "year": 2022,
+      "cites": 50,
+      "type": "article",
+      "venue": "European Review of Aging and Physical Activity",
+      "authors": [
+        "Aarón Salinas‐Rodríguez",
+        "Betty Soledad Manrique-Espinoza",
+        "Rosa Palazuelos‐González",
+        "Ana Rivera‐Almaraz",
+        "Alejandra Jáuregui"
+      ],
+      "score": 34,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2140383263",
+      "doi": "10.1002/pbc.24410",
+      "title": "Exercise capacity in long‐term survivors of pediatric cancer: An analysis from the cardiac risk factors in childhood cancer survivors study",
+      "year": 2012,
+      "cites": 91,
+      "type": "article",
+      "venue": "Pediatric Blood & Cancer",
+      "authors": [
+        "Angela M. Miller",
+        "Gabriela Lopez‐Mitnik",
+        "Gabriel A. Somarriba",
+        "Stuart R. Lipsitz",
+        "Andrea S. Hinkle",
+        "Louis S. Constine"
+      ],
+      "score": 34,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2955977104",
+      "doi": "10.1161/jaha.118.010406",
+      "title": "Types of Sedentary Behavior and Risk of Cardiovascular Events and Mortality in Blacks: The Jackson Heart Study",
+      "year": 2019,
+      "cites": 60,
+      "type": "article",
+      "venue": "Journal of the American Heart Association",
+      "authors": [
+        "Jeanette M. Garcia",
+        "Andrea Tiana Duran",
+        "Joseph E. Schwartz",
+        "John N. Booth",
+        "Steven P. Hooker",
+        "Joshua Zebadiah Willey"
+      ],
+      "score": 33,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3174705626",
+      "doi": "10.1016/j.atherosclerosis.2021.06.904",
+      "title": "Is estimated cardiorespiratory fitness an effective predictor for cardiovascular and all-cause mortality? A meta-analysis",
+      "year": 2021,
+      "cites": 39,
+      "type": "review",
+      "venue": "Atherosclerosis",
+      "authors": [
+        "Shanhu Qiu",
+        "Xue Cai",
+        "Zilin Sun",
+        "Tongzhi Wu",
+        "Uwe Schümann"
+      ],
+      "score": 33,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1965244582",
+      "doi": "10.4065/84.9.780",
+      "title": "The Association Between Cardiorespiratory Fitness and Risk of All-Cause Mortality Among Women With Impaired Fasting Glucose or Undiagnosed Diabetes Mellitus",
+      "year": 2009,
+      "cites": 99,
+      "type": "article",
+      "venue": "Mayo Clinic Proceedings",
+      "authors": [
+        "George William Lyerly",
+        "Xuemei Sui",
+        "Carl J. Lavie",
+        "Timothy S. Church",
+        "Gregory A. Hand",
+        "Steven N. Blair"
+      ],
+      "score": 33,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2944799851",
+      "doi": "10.1136/bmjopen-2018-027019",
+      "title": "Impact of handgrip strength on cardiovascular, cancer and all-cause mortality in the Korean longitudinal study of ageing",
+      "year": 2019,
+      "cites": 58,
+      "type": "article",
+      "venue": "BMJ Open",
+      "authors": [
+        "Gyu Ri Kim",
+        "Jiyu Sun",
+        "Minkyung Han",
+        "Sohee Park",
+        "Chung Mo Nam"
+      ],
+      "score": 32,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2576845799",
+      "doi": "10.1016/j.amepre.2016.10.033",
+      "title": "Accelerometry-Assessed Latent Class Patterns of Physical Activity and Sedentary Behavior With Mortality",
+      "year": 2017,
+      "cites": 66,
+      "type": "article",
+      "venue": "American Journal of Preventive Medicine",
+      "authors": [
+        "Kelly R. Evenson",
+        "Amy H. Herring",
+        "Fang Wen"
+      ],
+      "score": 32,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4396514125",
+      "doi": "10.1007/s40279-024-02031-2",
+      "title": "The Influence of Exercise on Cancer Risk, the Tumor Microenvironment and the Treatment of Cancer",
+      "year": 2024,
+      "cites": 40,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Anqi He",
+        "Yamin Pu",
+        "Chengsen Jia",
+        "Meng‐Ling Wu",
+        "Hongchen He",
+        "Yong Xia"
+      ],
+      "score": 32,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2583253835",
+      "doi": "10.1016/j.mayocp.2016.12.004",
+      "title": "Physical Activity and the Effect of Multimorbidity on All-Cause Mortality in Older Adults",
+      "year": 2017,
+      "cites": 64,
+      "type": "article",
+      "venue": "Mayo Clinic Proceedings",
+      "authors": [
+        "David Martínez‐Gómez",
+        "Pilar Guallar‐Castillón",
+        "Esther García‐Esquinas",
+        "Stefania Bandinelli",
+        "Fernando Rodríguez‐Artalejo"
+      ],
+      "score": 31,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4313201444",
+      "doi": "10.1016/j.jhepr.2022.100663",
+      "title": "Adverse muscle composition is a significant risk factor for all-cause mortality in NAFLD",
+      "year": 2022,
+      "cites": 46,
+      "type": "article",
+      "venue": "JHEP Reports",
+      "authors": [
+        "Jennifer Linge",
+        "Patrik Nasr",
+        "Arun Jayant Sanyal",
+        "Olof Dahlqvist Leinhard",
+        "Mattias Ekstedt"
+      ],
+      "score": 31,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4224022036",
+      "doi": "10.3389/fpsyg.2022.811534",
+      "title": "Effects of Classroom-Based Resistance Training With and Without Cognitive Training on Adolescents’ Cognitive Function, On-task Behavior, and Muscular Fitness",
+      "year": 2022,
+      "cites": 46,
+      "type": "article",
+      "venue": "Frontiers in Psychology",
+      "authors": [
+        "Katie Jane Robinson",
+        "David Revalds Lubans",
+        "Myrto Foteini Mavilidi",
+        "Charles H. Hillman",
+        "Valentin Benzing",
+        "Sarah Ruth Valkenborghs"
+      ],
+      "score": 31,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4394688202",
+      "doi": "10.1186/s11556-024-00344-9",
+      "title": "Resistance training's impact on blood biomarkers and cognitive function in older adults with low and high risk of mild cognitive impairment: a randomized controlled trial",
+      "year": 2024,
+      "cites": 34,
+      "type": "article",
+      "venue": "European Review of Aging and Physical Activity",
+      "authors": [
+        "Wouter A. J. Vints",
+        "Evrim Gökçe",
+        "Julija Šeikinaitė",
+        "Simona Kušleikienė",
+        "Vida Janina Česnaitienė",
+        "Jeanine A M C F Verbunt"
+      ],
+      "score": 30,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2005963082",
+      "doi": "10.1371/journal.pone.0101548",
+      "title": "Leisure-Time Physical Activity and All-Cause Mortality",
+      "year": 2014,
+      "cites": 71,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Jouni Lahti",
+        "Ansku Holstila",
+        "Eero T. Lahelma",
+        "Ossi Rahkonen"
+      ],
+      "score": 29,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1993207517",
+      "doi": "10.1159/000334732",
+      "title": "Pretransplant Physical Activity Predicts All-Cause Mortality in Kidney Transplant Recipients",
+      "year": 2011,
+      "cites": 82,
+      "type": "article",
+      "venue": "American Journal of Nephrology",
+      "authors": [
+        "Sylvia E. Rosas",
+        "Peter Philip Reese",
+        "Yonghong Huan",
+        "Cataldo Doria",
+        "Philip T. Cochetti",
+        "Alden Michael Doyle"
+      ],
+      "score": 29,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2254732597",
+      "doi": "10.1016/j.mayocp.2015.10.017",
+      "title": "Determining the Importance of Meeting Muscle-Strengthening Activity Guidelines: Is the Behavior or the Outcome of the Behavior (Strength) a More Important Determinant of All-Cause Mortality?",
+      "year": 2015,
+      "cites": 68,
+      "type": "article",
+      "venue": "Mayo Clinic Proceedings",
+      "authors": [
+        "Scott J. Dankel",
+        "Jeremy P. Loenneke",
+        "Paul Dinneen Loprinzi"
+      ],
+      "score": 29,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4386083683",
+      "doi": "10.1111/1753-0407.13464",
+      "title": "Associations between handgrip strength and skeletal muscle mass with all‐cause mortality and cardiovascular mortality in people with type 2 diabetes: A prospective cohort study of the UK Biobank",
+      "year": 2023,
+      "cites": 40,
+      "type": "article",
+      "venue": "Journal of Diabetes",
+      "authors": [
+        "Lingqi Wei",
+        "Jingjing Zeng",
+        "Menglin Fan",
+        "Bo Chen",
+        "Xiaying Li",
+        "Ying Li"
+      ],
+      "score": 29,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4402478604",
+      "doi": "10.1186/s12916-024-03599-2",
+      "title": "Replacement of sedentary behavior with various physical activities and the risk of all-cause and cause-specific mortality",
+      "year": 2024,
+      "cites": 36,
+      "type": "article",
+      "venue": "BMC Medicine",
+      "authors": [
+        "Qinyu Chang",
+        "Yiqun Zhu",
+        "Zhichen Liu",
+        "Jun Sheng Cheng",
+        "Huaying Liang",
+        "Fengyu Lin"
+      ],
+      "score": 29,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2081010589",
+      "doi": "10.1152/japplphysiol.00319.2011",
+      "title": "Exercise lowers estrogen and progesterone levels in premenopausal women at high risk of breast cancer",
+      "year": 2011,
+      "cites": 82,
+      "type": "article",
+      "venue": "Journal of Applied Physiology",
+      "authors": [
+        "D. A. Kossman",
+        "Nancy I. Williams",
+        "Susan M. Domchek",
+        "Mindy S. Kurzer",
+        "Jill E. Stopfer",
+        "Kathryn H. Schmitz"
+      ],
+      "score": 29,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3201496454",
+      "doi": "10.3389/fendo.2021.732255",
+      "title": "The Effects of Diet and Exercise on Endogenous Estrogens and Subsequent Breast Cancer Risk in Postmenopausal Women",
+      "year": 2021,
+      "cites": 46,
+      "type": "review",
+      "venue": "Frontiers in Endocrinology",
+      "authors": [
+        "Alleigh Wiggs",
+        "Justin K. Chandler",
+        "Aynur Aktaş",
+        "Susan Sumner",
+        "Delisha A. Stewart"
+      ],
+      "score": 29,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2021077206",
+      "doi": "10.1249/mss.0b013e3181df12bf",
+      "title": "Cardiorespiratory Fitness, Adiposity, and All-Cause Mortality in Women",
+      "year": 2010,
+      "cites": 83,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Stephen William Farrell",
+        "Shannon J. FitzGerald",
+        "Paul A. McAuley",
+        "Carolyn E. Barlow"
+      ],
+      "score": 28,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2071340237",
+      "doi": "10.1007/s00221-011-2906-6",
+      "title": "Post-exercise depression in corticomotor excitability after dynamic movement: a general property of fatiguing and non-fatiguing exercise",
+      "year": 2011,
+      "cites": 75,
+      "type": "article",
+      "venue": "Experimental Brain Research",
+      "authors": [
+        "Wei‐Peng Teo",
+        "Julian P. Rodrigues",
+        "Francis L. Mastaglia",
+        "Gary W. Thickbroom"
+      ],
+      "score": 27,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2064395288",
+      "doi": "10.1245/s10434-014-3493-0",
+      "title": "Cardiopulmonary Exercise Testing for Preoperative Risk Assessment before Pancreaticoduodenectomy for Cancer",
+      "year": 2014,
+      "cites": 66,
+      "type": "article",
+      "venue": "Annals of Surgical Oncology",
+      "authors": [
+        "Muneer Ahmed Junejo",
+        "James M. Mason",
+        "Aali Jan Sheen",
+        "Angella Bryan",
+        "J. Moore",
+        "Peter Foster"
+      ],
+      "score": 27,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3098207002",
+      "doi": "10.2174/1874609813999201110192221",
+      "title": "Benefits of Resistance Training in Older Adults",
+      "year": 2020,
+      "cites": 44,
+      "type": "review",
+      "venue": "Current Aging Science",
+      "authors": [
+        "Majid Mufaqam Syed‐Abdul"
+      ],
+      "score": 26,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3046741450",
+      "doi": "10.1080/02640414.2020.1763740",
+      "title": "Improving cognitive and physical function through 12-weeks of resistance training in older adults: Randomized controlled trial",
+      "year": 2020,
+      "cites": 40,
+      "type": "article",
+      "venue": "Journal of Sports Sciences",
+      "authors": [
+        "Paulo Ricardo Pereira dos Santos",
+        "Bruno Remígio Cavalcante",
+        "Andreya Karolyne Dos Santos Vieira",
+        "Marcos Duarte Guimarães",
+        "Antônio Marconi Leandro da Silva",
+        "Anderson da Costa Armstrong"
+      ],
+      "score": 26,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2978940411",
+      "doi": "10.1016/j.archger.2019.103961",
+      "title": "Association of baseline hand grip strength and annual change in hand grip strength with mortality among older people",
+      "year": 2019,
+      "cites": 47,
+      "type": "article",
+      "venue": "Archives of Gerontology and Geriatrics",
+      "authors": [
+        "Rahul Malhotra",
+        "Md. Ismail Tareque",
+        "Ngiap Chuan Tan",
+        "Stefan Ma"
+      ],
+      "score": 26,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2589725866",
+      "doi": "10.1093/ageing/afw222",
+      "title": "Mortality in the Hertfordshire Ageing Study: association with level and loss of hand grip strength in later life",
+      "year": 2016,
+      "cites": 57,
+      "type": "article",
+      "venue": "Age and Ageing",
+      "authors": [
+        "Holly Emma Syddall",
+        "Leo D. Westbury",
+        "Richard Matthew Dodds",
+        "Elaine Dennison",
+        "Cyrus C. Cooper",
+        "Avan Aihie Sayer"
+      ],
+      "score": 26,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4322616845",
+      "doi": "10.1001/jamanetworkopen.2023.0842",
+      "title": "Analysis of Cardiorespiratory Fitness in Early Adulthood and Midlife With All-Cause Mortality and Fatal or Nonfatal Cardiovascular Disease",
+      "year": 2023,
+      "cites": 36,
+      "type": "article",
+      "venue": "JAMA Network Open",
+      "authors": [
+        "Kelley Pettee Gabriel",
+        "Byron C. Jaeger",
+        "Cora Elizabeth Lewis",
+        "Stephen Sidney",
+        "Erin E. Dooley",
+        "Mercedes R. Carnethon"
+      ],
+      "score": 26,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2337115662",
+      "doi": "10.5271/sjweh.3563",
+      "title": "Self-reported occupational physical activity and cardiorespiratory fitness: Importance for cardiovascular disease and all-cause mortality",
+      "year": 2016,
+      "cites": 54,
+      "type": "article",
+      "venue": "Scandinavian Journal of Work Environment & Health",
+      "authors": [
+        "Andreas Holtermann",
+        "Jacob Louis Marott",
+        "Finn Gyntelberg",
+        "Karen Søgaard",
+        "Ole Steen Mortensen",
+        "Eva Prescott"
+      ],
+      "score": 25,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2947473821",
+      "doi": "10.1186/s12877-019-1140-0",
+      "title": "Handgrip strength, depression, and all-cause mortality in Korean older adults",
+      "year": 2019,
+      "cites": 45,
+      "type": "article",
+      "venue": "BMC Geriatrics",
+      "authors": [
+        "Soohyun Park",
+        "Jinkyung Cho",
+        "Donghyun Kim",
+        "Youngyun Jin",
+        "Inhwan Lee",
+        "Haeryun Hong"
+      ],
+      "score": 24,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4318917003",
+      "doi": "10.1249/mss.0000000000003133",
+      "title": "Dose–Response Relationships between Objectively Measured Daily Steps and Mortality among Frail and Nonfrail Older Adults",
+      "year": 2023,
+      "cites": 33,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Daiki Watanabe",
+        "Tsukasa Yoshida",
+        "Yuya Watanabe",
+        "Yosuke Yamada",
+        "Motohiko Miyachi",
+        "Misaka Kimura"
+      ],
+      "score": 24,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2749315777",
+      "doi": "10.1007/s40471-017-0119-7",
+      "title": "An Evaluation of the Evidence Relating to Physical Inactivity, Sedentary Behavior, and Cancer Incidence and Mortality",
+      "year": 2017,
+      "cites": 49,
+      "type": "review",
+      "venue": "Current Epidemiology Reports",
+      "authors": [
+        "Brigid Mary Lynch",
+        "Michael Fred Leitzmann"
+      ],
+      "score": 24,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4388033582",
+      "doi": "10.1186/s12916-023-03118-9",
+      "title": "Joint association of sedentary behavior and vitamin D status with mortality among cancer survivors",
+      "year": 2023,
+      "cites": 32,
+      "type": "article",
+      "venue": "BMC Medicine",
+      "authors": [
+        "Yu Yu",
+        "Sijing Cheng",
+        "Hao Huang",
+        "Yu Deng",
+        "Chi Cai",
+        "Min Gu"
+      ],
+      "score": 24,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2674929521",
+      "doi": "10.1016/j.mayocpiqo.2017.04.007",
+      "title": "Nonexercise Estimated Cardiorespiratory Fitness and Mortality Due to All Causes and Cardiovascular Disease: The NHANES III Study",
+      "year": 2017,
+      "cites": 47,
+      "type": "article",
+      "venue": "Mayo Clinic Proceedings: Innovations, Quality & Outcomes",
+      "authors": [
+        "Yanan Zhang",
+        "Jiajia Zhang",
+        "Jie Zhou",
+        "Linda Ernstsen",
+        "Carl J. Lavie",
+        "Steven P. Hooker"
+      ],
+      "score": 23,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2073903727",
+      "doi": "10.1097/ede.0b013e31819e3f28",
+      "title": "Leisure-time Physical Activity and All-cause Mortality in an Elderly Cohort",
+      "year": 2009,
+      "cites": 68,
+      "type": "article",
+      "venue": "Epidemiology",
+      "authors": [
+        "Oliver Bembom",
+        "Mark J. van der Laan",
+        "Thaddeus J. Haight",
+        "Ira B. Tager"
+      ],
+      "score": 22,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2614840225",
+      "doi": "10.1093/ageing/afx087",
+      "title": "Initial level and rate of change in grip strength predict all-cause mortality in very old adults",
+      "year": 2017,
+      "cites": 45,
+      "type": "article",
+      "venue": "Age and Ageing",
+      "authors": [
+        "Antoneta Granic",
+        "Karen Davies",
+        "Carol Jagger",
+        "Richard Matthew Dodds",
+        "Thomas B. L. Kirkwood",
+        "Avan Aihie Sayer"
+      ],
+      "score": 22,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4296890741",
+      "doi": "10.1016/j.smhs.2022.09.002",
+      "title": "Dynapenia in all-cause mortality and its relationship with sedentary behavior in community-dwelling older adults",
+      "year": 2022,
+      "cites": 32,
+      "type": "article",
+      "venue": "Sports Medicine and Health Science",
+      "authors": [
+        "Rízia Rocha Silva",
+        "Lucas Lima Galvão",
+        "Joilson Meneguci",
+        "Douglas de Assis Teles Santos",
+        "Jair Sindra Virtuoso Júnior",
+        "Sheilla Tribess"
+      ],
+      "score": 22,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1971425322",
+      "doi": "10.1016/j.juro.2009.07.028",
+      "title": "Exercise and Prostate Cancer Risk in a Cohort of Veterans Undergoing Prostate Needle Biopsy",
+      "year": 2009,
+      "cites": 66,
+      "type": "article",
+      "venue": "The Journal of Urology",
+      "authors": [
+        "Jodi A Antonelli",
+        "Lee W. Jones",
+        "Lionel L. Bañez",
+        "Jean-Alfred Thomas",
+        "Kelly Anderson",
+        "Loretta A. Taylor"
+      ],
+      "score": 22,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4403701584",
+      "doi": "10.1002/jcsm.13619",
+      "title": "Association of Muscle Strength With All‐Cause Mortality in the Oldest Old: Prospective Cohort Study From 28 Countries",
+      "year": 2024,
+      "cites": 26,
+      "type": "article",
+      "venue": "Journal of Cachexia, Sarcopenia and Muscle",
+      "authors": [
+        "Lars Louis Andersen",
+        "Rubén López‐Bueno",
+        "Rodrigo Núñez‐Cortés",
+        "Eduardo Lusa Cadore",
+        "Ana Polo‐López",
+        "Joaquín Calatayud"
+      ],
+      "score": 21,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4323309858",
+      "doi": "10.3389/fpubh.2023.1087248",
+      "title": "Physical performance and muscle strength rather than muscle mass are predictor of all-cause mortality in hemodialysis patients",
+      "year": 2023,
+      "cites": 27,
+      "type": "article",
+      "venue": "Frontiers in Public Health",
+      "authors": [
+        "Xiaoyu Chen",
+        "Peipei Han",
+        "Kun Zhang",
+        "Zhenwen Liang",
+        "Chen Yu",
+        "Ningtao Lu"
+      ],
+      "score": 20,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4404979769",
+      "doi": "10.3389/fphys.2024.1496544",
+      "title": "The power of creatine plus resistance training for healthy aging: enhancing physical vitality and cognitive function",
+      "year": 2024,
+      "cites": 23,
+      "type": "article",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Diego A. Bonilla",
+        "Jeffrey R. Stout",
+        "Darren Glenn Candow",
+        "José Daniel Jiménez‐García",
+        "Luis Mario Gómez-Miranda",
+        "Melinna Ortiz-Ortiz"
+      ],
+      "score": 19,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2512925528",
+      "doi": "10.1007/s00520-016-3374-0",
+      "title": "Effects of resistance exercise in women with or at risk for breast cancer-related lymphedema",
+      "year": 2016,
+      "cites": 42,
+      "type": "article",
+      "venue": "Supportive Care in Cancer",
+      "authors": [
+        "Emily Simonavice",
+        "Jeong‐Su Kim",
+        "Lynn B. Panton"
+      ],
+      "score": 19,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2165505198",
+      "doi": "10.3346/jkms.2009.24.1.13",
+      "title": "Physical Activity and Physical Fitness as Predictors of All-Cause Mortality in Korean Men",
+      "year": 2009,
+      "cites": 56,
+      "type": "article",
+      "venue": "Journal of Korean Medical Science",
+      "authors": [
+        "Minseon Park",
+        "So-Yeon Chung",
+        "Yoosoo Chang",
+        "Kyungwoo Kim"
+      ],
+      "score": 18,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4283205405",
+      "doi": "10.3389/fresc.2022.927629",
+      "title": "The Effects of Resistance Training on Physical Fitness and Neuromotor-Cognitive Functions in Adults With Down Syndrome",
+      "year": 2022,
+      "cites": 27,
+      "type": "article",
+      "venue": "Frontiers in Rehabilitation Sciences",
+      "authors": [
+        "Emily M. Post",
+        "William J. Kraemer",
+        "Madison L. Kackley",
+        "Lydia K. Caldwell",
+        "Jeff S. Volek",
+        "Barbara N. Sanchez"
+      ],
+      "score": 18,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2516200522",
+      "doi": "10.1186/s12877-016-0326-y",
+      "title": "Effect of anaemia on hand grip strength, walking speed, functionality and 1 year mortality in older hospitalized patients",
+      "year": 2016,
+      "cites": 39,
+      "type": "article",
+      "venue": "BMC Geriatrics",
+      "authors": [
+        "Etienne Joosten",
+        "Elke Detroyer",
+        "Koen Milisen"
+      ],
+      "score": 18,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2288550907",
+      "doi": "10.1007/s11357-016-9899-9",
+      "title": "Lower extremity muscular strength, sedentary behavior, and mortality",
+      "year": 2016,
+      "cites": 39,
+      "type": "article",
+      "venue": "AGE",
+      "authors": [
+        "Paul Dinneen Loprinzi"
+      ],
+      "score": 18,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3154698067",
+      "doi": "10.1016/j.jshs.2021.04.002",
+      "title": "Adverse associations of sedentary behavior with cancer incidence and all-cause mortality: A prospective cohort study",
+      "year": 2021,
+      "cites": 29,
+      "type": "article",
+      "venue": "Journal of Sport and Health Science",
+      "authors": [
+        "Yuan Lin",
+        "Qiong Liu",
+        "Fangchao Liu",
+        "Keyong Huang",
+        "Jianxin Li",
+        "Xueli Yang"
+      ],
+      "score": 18,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4224565039",
+      "doi": "10.1016/j.jad.2022.04.079",
+      "title": "Physical exercise, depression, and anxiety in 2190 affective disorder subjects",
+      "year": 2022,
+      "cites": 25,
+      "type": "article",
+      "venue": "Journal of Affective Disorders",
+      "authors": [
+        "Michele D'Angelantonio",
+        "Joanna L. Collins",
+        "Mirko Manchia",
+        "Ross J. Baldessarini",
+        "Leonardo Tondo"
+      ],
+      "score": 17,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1940043362",
+      "doi": "10.1016/j.annepidem.2015.04.006",
+      "title": "Physical activity, sedentary behavior and all-cause mortality among blacks and whites with diabetes",
+      "year": 2015,
+      "cites": 40,
+      "type": "article",
+      "venue": "Annals of Epidemiology",
+      "authors": [
+        "Kimberly Glenn",
+        "James C. Slaughter",
+        "Jay H. Fowke",
+        "Maciej S. Buchowski",
+        "Charles E. Matthews",
+        "Lisa B. Signorello"
+      ],
+      "score": 17,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2978743355",
+      "doi": "10.1016/j.jsams.2019.09.018",
+      "title": "Daily steps and diet, but not sleep, are related to mortality in older Australians",
+      "year": 2019,
+      "cites": 30,
+      "type": "article",
+      "venue": "Journal of science and medicine in sport",
+      "authors": [
+        "Stina Oftedal",
+        "Elizabeth G. Holliday",
+        "John Richard Attia",
+        "Wendy J. Brown",
+        "Clare Elizabeth Collins",
+        "Ben D. Ewald"
+      ],
+      "score": 16,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2782462798",
+      "doi": "10.1016/j.mayocp.2017.11.020",
+      "title": "Change in Submaximal Cardiorespiratory Fitness and All-Cause Mortality",
+      "year": 2018,
+      "cites": 32,
+      "type": "article",
+      "venue": "Mayo Clinic Proceedings",
+      "authors": [
+        "Louise de Lannoy",
+        "Xuemei Sui",
+        "Carl J. Lavie",
+        "Steven N. Blair",
+        "Robert R. Ross"
+      ],
+      "score": 16,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2515145834",
+      "doi": "10.1016/j.lfs.2016.08.025",
+      "title": "Loss of strength capacity is associated with mortality, but resistance exercise training promotes only modest effects during cachexia progression",
+      "year": 2016,
+      "cites": 33,
+      "type": "article",
+      "venue": "Life Sciences",
+      "authors": [
+        "Willian das Neves",
+        "Christiano R. R. Alves",
+        "Ney Robson de Almeida",
+        "Fátima Lúcia Rodrigues Guimarães",
+        "Paulo Rizzo Ramires",
+        "Patricia Chakur Brum"
+      ],
+      "score": 15,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4414475051",
+      "doi": "10.1002/14651858.cd016001",
+      "title": "Resistance training for people with stroke",
+      "year": 2025,
+      "cites": 17,
+      "type": "review",
+      "venue": "Cochrane Database of Systematic Reviews",
+      "authors": [
+        "David H. Saunders",
+        "Graham Baker",
+        "Joshua D Cheyne",
+        "Kay Cooper",
+        "Natalie Ann Fini",
+        "Alixe H. M. Kilgour"
+      ],
+      "score": 15,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4285491683",
+      "doi": "10.1097/cm9.0000000000002193",
+      "title": "Associations of muscle mass, strength, and quality with all-cause mortality in China: a population-based cohort study",
+      "year": 2022,
+      "cites": 22,
+      "type": "article",
+      "venue": "Chinese Medical Journal",
+      "authors": [
+        "Man Wu",
+        "Yuxia Wei",
+        "Jun Lv",
+        "Yu Guo",
+        "Pei Pei",
+        "Jiachen Li"
+      ],
+      "score": 15,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4378745908",
+      "doi": "10.2196/40650",
+      "title": "The COVID-19 Pandemic and Daily Steps in the General Population: Meta-analysis of Observational Studies",
+      "year": 2023,
+      "cites": 15,
+      "type": "review",
+      "venue": "JMIR Public Health and Surveillance",
+      "authors": [
+        "Ziying Wu",
+        "Yilun Wang",
+        "Yuqing Zhang",
+        "Kim Louise Bennell",
+        "Daniel Kenta White",
+        "Liusong Shen"
+      ],
+      "score": 15,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2055143001",
+      "doi": "10.1188/08.onf.89-95",
+      "title": "Theoretical Framework to Study Exercise Motivation for Breast Cancer Risk Reduction",
+      "year": 2008,
+      "cites": 47,
+      "type": "review",
+      "venue": "Oncology nursing forum",
+      "authors": [
+        "Maureen Elaine Wood"
+      ],
+      "score": 15,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4407175903",
+      "doi": "10.1016/j.mayocp.2024.08.013",
+      "title": "Comparison of Muscle Strength and Cardiorespiratory Fitness in Relation to Cardiovascular and All-Cause Mortality: The Copenhagen City Heart Study",
+      "year": 2025,
+      "cites": 16,
+      "type": "article",
+      "venue": "Mayo Clinic Proceedings",
+      "authors": [
+        "Peter Schnohr",
+        "James Henry O’Keefe Jr",
+        "Carl J. Lavie",
+        "Charlotte Suetta",
+        "Gorm Boje Jensen",
+        "Jacob Louis Marott"
+      ],
+      "score": 14,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4303182896",
+      "doi": "10.1002/jcsm.13070",
+      "title": "Muscle mass, muscle strength and mortality in kidney transplant recipients: results of the TransplantLines Biobank and Cohort Study",
+      "year": 2022,
+      "cites": 21,
+      "type": "article",
+      "venue": "Journal of Cachexia, Sarcopenia and Muscle",
+      "authors": [
+        "Iris M.Y. van Vliet",
+        "Adrian Post",
+        "Daan Kremer",
+        "Karin Boslooper‐Meulenbelt",
+        "Yvonne van der Veen",
+        "Margriet F. C. de Jong"
+      ],
+      "score": 14,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2515531004",
+      "doi": "10.1080/00913847.2016.1221751",
+      "title": "All-cause mortality risk as a function of sedentary behavior, moderate-to-vigorous physical activity and cardiorespiratory fitness",
+      "year": 2016,
+      "cites": 30,
+      "type": "article",
+      "venue": "The Physician and Sportsmedicine",
+      "authors": [
+        "Meghan K. Edwards",
+        "Paul Dinneen Loprinzi"
+      ],
+      "score": 14,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4414453523",
+      "doi": "10.1002/14651858.cd016002",
+      "title": "Combined cardiorespiratory and resistance training for people with stroke",
+      "year": 2025,
+      "cites": 15,
+      "type": "review",
+      "venue": "Cochrane Database of Systematic Reviews",
+      "authors": [
+        "David H. Saunders",
+        "Sharon A. Carstairs",
+        "Joshua D Cheyne",
+        "Megan Fileman",
+        "Jacqui H. Morris",
+        "Sarah Morton"
+      ],
+      "score": 13,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2976757877",
+      "doi": "10.1016/j.jpsychires.2019.09.015",
+      "title": "Resistance training in patients with schizophrenia: Concept and proof of principle trial",
+      "year": 2019,
+      "cites": 23,
+      "type": "article",
+      "venue": "Journal of Psychiatric Research",
+      "authors": [
+        "Isabel Maurus",
+        "C. Mantel",
+        "Katriona Keller-Varady",
+        "Andrea Schmitt",
+        "Moritz Lembeck",
+        "Astrid Röh"
+      ],
+      "score": 13,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2216650039",
+      "doi": "10.1152/japplphysiol.00883.2014",
+      "title": "Impact of combined exercise training on cardiovascular autonomic control and mortality in diabetic ovariectomized rats",
+      "year": 2015,
+      "cites": 29,
+      "type": "article",
+      "venue": "Journal of Applied Physiology",
+      "authors": [
+        "Íris Callado Sanches",
+        "Filipe Fernandes Conti",
+        "Nathália Bernardes",
+        "Janaina de Oliveira Brito",
+        "Elia G. Galdini",
+        "Cláudia Regina Cavaglieri"
+      ],
+      "score": 13,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3184363602",
+      "doi": "10.1007/s40520-021-01940-w",
+      "title": "Influencing factors for the decline of limb muscle strength and the association with all-cause mortality: evidence from a nationwide population-based cohort study",
+      "year": 2021,
+      "cites": 20,
+      "type": "article",
+      "venue": "Aging Clinical and Experimental Research",
+      "authors": [
+        "Jiaxiang Gao",
+        "Yudian Qiu",
+        "Yunfei Hou",
+        "Li-Yi Zhang",
+        "Kai Wang",
+        "Zhaoyu Chen"
+      ],
+      "score": 13,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2810287815",
+      "doi": "10.31382/eqol.180602",
+      "title": "Gender differences during adolescence in the motives for physical exercise, depression, anxiety and stress",
+      "year": 2018,
+      "cites": 25,
+      "type": "article",
+      "venue": "Exercise and Quality of Life",
+      "authors": [
+        "Miroljub Ivanović",
+        "Uglješa Ivanović"
+      ],
+      "score": 13,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3047992393",
+      "doi": "10.1111/cpf.12655",
+      "title": "The association of muscle size, strength and exercise capacity with all‐cause mortality in non‐dialysis‐dependent CKD patients",
+      "year": 2020,
+      "cites": 20,
+      "type": "article",
+      "venue": "Clinical Physiology and Functional Imaging",
+      "authors": [
+        "Emma L Watson",
+        "Rupert Major",
+        "Thomas James Wilkinson",
+        "Neil Greening",
+        "Doug William Gould",
+        "Jonathan Barratt"
+      ],
+      "score": 12,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4415471775",
+      "doi": "10.1249/jes.0000000000000375",
+      "title": "Daily Steps as a Public Health Metric for Physical Activity Monitoring and Promotion",
+      "year": 2025,
+      "cites": 13,
+      "type": "review",
+      "venue": "Exercise and Sport Sciences Reviews",
+      "authors": [
+        "Amanda E. Paluch",
+        "Charles E. Matthews",
+        "Aiden Doherty",
+        "Ulf Ekelund",
+        "Kelly R. Evenson",
+        "Deborah A. Galuska"
+      ],
+      "score": 12,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4382775591",
+      "doi": "10.3389/fpubh.2023.1162425",
+      "title": "Association of grip strength and comorbidities with all-cause mortality in the older hypertensive adults",
+      "year": 2023,
+      "cites": 16,
+      "type": "article",
+      "venue": "Frontiers in Public Health",
+      "authors": [
+        "Ying Wang",
+        "Tianyu Meng",
+        "Wei Yang",
+        "Miaojia Yan",
+        "Xianming Su",
+        "Xiaohong Wang"
+      ],
+      "score": 12,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2254086521",
+      "doi": "10.1016/j.ypmed.2016.01.023",
+      "title": "The effects of objectively measured sedentary behavior on all-cause mortality in a national sample of adults with diabetes",
+      "year": 2016,
+      "cites": 26,
+      "type": "article",
+      "venue": "Preventive Medicine",
+      "authors": [
+        "Paul Dinneen Loprinzi",
+        "Eveleen Sng"
+      ],
+      "score": 12,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2343854944",
+      "doi": "10.3389/fnhum.2016.00159",
+      "title": "Do Differences in Levels, Types, and Duration of Muscle Contraction Have an Effect on the Degree of Post-exercise Depression?",
+      "year": 2016,
+      "cites": 24,
+      "type": "article",
+      "venue": "Frontiers in Human Neuroscience",
+      "authors": [
+        "Shota Miyaguchi",
+        "Sho Kojima",
+        "Hikari Kirimoto",
+        "Hiroyuki Tamaki",
+        "Hideaki Onishi"
+      ],
+      "score": 11,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7124259391",
+      "doi": "10.3390/biology15020154",
+      "title": "The Muscle–Brain Axis in Aging: Mechanistic and Clinical Perspectives on Resistance Training and Cognitive Function",
+      "year": 2026,
+      "cites": 12,
+      "type": "review",
+      "venue": "Biology",
+      "authors": [
+        "Shuyun Yu",
+        "Yi Fan",
+        "Bochao You",
+        "Haoyue Zhang",
+        "Zhenghua Cai",
+        "Sai Zhang"
+      ],
+      "score": 11,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3210208294",
+      "doi": "10.1097/cm9.0000000000001730",
+      "title": "Independent and joint association of physical activity and sedentary behavior on all-cause mortality",
+      "year": 2021,
+      "cites": 18,
+      "type": "article",
+      "venue": "Chinese Medical Journal",
+      "authors": [
+        "Wei Zhou",
+        "Yan Wei",
+        "Tao Wang",
+        "Lingjuan Zhu",
+        "Yan Xu",
+        "Jun Yang Zhao"
+      ],
+      "score": 11,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4410444377",
+      "doi": "10.1186/s12957-025-03846-7",
+      "title": "Exercise therapy: an effective approach to mitigate the risk of cancer metastasis",
+      "year": 2025,
+      "cites": 12,
+      "type": "review",
+      "venue": "World Journal of Surgical Oncology",
+      "authors": [
+        "Xiaoyan Chen",
+        "Junfeng Zhang",
+        "Feng J. Gao",
+        "Na Liu",
+        "Huijun Du",
+        "J. Li"
+      ],
+      "score": 11,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4221098500",
+      "doi": "10.1111/eci.13770",
+      "title": "Association between cardiorespiratory fitness and risk of all‐cause and cause‐specific mortality",
+      "year": 2022,
+      "cites": 16,
+      "type": "article",
+      "venue": "European Journal of Clinical Investigation",
+      "authors": [
+        "Yang Zhao",
+        "Haohang Sun",
+        "Ranran Qie",
+        "Minghui Han",
+        "Ming Zhang",
+        "Xuezhong Shi"
+      ],
+      "score": 11,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4389793270",
+      "doi": "10.1007/s00420-023-02028-w",
+      "title": "Occupational physical activity, all-cause mortality and incidence of cardiovascular diseases: results from three Italian cohorts",
+      "year": 2023,
+      "cites": 13,
+      "type": "article",
+      "venue": "International Archives of Occupational and Environmental Health",
+      "authors": [
+        "Dario Fontana",
+        "Raffaele Ceron",
+        "Angelo d’Errico"
+      ],
+      "score": 10,
+      "queries": [
+        "physical activity all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7163181464",
+      "doi": "10.1136/bjsports-2025-110503",
+      "title": "Long-term resistance training with all-cause and cause-specific mortality: assessing dose-response and joint associations with aerobic physical activity",
+      "year": 2026,
+      "cites": 11,
+      "type": "article",
+      "venue": "British Journal of Sports Medicine",
+      "authors": [
+        "Yiwen Zhang",
+        "Dong Hoon Lee",
+        "Leandro F M Rezende",
+        "Yuan Ma",
+        "Edward L. Giovannucci"
+      ],
+      "score": 10,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2612625353",
+      "doi": "10.1097/jcn.0000000000000418",
+      "title": "Dog Ownership and Dog Walking: The Relationship With Exercise, Depression, and Hopelessness in Patients With Ischemic Heart Disease",
+      "year": 2017,
+      "cites": 20,
+      "type": "article",
+      "venue": "The Journal of Cardiovascular Nursing",
+      "authors": [
+        "Susan L. Dunn",
+        "Michael J. Sit",
+        "Holli A. DeVon",
+        "Devynn Makidon",
+        "Nathan Tintle"
+      ],
+      "score": 10,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3105536724",
+      "doi": "10.1007/s11657-020-00750-3",
+      "title": "Hand grip strength and early mortality after hip fracture",
+      "year": 2020,
+      "cites": 18,
+      "type": "article",
+      "venue": "Archives of Osteoporosis",
+      "authors": [
+        "Hugo Gutiérrez-Hermosillo",
+        "Enrique Díaz de León‐González",
+        "Juan Humberto Medina-Chávez",
+        "Francisco Torres-Naranjo",
+        "Claudia Martínez-Cordero",
+        "Serge Livio Ferrari"
+      ],
+      "score": 10,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4311732064",
+      "doi": "10.1111/liv.15498",
+      "title": "Muscle strength in non‐alcoholic fatty liver disease and all‐cause and cause‐specific mortality",
+      "year": 2022,
+      "cites": 14,
+      "type": "article",
+      "venue": "Liver International",
+      "authors": [
+        "Donghee Kim",
+        "Brittany Burns Dennis",
+        "Karn Wijarnpreecha",
+        "George T. Cholankeril",
+        "Aijaz Ahmed"
+      ],
+      "score": 9,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3131861075",
+      "doi": "10.1111/jan.14780",
+      "title": "Associations among marijuana use, health‐related quality of life, exercise, depression and sleep in cancer survivors",
+      "year": 2021,
+      "cites": 15,
+      "type": "article",
+      "venue": "Journal of Advanced Nursing",
+      "authors": [
+        "Wanli Xu",
+        "Declan O. Gilmer",
+        "Angela Renee Starkweather",
+        "Kyounghae Kim"
+      ],
+      "score": 9,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4318619003",
+      "doi": "10.1016/j.arcmed.2023.01.002",
+      "title": "Cumulative Muscle Strength and Risk of Cardiovascular Disease and All-cause mortality: A Prospective Cohort Study",
+      "year": 2023,
+      "cites": 11,
+      "type": "article",
+      "venue": "Archives of Medical Research",
+      "authors": [
+        "Shanhu Qiu",
+        "Qianqian Wang",
+        "Wenji Chen",
+        "Bo Xie",
+        "Duolao Wang",
+        "Xue Cai"
+      ],
+      "score": 8,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4407253047",
+      "doi": "10.1016/j.ypmed.2025.108241",
+      "title": "Daily steps, activity, sedentary and sleep behaviors associations with all-cause mortality: The ELSA-Brasil study",
+      "year": 2025,
+      "cites": 9,
+      "type": "article",
+      "venue": "Preventive Medicine",
+      "authors": [
+        "Danilo de Paula",
+        "Kelly R. Evenson",
+        "Natan Feter",
+        "Rosane Härter Griep",
+        "Ciro Oliveira Queiroz",
+        "Rodrigo Citton Padilha dos Reis"
+      ],
+      "score": 8,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1974640428",
+      "doi": "10.1016/j.clinph.2009.12.040",
+      "title": "Patients with primary biliary cirrhosis do not show post-exercise depression of cortical excitability",
+      "year": 2010,
+      "cites": 24,
+      "type": "article",
+      "venue": "Clinical Neurophysiology",
+      "authors": [
+        "Gabriella Cerri",
+        "Claudio A. Cocchi",
+        "Marcella Montagna",
+        "Massimo Giovanni Zuin",
+        "Mauro Podda",
+        "Paolo Cavallari"
+      ],
+      "score": 8,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4319294903",
+      "doi": "10.1111/jgh.16141",
+      "title": "Reduced 3‐year risk of hospital admission and mortality after 12‐week resistance training of cirrhosis patients: A follow‐up of a randomized clinical trial",
+      "year": 2023,
+      "cites": 9,
+      "type": "article",
+      "venue": "Journal of Gastroenterology and Hepatology",
+      "authors": [
+        "Luise Aamann",
+        "Gitte Aarøe Dam",
+        "Peter Jepsen",
+        "Mette Borre",
+        "Aska Drljevic‐Nielsen",
+        "Kristian Overgaard"
+      ],
+      "score": 7,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2612713031",
+      "doi": "10.1016/j.mayocp.2017.01.025",
+      "title": "Cardiorespiratory Fitness and All-Cause Mortality in Men With Emotional Distress",
+      "year": 2017,
+      "cites": 15,
+      "type": "article",
+      "venue": "Mayo Clinic Proceedings",
+      "authors": [
+        "Xuemei Sui",
+        "John Ott Jr.",
+        "Katie M. Becofsky",
+        "Carl J. Lavie",
+        "Linda Ernstsen",
+        "Jiajia Zhang"
+      ],
+      "score": 7,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4295066373",
+      "doi": "10.3390/jcm11175211",
+      "title": "Cardiorespiratory Fitness and the Risk of All-Cause, Cardiovascular and Cancer Mortality in Men with Hypercholesterolemia",
+      "year": 2022,
+      "cites": 10,
+      "type": "article",
+      "venue": "Journal of Clinical Medicine",
+      "authors": [
+        "Xuemei Sui",
+        "Mark A. Sarzynski",
+        "Nicole C. Gribben",
+        "Jiajia Zhang",
+        "Carl J. Lavie"
+      ],
+      "score": 7,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4403745269",
+      "doi": "10.1111/dom.16019",
+      "title": "Graded association of muscle strength with all‐cause and cause‐specific mortality in older adults with diabetes: Prospective cohort study across 28 countries",
+      "year": 2024,
+      "cites": 7,
+      "type": "article",
+      "venue": "Diabetes Obesity and Metabolism",
+      "authors": [
+        "Lars Louis Andersen",
+        "Joaquín Calatayud",
+        "Rodrigo Núñez‐Cortés",
+        "Ana Polo‐López",
+        "Rubén López‐Bueno"
+      ],
+      "score": 6,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4404369262",
+      "doi": "10.1016/j.jamda.2024.105356",
+      "title": "Dose-Response Relationships of Daily Steps with Disability Incidence and All-Cause Mortality Stratified by Age and Physical Frailty",
+      "year": 2024,
+      "cites": 8,
+      "type": "article",
+      "venue": "Journal of the American Medical Directors Association",
+      "authors": [
+        "Takahiro Shimoda",
+        "Kouki Tomida",
+        "Chika Nakajima",
+        "Ayuka Kawakami",
+        "Hiroyuki Shimada"
+      ],
+      "score": 6,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4322721864",
+      "doi": "10.32604/ijmhp.2023.023406",
+      "title": "Exercise, Depression, and Anxiety in Young People: A Cross-Sectional Survey",
+      "year": 2023,
+      "cites": 8,
+      "type": "article",
+      "venue": "International Journal of Mental Health Promotion",
+      "authors": [
+        "Meilin Huo",
+        "Zhen Yang"
+      ],
+      "score": 6,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2155467247",
+      "doi": "10.1016/j.annepidem.2013.05.008",
+      "title": "A multistate model of cognitive dynamics in relation to resistance training: the contribution of baseline function",
+      "year": 2013,
+      "cites": 16,
+      "type": "article",
+      "venue": "Annals of Epidemiology",
+      "authors": [
+        "Nader Fallah",
+        "Chun Liang Hsu",
+        "Niousha Bolandzadeh",
+        "Jennifer C. Davis",
+        "B. Lynn Beattie",
+        "Peter Graf"
+      ],
+      "score": 6,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4391107589",
+      "doi": "10.1007/s12609-024-00524-7",
+      "title": "Minimizing Breast Cancer Risk with Diet and Exercise",
+      "year": 2024,
+      "cites": 7,
+      "type": "review",
+      "venue": "Current Breast Cancer Reports",
+      "authors": [
+        "Taylor Maramara",
+        "Monique Couto Matos",
+        "Sara Ardila",
+        "April Phantana-angkool",
+        "Danielle Henry"
+      ],
+      "score": 6,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2319739307",
+      "doi": "10.1016/j.neuroscience.2016.03.060",
+      "title": "Post-exercise depression following submaximal and maximal isometric voluntary contraction",
+      "year": 2016,
+      "cites": 12,
+      "type": "article",
+      "venue": "Neuroscience",
+      "authors": [
+        "David A. Cunningham",
+        "Daniel Janini",
+        "Alexandria Wyant",
+        "Corin E. Bonnett",
+        "Nicole M. Varnerin",
+        "Vishwanath Sankarasubramanian"
+      ],
+      "score": 5,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4214821019",
+      "doi": "10.20473/j.djmkg.v55.i1.p56-61",
+      "title": "Exercise as a method to reduce the risk of oral cancer: A narrative review",
+      "year": 2022,
+      "cites": 8,
+      "type": "review",
+      "venue": "Dental Journal (Majalah Kedokteran Gigi)",
+      "authors": [
+        "Anis Irmawati",
+        "Lia Aulia Rachma",
+        "Sidarningsih Sidarningsih",
+        "Muhammad Naufal Hatta",
+        "Ira Arundina",
+        "Mohammed Aljunaid"
+      ],
+      "score": 5,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2898326684",
+      "doi": "10.1177/2047487318809186",
+      "title": "All-cause mortality risk among active and inactive adults matched for cardiorespiratory fitness",
+      "year": 2018,
+      "cites": 10,
+      "type": "article",
+      "venue": "European Journal of Preventive Cardiology",
+      "authors": [
+        "Louise de Lannoy",
+        "Xuemei Sui",
+        "Steven N. Blair",
+        "Robert R. Ross"
+      ],
+      "score": 5,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4410348331",
+      "doi": "10.1016/j.jamda.2025.105620",
+      "title": "Are the Recommended Levels of Moderate-to-Vigorous Aerobic Activity and Resistance Training Inversely Associated with Frailty and Mortality?",
+      "year": 2025,
+      "cites": 4,
+      "type": "article",
+      "venue": "Journal of the American Medical Directors Association",
+      "authors": [
+        "Andrea Mayo",
+        "Jack Quach",
+        "Myles William O'Brien",
+        "Judith Godin",
+        "Dustin Scott Kehler",
+        "Derek Stephen Kimmerly"
+      ],
+      "score": 4,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4401804324",
+      "doi": "10.9789/2175-5361.rpcfo.v16.13410",
+      "title": "Resistance training, cognitive function and the elderly: an integrative review / Treinamento resistido, função cognitiva e idosos: revisão integrativa",
+      "year": 2026,
+      "cites": 4,
+      "type": "article",
+      "venue": "Revista de Pesquisa Cuidado é Fundamental Online",
+      "authors": [
+        "Marckson da Silva Paula",
+        "Neilson Duarte Gomes",
+        "Estélio Henrique Martin Dantas"
+      ],
+      "score": 4,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4412798734",
+      "doi": "10.1055/a-2674-4030",
+      "title": "Effects of Instability Resistance Training on Physical and Cognitive Function in Adults",
+      "year": 2025,
+      "cites": 5,
+      "type": "review",
+      "venue": "International Journal of Sports Medicine",
+      "authors": [
+        "Bruno Remígio Cavalcante",
+        "Ryan S. Falck",
+        "Dayane Tays da Silva",
+        "Igor Rafael Andrade Campos",
+        "Mateus Santos Silva",
+        "Nils Eckardt"
+      ],
+      "score": 4,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4382721467",
+      "doi": "10.1016/j.rpth.2023.102138",
+      "title": "Hand grip strength in venous thromboembolism: risk of recurrence and mortality",
+      "year": 2023,
+      "cites": 6,
+      "type": "article",
+      "venue": "Research and Practice in Thrombosis and Haemostasis",
+      "authors": [
+        "Oda G.R. Leknessund",
+        "Vânia Maris Morelli",
+        "John‐Bjarne Hansen",
+        "Sigrid Kufaas Brækkan"
+      ],
+      "score": 4,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4391894924",
+      "doi": "10.1097/phm.0000000000002381",
+      "title": "Medical and Cardiac Risk Stratification and Exercise Prescription in Persons With Cancer",
+      "year": 2023,
+      "cites": 5,
+      "type": "article",
+      "venue": "American Journal of Physical Medicine & Rehabilitation",
+      "authors": [
+        "Sasha E. Knowlton",
+        "Adrian Cristian",
+        "Romer B. Orada",
+        "Jonas Sokolof"
+      ],
+      "score": 4,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3092215729",
+      "doi": "10.1249/mss.0000000000002539",
+      "title": "Increased Duration of Exercise Decreases Rate of Nonresponse to Exercise but May Not Decrease Risk for Cancer Mortality",
+      "year": 2020,
+      "cites": 7,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Dan W. Lin",
+        "Melanie Potiaumpai",
+        "Kathryn H. Schmitz",
+        "Kathleen M. Sturgeon"
+      ],
+      "score": 4,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4412030984",
+      "doi": "10.1123/jpah.2025-0031",
+      "title": "Flexible Goals for Daily Step Count: Associations Between Sporadic and Bouted Steps and All-Cause Mortality",
+      "year": 2025,
+      "cites": 3,
+      "type": "article",
+      "venue": "Journal of Physical Activity and Health",
+      "authors": [
+        "Xiuyuan Wang",
+        "Tongyu Ma"
+      ],
+      "score": 3,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7151214458",
+      "doi": "10.1038/s41467-026-71652-0",
+      "title": "Daily steps offset risks of sedentary behavior in the All of Us research program",
+      "year": 2026,
+      "cites": 3,
+      "type": "article",
+      "venue": "Nature Communications",
+      "authors": [
+        "Neil S. Zheng",
+        "Shi Yun Huang",
+        "Jeffrey S. Annis",
+        "Hiral S Master",
+        "Kelsie M Full",
+        "Evan L. Brittain"
+      ],
+      "score": 3,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4306682588",
+      "doi": "10.52403/ijhsr.20221023",
+      "title": "Effect of Resistance Training on Improving Cognitive Function in Subjects Having Type 2 Diabetes with Mild Cognitive Impairment",
+      "year": 2022,
+      "cites": 5,
+      "type": "article",
+      "venue": "International Journal of Health Sciences and Research",
+      "authors": [
+        "Beesmol Babu",
+        "Manju Unnikrishnan",
+        "N Remya"
+      ],
+      "score": 3,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4411145238",
+      "doi": "10.1038/d41591-025-00038-4",
+      "title": "Exercise reduces the risk of colon cancer recurrence",
+      "year": 2025,
+      "cites": 3,
+      "type": "article",
+      "venue": "Nature Medicine",
+      "authors": [
+        "K. Daniel O’Leary"
+      ],
+      "score": 3,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4322718808",
+      "doi": "10.1089/met.2022.0082",
+      "title": "Cardiorespiratory Fitness and All-Cause Mortality in Women with Metabolic Syndrome",
+      "year": 2023,
+      "cites": 4,
+      "type": "article",
+      "venue": "Metabolic Syndrome and Related Disorders",
+      "authors": [
+        "Stephen William Farrell",
+        "David S. Leonard",
+        "Kerem Shuval",
+        "Carolyn E. Barlow",
+        "Laura F. DeFina",
+        "Andjelka Pavlovic"
+      ],
+      "score": 3,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality",
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4395050492",
+      "doi": "10.1177/15598276241248107",
+      "title": "Associations Between Resistance Training and All-Cause Mortality: NHANES 1999-2006",
+      "year": 2024,
+      "cites": 2,
+      "type": "article",
+      "venue": "American Journal of Lifestyle Medicine",
+      "authors": [
+        "Robert Booker",
+        "Mandy Wong",
+        "William R. Boyer",
+        "Jessica Gorzelitz",
+        "Mercedes R. Carnethon",
+        "Shaina J. Alexandria"
+      ],
+      "score": 2,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3037201444",
+      "doi": "10.1097/01.naj.0000688252.85460.40",
+      "title": "More Daily Steps are Associated With Lower Mortality",
+      "year": 2020,
+      "cites": 3,
+      "type": "article",
+      "venue": "AJN American Journal of Nursing",
+      "authors": [
+        "Karen Esther Rosenberg"
+      ],
+      "score": 2,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4393280278",
+      "doi": "10.1093/rap/rkae046",
+      "title": "Mortality, bone density and grip strength: lessons from the past and hope for the future?",
+      "year": 2024,
+      "cites": 3,
+      "type": "article",
+      "venue": "Rheumatology Advances in Practice",
+      "authors": [
+        "Leo D. Westbury",
+        "Faidra Laskou",
+        "Harnish P. Patel",
+        "Cyrus C. Cooper",
+        "Elaine Dennison"
+      ],
+      "score": 2,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4210443586",
+      "doi": "10.15857/ksep.2021.00409",
+      "title": "Grip Strength Measurement in the Right Hand Better Predicts Mortality Regardless of Dominant Hand",
+      "year": 2022,
+      "cites": 3,
+      "type": "article",
+      "venue": "Exercise Science",
+      "authors": [
+        "Yun-A Shin",
+        "Won-Ho Choi",
+        "Jae‐Hyun Kim"
+      ],
+      "score": 2,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2529576647",
+      "doi": "10.15171/hpp.2016.32",
+      "title": "Sedentary behavior and residual-specific mortality",
+      "year": 2016,
+      "cites": 5,
+      "type": "article",
+      "venue": "Health Promotion Perspectives",
+      "authors": [
+        "Paul Dinneen Loprinzi",
+        "Meghan K. Edwards",
+        "Eveleen Sng",
+        "Ovuokerie Addoh"
+      ],
+      "score": 2,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2430482502",
+      "doi": "10.1249/mss.0000000000000919",
+      "title": "Studies of Sedentary Behavior, Activity, and Mortality: Duplication or Replication?",
+      "year": 2016,
+      "cites": 5,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Peter Todd Katzmarzyk"
+      ],
+      "score": 2,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2139620103",
+      "doi": "10.1093/jnci/djt136",
+      "title": "Studying the Connection Between Exercise and Cancer Risk Reduction",
+      "year": 2013,
+      "cites": 4,
+      "type": "article",
+      "venue": "JNCI Journal of the National Cancer Institute",
+      "authors": [
+        "Leslie Harris O’Hanlon"
+      ],
+      "score": 2,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4238456815",
+      "doi": "10.14740/jem284w",
+      "title": "Cardiorespiratory Fitness Impact on All-Cause Mortality in Prediabetic Veterans",
+      "year": 2015,
+      "cites": 4,
+      "type": "article",
+      "venue": "Journal of Endocrinology and Metabolism",
+      "authors": [
+        "Eric Nylén",
+        "David Ni",
+        "Jonathan N. Myers",
+        "Manchin Chang",
+        "Mary T. Plunkett",
+        "Peter F Kokkinos"
+      ],
+      "score": 2,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4309376641",
+      "doi": "10.1016/j.jshs.2022.11.006",
+      "title": "Meeting guidelines for physical activity, muscle strength, and sleep lowers mortality risk: Commentary on: “Associations between aerobic and muscle-strengthening physical activity, sleep duration, and risk of all-cause mortality: A prospective cohort study of 282,473 U.S. adults”",
+      "year": 2022,
+      "cites": 1,
+      "type": "article",
+      "venue": "Journal of Sport and Health Science",
+      "authors": [
+        "Barbara Ellen Ainsworth"
+      ],
+      "score": 1,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4282021211",
+      "doi": "10.23736/s0031-0808.22.04732-2",
+      "title": "The relationship between mortality and daily number of steps in type 2 diabetes",
+      "year": 2022,
+      "cites": 2,
+      "type": "article",
+      "venue": "Panminerva Medica",
+      "authors": [
+        "Denis Charles",
+        "Pierre François Sabouret",
+        "Antoine Moll",
+        "Manuel Plisson",
+        "Khurram Nasir",
+        "Giuseppe Biondi‐Zoccai"
+      ],
+      "score": 1,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4225156151",
+      "doi": "10.34256/ijpefs2222",
+      "title": "Acute Effect of Resistance Training on Cognitive Function of Costa Rican Older Adults",
+      "year": 2022,
+      "cites": 2,
+      "type": "article",
+      "venue": "International Journal of Physical Education, Fitness and Sports",
+      "authors": [
+        "Rebeca Hernández‐Gamboa",
+        "José Moncada‐Jiménez"
+      ],
+      "score": 1,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7105646505",
+      "doi": "10.48307/atr.2025.476659.1180",
+      "title": "Hand grip strength predicts mortality in men after hip fracture",
+      "year": 2025,
+      "cites": 1,
+      "type": "article",
+      "venue": "Archives of Trauma Research",
+      "authors": [
+        "Hugo Gutiérrez-Hermosillo",
+        "Enrique Díaz de León‐González",
+        "José Francisco Torres-Naranjo",
+        "Serge Livio Ferrari"
+      ],
+      "score": 1,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4389871255",
+      "doi": "10.15857/ksep.2023.00416",
+      "title": "Association of Grip Strength with All-Cause Mortality among Korean Adults with Disabilities",
+      "year": 2023,
+      "cites": 1,
+      "type": "article",
+      "venue": "Exercise Science",
+      "authors": [
+        "Sang-Hun Yim"
+      ],
+      "score": 1,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4395055868",
+      "doi": "10.12677/acm.2024.1441199",
+      "title": "Sedentary Behavior and Cardiovascular Disease/Risk of Mortality: A Literature Review",
+      "year": 2024,
+      "cites": 1,
+      "type": "article",
+      "venue": "Advances in Clinical Medicine",
+      "authors": [
+        "凯 赵"
+      ],
+      "score": 1,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3203167008",
+      "doi": "10.5455/msm.2021.33.195-198",
+      "title": "The Impact of the Characteristics of Exercise on The Risk of Breast Cancer Instructions",
+      "year": 2021,
+      "cites": 1,
+      "type": "article",
+      "venue": "Materia Socio Medica",
+      "authors": [
+        "Andriani Vouxinou",
+        "Georgios M. Iatrakis",
+        "Stefanos Zervoudis",
+        "Maria Dagla",
+        "Eirini Orovou",
+        "Ermioni Palaska"
+      ],
+      "score": 1,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4230145821",
+      "doi": "10.31525/ct1-nct03982550",
+      "title": "Resistance Training and Neuroimaging",
+      "year": 2019,
+      "cites": 0,
+      "type": "article",
+      "venue": "Case Medical Research",
+      "authors": [],
+      "score": 0,
+      "queries": [
+        "resistance training mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7225917638",
+      "doi": "10.1093/ageing/afag322",
+      "title": "Association of muscle strength with the incidence of venous thromboembolism and all-cause mortality among patients: a prospective cohort study",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Age and Ageing",
+      "authors": [
+        "Haofeng Zhou",
+        "龚俊松",
+        "Zhongxing Jiang",
+        "Ying Guo",
+        "Xinyang Song",
+        "Haopeng Ke"
+      ],
+      "score": 0,
+      "queries": [
+        "muscle strength all-cause mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4417236926",
+      "doi": "10.1080/02640414.2025.2600814",
+      "title": "Steps to longevity: Association of daily total steps and bouted steps with all-cause mortality",
+      "year": 2025,
+      "cites": 0,
+      "type": "article",
+      "venue": "Journal of Sports Sciences",
+      "authors": [
+        "Xiuyuan Hugh Wang",
+        "Tongyu Ma",
+        "Yao Jie Xie",
+        "Qingling Yang",
+        "Lin Yang",
+        "Ye Li"
+      ],
+      "score": 0,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4411281600",
+      "doi": "10.5604/01.3001.0055.1586",
+      "title": "The relationship between daily step count and all-cause mortality – umbrella review",
+      "year": 2025,
+      "cites": 0,
+      "type": "article",
+      "venue": "Journal of Kinesiology and Exercise Sciences",
+      "authors": [
+        "Dominika Jurczak",
+        "Zuzanna Kafara",
+        "Karol Görner",
+        "Robert Makuch"
+      ],
+      "score": 0,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3094586113",
+      "doi": "10.1002/cncr.33278",
+      "title": "Increased daily step count associated with lower mortality rates",
+      "year": 2020,
+      "cites": 0,
+      "type": "article",
+      "venue": "Cancer",
+      "authors": [
+        "Carrie Printz"
+      ],
+      "score": 0,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2129701350",
+      "doi": "10.1016/s1499-2671(11)53005-9",
+      "title": "Re-engineering Steps Into Daily Life: A Critical Issue in Diabetes Management",
+      "year": 2011,
+      "cites": 1,
+      "type": "article",
+      "venue": "Canadian Journal of Diabetes",
+      "authors": [
+        "Kaberi Dasgupta"
+      ],
+      "score": 0,
+      "queries": [
+        "daily steps mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3115271478",
+      "doi": "10.1001/amaguidesnewsletters.2009.janfeb03",
+      "title": "Guides Case Exercise: Depression",
+      "year": 2009,
+      "cites": 0,
+      "type": "article",
+      "venue": "AMA guides newsletter",
+      "authors": [
+        "Robert J. Barth",
+        "Norma Leclair",
+        "Steven W. Leclair"
+      ],
+      "score": 0,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7165359316",
+      "doi": "10.3998/mjm.9622",
+      "title": "Exercise, Depression, and Anxiety: Correlations in a College Student Sample",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Michigan Journal of Medicine",
+      "authors": [
+        "C. Evans",
+        "Kassie Smiggs",
+        "Hans Schroder"
+      ],
+      "score": 0,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7204132591",
+      "doi": "10.1016/j.clinph.2026.2112384",
+      "title": "Abnormal post-exercise depression of corticomotor excitability is associated with fatigue in post-COVID-19 condition",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Clinical Neurophysiology",
+      "authors": [
+        "Luca Sebastianelli",
+        "Sabrina Dezi",
+        "Paola Ortelli",
+        "Davide Ferrazzoli",
+        "Antonio Oliviero",
+        "Viviana Versace"
+      ],
+      "score": 0,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7166151793",
+      "doi": "10.3390/psycholint8030039",
+      "title": "Aerobic Exercise, Depression, Purpose in Life, and Quality of Life in Older Adults: Implications for Healthy Aging",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Psychology International",
+      "authors": [
+        "Γεωργία Κωνσταντοπούλου",
+        "Danai Grigoriou",
+        "Efterpi Elpida Kyriazi",
+        "Filio Zoupi",
+        "Eleni-Zacharoula Georgiou"
+      ],
+      "score": 0,
+      "queries": [
+        "exercise depression"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4409375729",
+      "doi": "10.12775/qs.2025.40.59384",
+      "title": "A review of the effects of different resistance training prescriptions on cognitive function in older adults",
+      "year": 2025,
+      "cites": 0,
+      "type": "article",
+      "venue": "Quality in Sport",
+      "authors": [
+        "Ruoyang You",
+        "Jiong Luo"
+      ],
+      "score": 0,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4406450061",
+      "doi": "10.26862/jkpts.2024.09.31.4.77",
+      "title": "Effects of resistance training on cognitive and physical function in older adults with mild cognitive impairment: A Systematic Review",
+      "year": 2024,
+      "cites": 0,
+      "type": "review",
+      "venue": "The Journal of Korean Academy of Physical Therapy Science",
+      "authors": [
+        "Jung-Hyun Kim"
+      ],
+      "score": 0,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4415301777",
+      "doi": "10.33607/bjshs.v3i136.1670",
+      "title": "Effects of Lower Limb Resistance Training on Cognitive Function in Older Adults with Mild Cognitive Impairment Risk",
+      "year": 2025,
+      "cites": 0,
+      "type": "article",
+      "venue": "Baltic Journal of Sport and Health Sciences",
+      "authors": [
+        "Simona Kušleikienė",
+        "Lina Mickevičienė",
+        "Oron Levin",
+        "Vida Janina Česnaitienė"
+      ],
+      "score": 0,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7242076914",
+      "doi": "10.54618/ijmahs.2026626",
+      "title": "A COMPARATIVE STUDY ON THE EFFECT OF COGNITIVE INSTABILITY RESISTANCE TRAINING VERSUS INSTABILITY RESISTANCE TRAINING ON EXECUTIVE FUNCTIONS AND PHYSICAL ACTIVITY IN THE ELDERLY POPULATION",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "International Journal of Medical and Allied Health Sciences",
+      "authors": [
+        "Sweety Mathur",
+        "R. K. Sharma",
+        "Chhavi Kalra",
+        "Ankita Sharma"
+      ],
+      "score": 0,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4414834472",
+      "doi": "10.63299/ijopt.060451",
+      "title": "COMPARISON OF COGNITIVE MOTOR STRATEGY AND RESISTANCE TRAINING ON FUNCTION AND FALL RISK IN PARKINSON’S",
+      "year": 2025,
+      "cites": 0,
+      "type": "article",
+      "venue": "Indian journal of physical therapy",
+      "authors": [
+        "U S Jith",
+        "S Harihara Sudan"
+      ],
+      "score": 0,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7250088150",
+      "doi": "10.22089/11thconf.2018.1302",
+      "title": "Effects of Different Intensity of Acute Resistance Training on Cognitive Function in Older Adults",
+      "year": 2018,
+      "cites": 0,
+      "type": "article",
+      "venue": null,
+      "authors": [
+        "Fatemeh Shaabani",
+        "Ali Esmaeili",
+        "Zahra Salman"
+      ],
+      "score": 0,
+      "queries": [
+        "resistance training cognitive function"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4411291497",
+      "doi": "10.46308/kmj.2025.00080",
+      "title": "Grip Strength Change and All-Cause Mortality According to Grip Scale Intervals in South Korea",
+      "year": 2025,
+      "cites": 0,
+      "type": "article",
+      "venue": "Gyemyeong uidae haksulji",
+      "authors": [
+        "Myung Sub Sim",
+        "Seung Wan Hong"
+      ],
+      "score": 0,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4242751836",
+      "doi": "10.1093/geront/gnv502.13",
+      "title": "TRAJECTORY PATTERN OF GRIP STRENGTH AND MORTALITY RISK IN A GENERAL POPULATION OF OLDER JAPANESE",
+      "year": 2015,
+      "cites": 0,
+      "type": "article",
+      "venue": "The Gerontologist",
+      "authors": [],
+      "score": 0,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3046346830",
+      "doi": "10.1080/19485565.2020.1744425",
+      "title": "A mutation associated with stress resistance in mice is associated with human grip strength and mortality",
+      "year": 2020,
+      "cites": 0,
+      "type": "article",
+      "venue": "Biodemography and Social Biology",
+      "authors": [
+        "Breanne L. Newell‐Stamper",
+        "Brooke M. Huibregtse",
+        "Jason D. Boardman",
+        "Benjamin W. Domingue"
+      ],
+      "score": 0,
+      "queries": [
+        "grip strength mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3118949849",
+      "doi": "10.1002/cncr.33406",
+      "title": "Sedentary behavior shown to independently predict cancer mortality",
+      "year": 2021,
+      "cites": 0,
+      "type": "article",
+      "venue": "Cancer",
+      "authors": [
+        "Carrie Printz"
+      ],
+      "score": 0,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7128537506",
+      "doi": "10.1016/j.gerinurse.2026.103920",
+      "title": "Isolated and synergistic effects of physical activity and sedentary behavior on the risk of mortality in the older adults synergy between physical activity and sedentary behavior in the risk of mortality",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Geriatric Nursing",
+      "authors": [
+        "Renato Mendonça Ribeiro",
+        "Lucas Lima Galvão",
+        "Sheilla Tribess",
+        "Fernanda Mota Prates",
+        "Douglas de Assis Teles Santos",
+        "Jair Sindra Virtuoso Júnior"
+      ],
+      "score": 0,
+      "queries": [
+        "sedentary behavior mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3118559004",
+      "doi": "10.2310/im.9076",
+      "title": "Energy Balance, Exercise, and Cancer Risk",
+      "year": 2018,
+      "cites": 0,
+      "type": "article",
+      "venue": "DeckerMed Medicine",
+      "authors": [
+        "Elaine B. Trujillo"
+      ],
+      "score": 0,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4200415706",
+      "doi": "10.30574/wjarr.2021.12.3.0654",
+      "title": "Weight's influence at the exercise's impact on breast cancer risk",
+      "year": 2021,
+      "cites": 0,
+      "type": "article",
+      "venue": "World Journal of Advanced Research and Reviews",
+      "authors": [
+        "Andriani Vouxinou",
+        "Iatrakis Georgios",
+        "Zervoudis Stefanos",
+        "Dagla Maria",
+        "Eirini Orovou",
+        "Ermioni Palaska"
+      ],
+      "score": 0,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1577061254",
+      "doi": "10.1001/jamaoncol.2015.2267",
+      "title": "Exercise and Cancer Risk—How Much Is Enough?",
+      "year": 2015,
+      "cites": 1,
+      "type": "article",
+      "venue": "JAMA Oncology",
+      "authors": [
+        "Kerri M. Winters‐Stone"
+      ],
+      "score": 0,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2999523161",
+      "doi": "10.7748/cnp.19.1.12.s10",
+      "title": "Physical exercise may reduce risk of prostate cancer",
+      "year": 2020,
+      "cites": 0,
+      "type": "article",
+      "venue": "Cancer Nursing Practice",
+      "authors": [
+        "Dion Smyth",
+        "Kat Keogh"
+      ],
+      "score": 0,
+      "queries": [
+        "exercise cancer risk"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2742437834",
+      "doi": "10.1249/01.mss.0000495818.11454.36",
+      "title": "Cardiorespiratory Fitness and All Cause Mortality Revisited: Fitness Levels for All Ages",
+      "year": 2014,
+      "cites": 0,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Benjamin L. Willis",
+        "Laura F. DeFina",
+        "David S. Leonard",
+        "Beth B Wright",
+        "Larry Gibbons"
+      ],
+      "score": 0,
+      "queries": [
+        "cardiorespiratory fitness all-cause mortality"
+      ]
+    }
+  ]
+}

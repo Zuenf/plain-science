@@ -1,0 +1,78 @@
+---
+import Base from '../layouts/Base.astro';
+import LandingCard from '../components/LandingCard.astro';
+import { getCollection } from 'astro:content';
+import { buildTree } from '../lib/nav';
+import { url } from '../lib/url';
+import { plural } from '../lib/plural';
+
+const landings = await getCollection('landings');
+const glossary = await getCollection('glossary');
+const tree = buildTree(landings);
+
+const pickTerms = glossary
+  .slice()
+  .sort((a, b) => a.data.term.localeCompare(b.data.term, 'ru'))
+  .slice(0, 8);
+
+const childrenOf = (nodes: typeof tree): number => nodes.reduce((n, x) => n + x.children.length + childrenOf(x.children), 0);
+const total = tree.length + childrenOf(tree);
+const totalTerms = glossary.length;
+---
+
+<Base description="Портал, который переводит научные статьи на понятный язык: от «на пальцах» до метаданных, со ссылками на оригиналы и словарём терминов.">
+  <main id="main" class="shell">
+    <section class="hero">
+      <h1>Научные статьи — понятным языком</h1>
+      <p>
+        Без «как известно» и без сносок «см. выше». Каждый разбор ведёт от простого объяснения к данным,
+        методам и метаданным. А каждое сложное слово объясняется во всплывающей подсказке.
+      </p>
+    </section>
+
+    <section aria-labelledby="topics">
+      <div class="section-head">
+        <h2 id="topics">Темы</h2>
+        <span class="badge">{total} {plural(total, 'лэндинг', 'лэндинга', 'лэндингов')}</span>
+      </div>
+      {
+        tree.length === 0 && (
+          <p style="color:var(--muted)">Лэндингов пока нет — первый появится после сбора досье.</p>
+        )
+      }
+      <div class="topics">
+        {tree.map((root) => (
+          <div class="topic">
+            <LandingCard node={root} />
+            {root.children.length > 0 && (
+              <div class="children-row">
+                {root.children.map((child) => (
+                  <LandingCard node={child} size="sm" />
+                ))}
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+    </section>
+
+    {
+      glossary.length > 0 && (
+        <section aria-labelledby="terms" style="margin-top:3.5rem">
+          <div class="section-head">
+            <h2 id="terms">Словарь</h2>
+            <a href={url('/glossary/')} style="font-size:0.85rem">Все {totalTerms} терминов →</a>
+          </div>
+          <div class="glossary-list">
+            {pickTerms.map((t) => (
+              <a class="glossary-item" href={url(`/glossary/${t.id}/`)}>
+                <strong>{t.data.term}</strong>
+                <span>{t.data.short}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )
+    }
+  </main>
+</Base>

@@ -1,0 +1,48 @@
+---
+/**
+ * Практический блок «Как тренироваться»: конкретные ориентиры по нагрузке,
+ * объёму, частоте и восстановлению. Ставится в начале лэндинга, до «На пальцах».
+ */
+interface Item {
+  k: string;
+  v: string;
+}
+
+interface Props {
+  goal?: string;
+  lead?: string;
+  items: Item[];
+  tips?: string[];
+  note?: string;
+}
+
+const { goal = 'Практика', lead, items, tips = [], note } = Astro.props;
+---
+
+<section class="howto" aria-labelledby="howto-title">
+  <div class="howto__head">
+    <div class="howto__kicker">Практика</div>
+    <h2 class="howto__title" id="howto-title">Как тренироваться</h2>
+    <span class="howto__goal">{goal}</span>
+  </div>
+  {lead && <p class="howto__lead">{lead}</p>}
+  <dl class="howto__grid">
+    {items.map((it) => (
+      <div class="howto__item">
+        <dt>{it.k}</dt>
+        <dd>{it.v}</dd>
+      </div>
+    ))}
+  </dl>
+  {tips.length > 0 && (
+    <div class="howto__tips">
+      <div class="howto__tips-title">Что даёт максимум</div>
+      <ul>
+        {tips.map((t) => (
+          <li>{t}</li>
+        ))}
+      </ul>
+    </div>
+  )}
+  {note && <p class="howto__note">{note}</p>}
+</section>

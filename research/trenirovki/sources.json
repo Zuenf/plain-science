@@ -1,0 +1,2512 @@
+{
+  "slug": "trenirovki",
+  "generatedAt": "2026-12-22T00:46:23.805Z",
+  "count": 21,
+  "sources": [
+    {
+      "doi": "10.1249/mss.0b013e318213fefb",
+      "note": "Garber 2011 — ACSM position stand: quantity & quality of exercise",
+      "openalexId": "https://openalex.org/W2914053210",
+      "title": "Quantity and Quality of Exercise for Developing and Maintaining Cardiorespiratory, Musculoskeletal, and Neuromotor Fitness in Apparently Healthy Adults",
+      "year": 2011,
+      "date": "2011-06-22",
+      "type": "article",
+      "cites": 12081,
+      "isRetracted": false,
+      "abstract": "The purpose of this Position Stand is to provide guidance to professionals who counsel and prescribe individualized exercise to apparently healthy adults of all ages. These recommendations also may apply to adults with certain chronic diseases or disabilities, when appropriately evaluated and advised by a health professional. This document supersedes the 1998 American College of Sports Medicine (ACSM) Position Stand, \"The Recommended Quantity and Quality of Exercise for Developing and Maintaining Cardiorespiratory and Muscular Fitness, and Flexibility in Healthy Adults.\" The scientific evidence demonstrating the beneficial effects of exercise is indisputable, and the benefits of exercise far outweigh the risks in most adults. A program of regular exercise that includes cardiorespiratory, resistance, flexibility, and neuromotor exercise training beyond activities of daily living to improve and maintain physical fitness and health is essential for most adults. The ACSM recommends that most adults engage in moderate-intensity cardiorespiratory exercise training for ≥30 min·d on ≥5 d·wk for a total of ≥150 min·wk, vigorous-intensity cardiorespiratory exercise training for ≥20 min·d on ≥3 d·wk (≥75 min·wk), or a combination of moderate- and vigorous-intensity exercise to achieve a total energy expenditure of ≥500-1000 MET·min·wk. On 2-3 d·wk, adults should also perform resistance exercises for each of the major muscle groups, and neuromotor exercise involving balance, agility, and coordination. Crucial to maintaining joint range of movement, completing a series of flexibility exercises for each the major muscle-tendon groups (a total of 60 s per exercise) on ≥2 d·wk is recommended. The exercise program should be modified according to an individual's habitual physical activity, physical function, health status, exercise responses, and stated goals. Adults who are unable or unwilling to meet the exercise targets outlined here still can benefit from engaging in amounts of exercise less than recommended. In addition to exercising regularly, there are health benefits in concurrently reducing total time engaged in sedentary pursuits and also by interspersing frequent, short bouts of standing and physical activity between periods of sedentary activity, even in physically active adults. Behaviorally based exercise interventions, the use of behavior change strategies, supervision by an experienced fitness instructor, and exercise that is pleasant and enjoyable can improve adoption and adherence to prescribed exercise programs. Educating adults about and screening for signs and symptoms of CHD and gradual progression of exercise intensity and volume may reduce the risks of exercise. Consultations with a medical professional and diagnostic exercise testing for CHD are useful when clinically indicated but are not recommended for universal screening to enhance the safety of exercise.",
+      "biblio": {
+        "volume": "43",
+        "issue": "7",
+        "firstPage": "1334",
+        "lastPage": "1359"
+      },
+      "authors": [
+        {
+          "name": "Carol Ewing Garber",
+          "id": "https://openalex.org/A5047411360",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": 40,
+          "worksCount": 250
+        },
+        {
+          "name": "Bryan J. Blissmer",
+          "id": "https://openalex.org/A5044392874",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": 36,
+          "worksCount": 85
+        },
+        {
+          "name": "Michael R. Deschenes",
+          "id": "https://openalex.org/A5083494985",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": 39,
+          "worksCount": 114
+        },
+        {
+          "name": "Barry A. Franklin",
+          "id": "https://openalex.org/A5003677963",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Michael J. LaMonte",
+          "id": "https://openalex.org/A5033029879",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "I-min M Lee",
+          "id": "https://openalex.org/A5037910706",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "David Christopher Nieman",
+          "id": "https://openalex.org/A5034319272",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "David P. Swain",
+          "id": "https://openalex.org/A5082612136",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": 30,
+          "worksCount": 112
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S14544163",
+        "name": "Medicine & Science in Sports & Exercise",
+        "issnL": "0195-9131",
+        "issns": [
+          "0195-9131",
+          "1530-0315"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Lippincott Williams & Wilkins",
+        "country": "US",
+        "hIndex": 408,
+        "twoYrMeanCitedness": 0.46,
+        "worksCount": 94100,
+        "cites": 1312439,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Physical Therapy, Sports Therapy and Rehabilitation — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "green",
+        "url": "https://digitalcommons.uri.edu/kinesiology_facpubs/137",
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1249/mss.0b013e318213fefb",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 7982,
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1249/mss.0b013e3181915670",
+      "note": "ACSM 2009 — progression models in resistance training (position stand)",
+      "openalexId": "https://openalex.org/W1240635074",
+      "title": "Progression Models in Resistance Training for Healthy Adults",
+      "year": 2009,
+      "date": "2009-02-18",
+      "type": "article",
+      "cites": 5684,
+      "isRetracted": false,
+      "abstract": "In order to stimulate further adaptation toward specific training goals, progressive resistance training (RT) protocols are necessary. The optimal characteristics of strength-specific programs include the use of concentric (CON), eccentric (ECC), and isometric muscle actions and the performance of bilateral and unilateral single- and multiple-joint exercises. In addition, it is recommended that strength programs sequence exercises to optimize the preservation of exercise intensity (large before small muscle group exercises, multiple-joint exercises before single-joint exercises, and higher-intensity before lower-intensity exercises). For novice (untrained individuals with no RT experience or who have not trained for several years) training, it is recommended that loads correspond to a repetition range of an 8-12 repetition maximum (RM). For intermediate (individuals with approximately 6 months of consistent RT experience) to advanced (individuals with years of RT experience) training, it is recommended that individuals use a wider loading range from 1 to 12 RM in a periodized fashion with eventual emphasis on heavy loading (1-6 RM) using 3- to 5-min rest periods between sets performed at a moderate contraction velocity (1-2 s CON; 1-2 s ECC). When training at a specific RM load, it is recommended that 2-10% increase in load be applied when the individual can perform the current workload for one to two repetitions over the desired number. The recommendation for training frequency is 2-3 d x wk(-1) for novice training, 3-4 d x wk(-1) for intermediate training, and 4-5 d x wk(-1) for advanced training. Similar program designs are recommended for hypertrophy training with respect to exercise selection and frequency. For loading, it is recommended that loads corresponding to 1-12 RM be used in periodized fashion with emphasis on the 6-12 RM zone using 1- to 2-min rest periods between sets at a moderate velocity. Higher volume, multiple-set programs are recommended for maximizing hypertrophy. Progression in power training entails two general loading strategies: 1) strength training and 2) use of light loads (0-60% of 1 RM for lower body exercises; 30-60% of 1 RM for upper body exercises) performed at a fast contraction velocity with 3-5 min of rest between sets for multiple sets per exercise (three to five sets). It is also recommended that emphasis be placed on multiple-joint exercises especially those involving the total body. For local muscular endurance training, it is recommended that light to moderate loads (40-60% of 1 RM) be performed for high repetitions (>15) using short rest periods (<90 s). In the interpretation of this position stand as with prior ones, recommendations should be applied in context and should be contingent upon an individual's target goals, physical capacity, and training status.",
+      "biblio": {
+        "volume": "41",
+        "issue": "3",
+        "firstPage": "687",
+        "lastPage": "708"
+      },
+      "authors": [],
+      "venue": {
+        "id": "https://openalex.org/S14544163",
+        "name": "Medicine & Science in Sports & Exercise",
+        "issnL": "0195-9131",
+        "issns": [
+          "0195-9131",
+          "1530-0315"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Lippincott Williams & Wilkins",
+        "country": "US",
+        "hIndex": 408,
+        "twoYrMeanCitedness": 0.46,
+        "worksCount": 94100,
+        "cites": 1312439,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Physical Therapy, Sports Therapy and Rehabilitation — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "closed",
+        "url": null,
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1249/mss.0b013e3181915670",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 3433,
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1249/mss.0000000000003897",
+      "note": "ACSM 2026 — resistance training prescription: overview of 137 reviews",
+      "openalexId": "https://openalex.org/W7134130569",
+      "title": "American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+      "year": 2026,
+      "date": "2026-03-05",
+      "type": "review",
+      "cites": 206,
+      "isRetracted": false,
+      "abstract": "PURPOSE: The aim of this overview of reviews was to determine the impact of resistance training (RT) prescription on muscle function and hypertrophy, utilizing evidence synthesis methods. It updates the American College of Sports Medicine 2009 Position Stand, \"Progression models in resistance training for healthy adults.\" DATA SOURCES: Ovid MEDLINE(R) ALL, Ovid Emcare, Ovid Embase, Cochrane Database of Systematic Reviews, EBSCOhost SPORTDiscus, and Web of Science Core Collection current to October 2024. ELIGIBILITY CRITERIA: Eligible systematic reviews synthesized randomized trials of healthy adults (≥18 yr) who completed RT (≥6 wk; range: 6-52 wk), compared with a group that completed no exercise or an alternative RT program, and reported the change in muscle function, size, or physical performance. RESULTS: We synthesized data from 137 systematic reviews (>30,000 participants). Compared with no exercise (control), RT significantly improved muscle strength, size (hypertrophy), power, endurance, contraction velocity, gait speed, balance, and multiple physical function outcomes. Few RT prescription (RTx) variables affected primary adaptations. However, voluntary strength was enhanced by lifting heavier loads (≥80% one-repetition maximum), through a complete range of motion, for 2-3 sets, at the beginning of training sessions, and ≥2 sessions/wk. Muscle hypertrophy was enhanced by higher volumes (≥10 sets/wk) and eccentric overload. Power was enhanced by moderate loads (30%-70% one-repetition maximum), low-to-moderate volume (≤24 repetitions⋅sets), Olympic-style weightlifting, and power RT (fast concentric phase). Power RT enhanced physical function. Training to momentary muscle fatigue, equipment type, exercise complexity, set structure, time under tension, blood flow restriction, and periodization did not consistently impact training outcomes. CONCLUSIONS: Healthy adults should perform progressive RT, with variable prescription consistent with our findings, to improve muscle function, size, and physical performance. Muscle strength, hypertrophy, power, and certain components of physical function can be enhanced by manipulating the RT variables highlighted.",
+      "biblio": {
+        "volume": "58",
+        "issue": "4",
+        "firstPage": "851",
+        "lastPage": "872"
+      },
+      "authors": [
+        {
+          "name": "Brad S. Currier",
+          "id": "https://openalex.org/A5010938238",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "McMaster University"
+          ],
+          "hIndex": 19,
+          "worksCount": 45
+        },
+        {
+          "name": "Alysha C. D’Souza",
+          "id": "https://openalex.org/A5017687814",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "McMaster University"
+          ],
+          "hIndex": 10,
+          "worksCount": 23
+        },
+        {
+          "name": "Maria Fiatarone Singh",
+          "id": "https://openalex.org/A5082018934",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "The University of Sydney",
+            "Hebrew SeniorLife"
+          ],
+          "hIndex": 40,
+          "worksCount": 158
+        },
+        {
+          "name": "Caroline V Lowisz",
+          "id": "https://openalex.org/A5092251044",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "McMaster University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Eric S. Rawson",
+          "id": "https://openalex.org/A5022721640",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Messiah University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Brad Jon Schoenfeld",
+          "id": "https://openalex.org/A5001186834",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Abbie E. Smith‐Ryan",
+          "id": "https://openalex.org/A5046014997",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of North Carolina at Chapel Hill"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Jeremy P. Steen",
+          "id": "https://openalex.org/A5005490924",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Toronto"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Gwendolyn A. Thomas",
+          "id": "https://openalex.org/A5035462499",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Pennsylvania State University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "N. Travis Triplett",
+          "id": "https://openalex.org/A5016998402",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Appalachian State University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S14544163",
+        "name": "Medicine & Science in Sports & Exercise",
+        "issnL": "0195-9131",
+        "issns": [
+          "0195-9131",
+          "1530-0315"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Lippincott Williams & Wilkins",
+        "country": "US",
+        "hIndex": 408,
+        "twoYrMeanCitedness": 0.46,
+        "worksCount": 94100,
+        "cites": 1312439,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Physical Therapy, Sports Therapy and Rehabilitation — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "hybrid",
+        "url": "https://doi.org/10.1249/mss.0000000000003897",
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1249/mss.0000000000003897",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 133,
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1080/02640414.2016.1210197",
+      "note": "Schoenfeld 2016 — weekly volume dose-response for hypertrophy (meta-regression)",
+      "openalexId": "https://openalex.org/W2506937591",
+      "title": "Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis",
+      "year": 2016,
+      "date": "2016-07-19",
+      "type": "review",
+      "cites": 889,
+      "isRetracted": false,
+      "abstract": "The purpose of this paper was to systematically review the current literature and elucidate the effects of total weekly resistance training (RT) volume on changes in measures of muscle mass via meta-regression. The final analysis comprised 34 treatment groups from 15 studies. Outcomes for weekly sets as a continuous variable showed a significant effect of volume on changes in muscle size (P = 0.002). Each additional set was associated with an increase in effect size (ES) of 0.023 corresponding to an increase in the percentage gain by 0.37%. Outcomes for weekly sets categorised as lower or higher within each study showed a significant effect of volume on changes in muscle size (P = 0.03); the ES difference between higher and lower volumes was 0.241, which equated to a percentage gain difference of 3.9%. Outcomes for weekly sets as a three-level categorical variable (<5, 5-9 and 10+ per muscle) showed a trend for an effect of weekly sets (P = 0.074). The findings indicate a graded dose-response relationship whereby increases in RT volume produce greater gains in muscle hypertrophy.",
+      "biblio": {
+        "volume": "35",
+        "issue": "11",
+        "firstPage": "1073",
+        "lastPage": "1082"
+      },
+      "authors": [
+        {
+          "name": "Brad Jon Schoenfeld",
+          "id": "https://openalex.org/A5001186834",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": 87,
+          "worksCount": 487
+        },
+        {
+          "name": "Dan I. Ogborn",
+          "id": "https://openalex.org/A5087491081",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": 18,
+          "worksCount": 32
+        },
+        {
+          "name": "James W. Krieger",
+          "id": "https://openalex.org/A5022680857",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": 55,
+          "worksCount": 246
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S95965737",
+        "name": "Journal of Sports Sciences",
+        "issnL": "0264-0414",
+        "issns": [
+          "0264-0414",
+          "1466-447X"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Taylor & Francis",
+        "country": "GB",
+        "hIndex": 273,
+        "twoYrMeanCitedness": 4.38,
+        "worksCount": 7313,
+        "cites": 443611,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Physical Therapy, Sports Therapy and Rehabilitation — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "closed",
+        "url": null,
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1080/02640414.2016.1210197",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 581,
+        "publisher": "Informa UK Limited"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1249/mss.0000000000001764",
+      "note": "Schoenfeld 2018 — volume enhances hypertrophy but not strength in trained men (RCT)",
+      "openalexId": "https://openalex.org/W2888807584",
+      "title": "Resistance Training Volume Enhances Muscle Hypertrophy but Not Strength in Trained Men",
+      "year": 2018,
+      "date": "2018-08-29",
+      "type": "article",
+      "cites": 487,
+      "isRetracted": false,
+      "abstract": "PURPOSE: The purpose of this study was to evaluate muscular adaptations between low-, moderate-, and high-volume resistance training protocols in resistance-trained men. METHODS: Thirty-four healthy resistance-trained men were randomly assigned to one of three experimental groups: a low-volume group performing one set per exercise per training session (n = 11), a moderate-volume group performing three sets per exercise per training session (n = 12), or a high-volume group performing five sets per exercise per training session (n = 11). Training for all routines consisted of three weekly sessions performed on nonconsecutive days for 8 wk. Muscular strength was evaluated with one repetition maximum (RM) testing for the squat and bench press. Upper-body muscle endurance was evaluated using 50% of subjects bench press 1RM performed to momentary failure. Muscle hypertrophy was evaluated using B-mode ultrasonography for the elbow flexors, elbow extensors, mid-thigh, and lateral thigh. RESULTS: Results showed significant preintervention to postintervention increases in strength and endurance in all groups, with no significant between-group differences. Alternatively, while all groups increased muscle size in most of the measured sites from preintervention to postintervention, significant increases favoring the higher-volume conditions were seen for the elbow flexors, mid-thigh, and lateral thigh. CONCLUSIONS: Marked increases in strength and endurance can be attained by resistance-trained individuals with just three 13-min weekly sessions over an 8-wk period, and these gains are similar to that achieved with a substantially greater time commitment. Alternatively, muscle hypertrophy follows a dose-response relationship, with increasingly greater gains achieved with higher training volumes.",
+      "biblio": {
+        "volume": "51",
+        "issue": "1",
+        "firstPage": "94",
+        "lastPage": "103"
+      },
+      "authors": [
+        {
+          "name": "Brad Jon Schoenfeld",
+          "id": "https://openalex.org/A5001186834",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": 87,
+          "worksCount": 487
+        },
+        {
+          "name": "Bret M. Contreras",
+          "id": "https://openalex.org/A5112945433",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Auckland University of Technology"
+          ],
+          "hIndex": 33,
+          "worksCount": 72
+        },
+        {
+          "name": "James W. Krieger",
+          "id": "https://openalex.org/A5022680857",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": 55,
+          "worksCount": 246
+        },
+        {
+          "name": "Jozo Grgić",
+          "id": "https://openalex.org/A5059678310",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Victoria University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Kenneth Delcastillo",
+          "id": "https://openalex.org/A5031636983",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Ramon Belliard",
+          "id": "https://openalex.org/A5011827853",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Andrew Alto",
+          "id": "https://openalex.org/A5038201097",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": 8,
+          "worksCount": 10
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S14544163",
+        "name": "Medicine & Science in Sports & Exercise",
+        "issnL": "0195-9131",
+        "issns": [
+          "0195-9131",
+          "1530-0315"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Lippincott Williams & Wilkins",
+        "country": "US",
+        "hIndex": 408,
+        "twoYrMeanCitedness": 0.46,
+        "worksCount": 94100,
+        "cites": 1312439,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Physical Therapy, Sports Therapy and Rehabilitation — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "hybrid",
+        "url": "https://doi.org/10.1249/mss.0000000000001764",
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1249/mss.0000000000001764",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 287,
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1007/s40279-016-0543-8",
+      "note": "Schoenfeld 2016 — training frequency and hypertrophy (meta-analysis)",
+      "openalexId": "https://openalex.org/W2340797004",
+      "title": "Effects of Resistance Training Frequency on Measures of Muscle Hypertrophy: A Systematic Review and Meta-Analysis",
+      "year": 2016,
+      "date": "2016-04-21",
+      "type": "review",
+      "cites": 485,
+      "isRetracted": false,
+      "abstract": "",
+      "biblio": {
+        "volume": "46",
+        "issue": "11",
+        "firstPage": "1689",
+        "lastPage": "1697"
+      },
+      "authors": [
+        {
+          "name": "Brad Jon Schoenfeld",
+          "id": "https://openalex.org/A5001186834",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": 87,
+          "worksCount": 487
+        },
+        {
+          "name": "Dan I. Ogborn",
+          "id": "https://openalex.org/A5087491081",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "McMaster University"
+          ],
+          "hIndex": 18,
+          "worksCount": 32
+        },
+        {
+          "name": "James W. Krieger",
+          "id": "https://openalex.org/A5022680857",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": 55,
+          "worksCount": 246
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S137994755",
+        "name": "Sports Medicine",
+        "issnL": "0112-1642",
+        "issns": [
+          "0112-1642",
+          "1179-2035"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Springer Science+Business Media",
+        "country": "CH",
+        "hIndex": 394,
+        "twoYrMeanCitedness": 15.06,
+        "worksCount": 4431,
+        "cites": 674837,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Orthopedics and Sports Medicine — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "closed",
+        "url": null,
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1007/s40279-016-0543-8",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 262,
+        "publisher": "Springer Science and Business Media LLC"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1007/s40279-018-0872-x",
+      "note": "Grgic 2018 — training frequency and strength (meta-analysis)",
+      "openalexId": "https://openalex.org/W2792557164",
+      "title": "Effect of Resistance Training Frequency on Gains in Muscular Strength: A Systematic Review and Meta-Analysis",
+      "year": 2018,
+      "date": "2018-02-22",
+      "type": "review",
+      "cites": 527,
+      "isRetracted": false,
+      "abstract": "",
+      "biblio": {
+        "volume": "48",
+        "issue": "5",
+        "firstPage": "1207",
+        "lastPage": "1220"
+      },
+      "authors": [
+        {
+          "name": "Jozo Grgić",
+          "id": "https://openalex.org/A5059678310",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "Victoria University"
+          ],
+          "hIndex": 59,
+          "worksCount": 171
+        },
+        {
+          "name": "Brad Jon Schoenfeld",
+          "id": "https://openalex.org/A5001186834",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": 87,
+          "worksCount": 487
+        },
+        {
+          "name": "Timothy B. Davies",
+          "id": "https://openalex.org/A5057973931",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "The University of Sydney"
+          ],
+          "hIndex": 16,
+          "worksCount": 30
+        },
+        {
+          "name": "Bruno Lazinica",
+          "id": "https://openalex.org/A5020225459",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Osijek"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "James W. Krieger",
+          "id": "https://openalex.org/A5022680857",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Željko Pedišić",
+          "id": "https://openalex.org/A5014463654",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "Victoria University"
+          ],
+          "hIndex": 57,
+          "worksCount": 233
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S137994755",
+        "name": "Sports Medicine",
+        "issnL": "0112-1642",
+        "issns": [
+          "0112-1642",
+          "1179-2035"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Springer Science+Business Media",
+        "country": "CH",
+        "hIndex": 394,
+        "twoYrMeanCitedness": 15.06,
+        "worksCount": 4431,
+        "cites": 674837,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Orthopedics and Sports Medicine — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "green",
+        "url": "https://vuir.vu.edu.au/37695/",
+        "pdf": "https://vuir.vu.edu.au/37695/1/Effect_of_Resistance_TrainingFrequency_on_Gains_in_Muscular_Strength_A_SystematicReview.pdf"
+      },
+      "primaryUrl": "https://doi.org/10.1007/s40279-018-0872-x",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 297,
+        "publisher": "Springer Science and Business Media LLC"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1007/s40279-024-02069-2",
+      "note": "Robinson 2024 — proximity to failure dose-response (meta-regressions)",
+      "openalexId": "https://openalex.org/W4400386601",
+      "title": "Exploring the Dose–Response Relationship Between Estimated Resistance Training Proximity to Failure, Strength Gain, and Muscle Hypertrophy: A Series of Meta-Regressions",
+      "year": 2024,
+      "date": "2024-07-06",
+      "type": "review",
+      "cites": 113,
+      "isRetracted": false,
+      "abstract": "BACKGROUND: The proximity to failure in which sets are terminated has gained attention in the scientific literature as a potentially key resistance training variable. Multiple meta-analyses have directly (i.e., failure versus not to failure) or indirectly (e.g., velocity loss, alternative set structures) evaluated the effect of proximity to failure on strength and muscle hypertrophy outcomes categorically; however, the dose-response effects of proximity to failure have not been analyzed collectively in a continuous manner. OBJECTIVE: To meta-analyze the aforementioned areas of relevant research, proximity to failure was quantified as the number of repetitions in reserve (RIR). Importantly, the RIR associated with each effect in the analysis was estimated on the basis of the available descriptions of the training interventions in each study. Data were extracted and a series of exploratory multilevel meta-regressions were performed for outcomes related to both strength and muscle hypertrophy. A range of sensitivity analyses were also performed. All models were adjusted for the effects of load, method of volume equating, duration of intervention, and training status. RESULTS: The best fit models for both strength and muscle hypertrophy outcomes demonstrated modest quality of overall fit. In all of the best-fit models for strength, the confidence intervals of the marginal slopes for estimated RIR contained a null point estimate, indicating a negligible relationship with strength gains. However, in all of the best-fit models for muscle hypertrophy, the marginal slopes for estimated RIR were negative and their confidence intervals did not contain a null point estimate, indicating that changes in muscle size increased as sets were terminated closer to failure. CONCLUSIONS: The dose-response relationship between proximity to failure and strength gain appears to differ from the relationship with muscle hypertrophy, with only the latter being meaningfully influenced by RIR. Strength gains were similar across a wide range of RIR, while muscle hypertrophy improves as sets are terminated closer to failure. Considering the RIR estimation procedures used, however, the exact relationship between RIR and muscle hypertrophy and strength remains unclear. Researchers and practitioners should be aware that optimal proximity to failure may differ between strength and muscle hypertrophy outcomes, but caution is warranted when interpreting the present analysis due to its exploratory nature. Future studies deliberately designed to explore the continuous nature of the dose-response effects of proximity to failure in large samples should be considered.",
+      "biblio": {
+        "volume": "54",
+        "issue": "9",
+        "firstPage": "2209",
+        "lastPage": "2231"
+      },
+      "authors": [
+        {
+          "name": "Zac P. Robinson",
+          "id": "https://openalex.org/A5052895086",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "Florida Atlantic University"
+          ],
+          "hIndex": 10,
+          "worksCount": 52
+        },
+        {
+          "name": "Joshua C. Pelland",
+          "id": "https://openalex.org/A5078093672",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Florida Atlantic University"
+          ],
+          "hIndex": 7,
+          "worksCount": 41
+        },
+        {
+          "name": "Jacob F. Remmert",
+          "id": "https://openalex.org/A5037676600",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Florida Atlantic University"
+          ],
+          "hIndex": 8,
+          "worksCount": 47
+        },
+        {
+          "name": "Martin C. Refalo",
+          "id": "https://openalex.org/A5044238636",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Deakin University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Ivan Jukić",
+          "id": "https://openalex.org/A5003369734",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Auckland University of Technology"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "James Steele",
+          "id": "https://openalex.org/A5103095087",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Southampton Solent University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Michael Christopher Zourdos",
+          "id": "https://openalex.org/A5083430302",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "Florida Atlantic University"
+          ],
+          "hIndex": 34,
+          "worksCount": 166
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S137994755",
+        "name": "Sports Medicine",
+        "issnL": "0112-1642",
+        "issns": [
+          "0112-1642",
+          "1179-2035"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Springer Science+Business Media",
+        "country": "CH",
+        "hIndex": 394,
+        "twoYrMeanCitedness": 15.06,
+        "worksCount": 4431,
+        "cites": 674837,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Orthopedics and Sports Medicine — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "green",
+        "url": "https://doi.org/10.51224/srxiv.295",
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1007/s40279-024-02069-2",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 64,
+        "publisher": "Springer Science and Business Media LLC"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.2165/11315230-000000000-00000",
+      "note": "de Salles 2009 — rest interval between sets (review)",
+      "openalexId": "https://openalex.org/W2151796871",
+      "title": "Rest Interval between Sets in Strength Training",
+      "year": 2009,
+      "date": "2009-08-20",
+      "type": "review",
+      "cites": 632,
+      "isRetracted": false,
+      "abstract": "",
+      "biblio": {
+        "volume": "39",
+        "issue": "9",
+        "firstPage": "765",
+        "lastPage": "777"
+      },
+      "authors": [
+        {
+          "name": "Belmiro Freitas de Salles",
+          "id": "https://openalex.org/A5030468756",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "Universidade do Estado do Rio de Janeiro"
+          ],
+          "hIndex": 32,
+          "worksCount": 101
+        },
+        {
+          "name": "Roberto Fares Simão Junior",
+          "id": "https://openalex.org/A5072063777",
+          "position": "middle",
+          "corresponding": true,
+          "institutions": [
+            "Universidade Federal do Rio de Janeiro"
+          ],
+          "hIndex": 51,
+          "worksCount": 287
+        },
+        {
+          "name": "Fabrício Miranda",
+          "id": "https://openalex.org/A5086562693",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Universidade Federal do Rio de Janeiro"
+          ],
+          "hIndex": 6,
+          "worksCount": 14
+        },
+        {
+          "name": "Jefferson da Silva Novaes",
+          "id": "https://openalex.org/A5065896489",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Universidade Federal do Rio de Janeiro"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Adriana Lemos",
+          "id": null,
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Universidade Federal do Rio de Janeiro"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Jeffrey Michael Willardson",
+          "id": "https://openalex.org/A5008349846",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [
+            "Eastern Illinois University"
+          ],
+          "hIndex": 42,
+          "worksCount": 157
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S137994755",
+        "name": "Sports Medicine",
+        "issnL": "0112-1642",
+        "issns": [
+          "0112-1642",
+          "1179-2035"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Springer Science+Business Media",
+        "country": "CH",
+        "hIndex": 394,
+        "twoYrMeanCitedness": 15.06,
+        "worksCount": 4431,
+        "cites": 674837,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Orthopedics and Sports Medicine — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "closed",
+        "url": null,
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.2165/11315230-000000000-00000",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 287,
+        "publisher": "Springer Science and Business Media LLC"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1519/jsc.0b013e31823a3e2d",
+      "note": "Wilson 2011 — concurrent training interference (meta-analysis)",
+      "openalexId": "https://openalex.org/W2003164015",
+      "title": "Concurrent Training: A Meta-Analysis Examining Interference of Aerobic and Resistance Exercises",
+      "year": 2011,
+      "date": "2011-10-15",
+      "type": "review",
+      "cites": 815,
+      "isRetracted": false,
+      "abstract": "The primary objective of this investigation was to identify which components of endurance training (e.g., modality, duration, frequency) are detrimental to resistance training outcomes. A meta-analysis of 21 studies was performed with a total of 422 effect sizes (ESs). Criteria for the study included were (a) compare strength training alone to strength plus endurance training (concurrent) or to compare combinations of concurrent training; (b) the outcome measures include at least one measure of strength, power, or hypertrophy; and (c) the data necessary to calculate ESs must be included or available. The mean ES for hypertrophy for strength training was 1.23; for endurance training, it was 0.27; and for concurrent training, it was 0.85, with strength and concurrent training being significantly greater than endurance training only. The mean ES for strength development for strength training was 1.76; for endurance training, it was 0.78; and for concurrent training, it was 1.44. Strength and concurrent training was significantly greater than endurance training. The mean ES for power development for strength training only was 0.91; for endurance training, it was 0.11; and for concurrent training, it was 0.55. Significant differences were found between all the 3 groups. For moderator variables, resistance training concurrently with running, but not cycling, resulted in significant decrements in both hypertrophy and strength. Correlational analysis identified significant negative relationships between frequency (-0.26 to -0.35) and duration (-0.29 to -0.75) of endurance training for hypertrophy, strength, and power. Significant relationships (p < 0.05) between ES for decreased body fat and % maximal heart rate (r = -0.60) were also found. Our results indicate that interference effects of endurance training are a factor of the modality, frequency, and duration of the endurance training selected.",
+      "biblio": {
+        "volume": "26",
+        "issue": "8",
+        "firstPage": "2293",
+        "lastPage": "2307"
+      },
+      "authors": [
+        {
+          "name": "Jacob M. Wilson",
+          "id": "https://openalex.org/A5063843782",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "University of Tampa"
+          ],
+          "hIndex": 60,
+          "worksCount": 338
+        },
+        {
+          "name": "Pedro Jesus Marin",
+          "id": "https://openalex.org/A5033528907",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Universidad Europea Miguel de Cervantes"
+          ],
+          "hIndex": 36,
+          "worksCount": 109
+        },
+        {
+          "name": "Matthew R. Rhea",
+          "id": "https://openalex.org/A5022686148",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "A.T. Still University"
+          ],
+          "hIndex": 40,
+          "worksCount": 73
+        },
+        {
+          "name": "Stephanie M.C. Wilson",
+          "id": null,
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Tampa"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Jeremy P. Loenneke",
+          "id": "https://openalex.org/A5048622899",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Oklahoma"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Jody C. Andersen",
+          "id": "https://openalex.org/A5013751032",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [
+            "University of Tampa"
+          ],
+          "hIndex": 14,
+          "worksCount": 26
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S150708336",
+        "name": "The Journal of Strength and Conditioning Research",
+        "issnL": "1064-8011",
+        "issns": [
+          "1064-8011",
+          "1533-4287"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Lippincott Williams & Wilkins",
+        "country": "US",
+        "hIndex": 283,
+        "twoYrMeanCitedness": 3.88,
+        "worksCount": 10177,
+        "cites": 593969,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Physical Therapy, Sports Therapy and Rehabilitation — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "closed",
+        "url": null,
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1519/jsc.0b013e31823a3e2d",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 481,
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1113/jp272270",
+      "note": "Coffey 2016 — concurrent exercise training: do opposites distract? (review)",
+      "openalexId": "https://openalex.org/W2483560356",
+      "title": "Concurrent exercise training: do opposites distract?",
+      "year": 2016,
+      "date": "2016-10-09",
+      "type": "review",
+      "cites": 431,
+      "isRetracted": false,
+      "abstract": "Specificity is a core principle of exercise training to promote the desired adaptations for maximising athletic performance. The principle of specificity of adaptation is underpinned by the volume, intensity, frequency and mode of contractile activity and is most evident when contrasting the divergent phenotypes that result after undertaking either prolonged endurance or resistance training. The molecular profiles that generate the adaptive response to different exercise modes have undergone intense scientific scrutiny. Given divergent exercise induces similar signalling and gene expression profiles in skeletal muscle of untrained or recreationally active individuals, what is currently unclear is how the specificity of the molecular response is modified by prior training history. The time course of adaptation and when 'phenotype specificity' occurs has important implications for exercise prescription. This context is essential when attempting to concomitantly develop resistance to fatigue (through endurance-based exercise) and increased muscle mass (through resistance-based exercise), typically termed 'concurrent training'. Chronic training studies provide robust evidence that endurance exercise can attenuate muscle hypertrophy and strength but the mechanistic underpinning of this 'interference' effect with concurrent training is unknown. Moreover, despite the potential for several key regulators of muscle metabolism to explain an incompatibility in adaptation between endurance and resistance exercise, it now seems likely that multiple integrated, rather than isolated, effectors or processes generate the interference effect. Here we review studies of the molecular responses in skeletal muscle and evidence for the interference effect with concurrent training within the context of the specificity of training adaptation.",
+      "biblio": {
+        "volume": "595",
+        "issue": "9",
+        "firstPage": "2883",
+        "lastPage": "2896"
+      },
+      "authors": [
+        {
+          "name": "Vernon G. Coffey",
+          "id": "https://openalex.org/A5033583336",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "Bond University"
+          ],
+          "hIndex": 41,
+          "worksCount": 85
+        },
+        {
+          "name": "John Alan Hawley",
+          "id": "https://openalex.org/A5036846969",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "Liverpool John Moores University",
+            "Australian Catholic University"
+          ],
+          "hIndex": 115,
+          "worksCount": 531
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S2090548",
+        "name": "The Journal of Physiology",
+        "issnL": "0022-3751",
+        "issns": [
+          "0022-3751",
+          "1469-7793"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Wiley",
+        "country": "GB",
+        "hIndex": 525,
+        "twoYrMeanCitedness": 4.05,
+        "worksCount": 43879,
+        "cites": 2959648,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Sports Science — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "green",
+        "url": "https://research.bond.edu.au/en/publications/1a382fef-02a3-4a2b-8c46-e357cc4a1d49",
+        "pdf": "https://research.bond.edu.au/files/37422209/Concurrent_exercisetraining.pdf"
+      },
+      "primaryUrl": "https://doi.org/10.1113/jp272270",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 296,
+        "publisher": "Wiley"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1007/s40279-014-0260-0",
+      "note": "Fullagar 2014 — sleep and athletic performance (review)",
+      "openalexId": "https://openalex.org/W2090303158",
+      "title": "Sleep and Athletic Performance: The Effects of Sleep Loss on Exercise Performance, and Physiological and Cognitive Responses to Exercise",
+      "year": 2014,
+      "date": "2014-10-15",
+      "type": "review",
+      "cites": 1397,
+      "isRetracted": false,
+      "abstract": "",
+      "biblio": {
+        "volume": "45",
+        "issue": "2",
+        "firstPage": "161",
+        "lastPage": "186"
+      },
+      "authors": [
+        {
+          "name": "Hugh H.K. Fullagar",
+          "id": "https://openalex.org/A5029052439",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "Saarland University"
+          ],
+          "hIndex": 31,
+          "worksCount": 93
+        },
+        {
+          "name": "Sabrina Skorski",
+          "id": "https://openalex.org/A5043680923",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Saarland University"
+          ],
+          "hIndex": 34,
+          "worksCount": 64
+        },
+        {
+          "name": "Rob Duffield",
+          "id": "https://openalex.org/A5039737646",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Technology Sydney"
+          ],
+          "hIndex": 65,
+          "worksCount": 284
+        },
+        {
+          "name": "Daniel Hammes",
+          "id": "https://openalex.org/A5041708052",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Saarland University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Aaron J. Coutts",
+          "id": "https://openalex.org/A5050245298",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Technology Sydney"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Tim Meyer",
+          "id": "https://openalex.org/A5049400996",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [
+            "Saarland University"
+          ],
+          "hIndex": 82,
+          "worksCount": 485
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S137994755",
+        "name": "Sports Medicine",
+        "issnL": "0112-1642",
+        "issns": [
+          "0112-1642",
+          "1179-2035"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Springer Science+Business Media",
+        "country": "CH",
+        "hIndex": 394,
+        "twoYrMeanCitedness": 15.06,
+        "worksCount": 4431,
+        "cites": 674837,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Orthopedics and Sports Medicine — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "closed",
+        "url": null,
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1007/s40279-014-0260-0",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 827,
+        "publisher": "Springer Science and Business Media LLC"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1186/1550-2783-10-5",
+      "note": "Aragon 2013 — nutrient timing: is there a post-exercise anabolic window?",
+      "openalexId": "https://openalex.org/W2117222140",
+      "title": "Nutrient timing revisited: is there a post-exercise anabolic window?",
+      "year": 2013,
+      "date": "2013-01-03",
+      "type": "article",
+      "cites": 214,
+      "isRetracted": false,
+      "abstract": "Nutrient timing is a popular nutritional strategy that involves the consumption of combinations of nutrients--primarily protein and carbohydrate--in and around an exercise session. Some have claimed that this approach can produce dramatic improvements in body composition. It has even been postulated that the timing of nutritional consumption may be more important than the absolute daily intake of nutrients. The post-exercise period is widely considered the most critical part of nutrient timing. Theoretically, consuming the proper ratio of nutrients during this time not only initiates the rebuilding of damaged muscle tissue and restoration of energy reserves, but it Does So in a supercompensated fashion that enhances both body composition and exercise performance. Several researchers have made reference to an anabolic \"window of opportunity\" whereby a limited time exists after training to optimize training-related muscular adaptations. However, the importance - and even the existence - of a post-exercise 'window' can vary according to a number of factors. Not only is nutrient timing research open to question in terms of applicability, but recent evidence has directly challenged the classical view of the relevance of post-exercise nutritional intake with respect to anabolism. Therefore, the purpose of this paper will be twofold: 1) to review the existing literature on the effects of nutrient timing with respect to post-exercise muscular adaptations, and; 2) to draw relevant conclusions that allow practical, evidence-based nutritional recommendations to be made for maximizing the anabolic response to exercise.",
+      "biblio": {
+        "volume": "10",
+        "issue": "1",
+        "firstPage": "5",
+        "lastPage": "5"
+      },
+      "authors": [
+        {
+          "name": "Alan Albert Aragon",
+          "id": "https://openalex.org/A5063011243",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "California State University, Northridge"
+          ],
+          "hIndex": 24,
+          "worksCount": 44
+        },
+        {
+          "name": "Brad Jon Schoenfeld",
+          "id": "https://openalex.org/A5001186834",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": 87,
+          "worksCount": 487
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S3207227496",
+        "name": "Journal of the International Society of Sports Nutrition",
+        "issnL": "1550-2783",
+        "issns": [
+          "1550-2783"
+        ],
+        "type": "journal",
+        "isOa": true,
+        "inDoaj": true,
+        "publisher": "Taylor & Francis",
+        "country": "US",
+        "hIndex": 115,
+        "twoYrMeanCitedness": 7.84,
+        "worksCount": 1601,
+        "cites": 61097,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Food Science — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "gold",
+        "url": "https://doi.org/10.1186/1550-2783-10-5",
+        "pdf": "https://www.tandfonline.com/doi/pdf/10.1186/1550-2783-10-5?needAccess=true&role=button"
+      },
+      "primaryUrl": "https://doi.org/10.1186/1550-2783-10-5",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 104,
+        "publisher": "Informa UK Limited"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1136/bjsports-2017-097608",
+      "note": "Morton 2017 — protein supplementation meta-analysis (49 RCTs)",
+      "openalexId": "https://openalex.org/W2735395116",
+      "title": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults",
+      "year": 2017,
+      "date": "2017-07-11",
+      "type": "review",
+      "cites": 1579,
+      "isRetracted": false,
+      "abstract": "OBJECTIVE: We performed a systematic review, meta-analysis and meta-regression to determine if dietary protein supplementation augments resistance exercise training (RET)-induced gains in muscle mass and strength. DATA SOURCES: A systematic search of Medline, Embase, CINAHL and SportDiscus. ELIGIBILITY CRITERIA: Only randomised controlled trials with RET ≥6 weeks in duration and dietary protein supplementation. DESIGN: Random-effects meta-analyses and meta-regressions with four a priori determined covariates. Two-phase break point analysis was used to determine the relationship between total protein intake and changes in fat-free mass (FFM). RESULTS: Data from 49 studies with 1863 participants showed that dietary protein supplementation significantly (all p<0.05) increased changes (means (95% CI)) in: strength-one-repetition-maximum (2.49 kg (0.64, 4.33)), FFM (0.30 kg (0.09, 0.52)) and muscle size-muscle fibre cross-sectional area (CSA; 310 µm2 (51, 570)) and mid-femur CSA (7.2 mm2 (0.20, 14.30)) during periods of prolonged RET. The impact of protein supplementation on gains in FFM was reduced with increasing age (-0.01 kg (-0.02,-0.00), p=0.002) and was more effective in resistance-trained individuals (0.75 kg (0.09, 1.40), p=0.03). Protein supplementation beyond total protein intakes of 1.62 g/kg/day resulted in no further RET-induced gains in FFM. SUMMARY/CONCLUSION: Dietary protein supplementation significantly enhanced changes in muscle strength and size during prolonged RET in healthy adults. Increasing age reduces and training experience increases the efficacy of protein supplementation during RET. With protein supplementation, protein intakes at amounts greater than ~1.6 g/kg/day do not further contribute RET-induced gains in FFM.",
+      "biblio": {
+        "volume": "52",
+        "issue": "6",
+        "firstPage": "376",
+        "lastPage": "384"
+      },
+      "authors": [
+        {
+          "name": "Robert W. Morton",
+          "id": "https://openalex.org/A5076282677",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "McMaster University"
+          ],
+          "hIndex": 38,
+          "worksCount": 74
+        },
+        {
+          "name": "Kevin T Murphy",
+          "id": null,
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "McMaster University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Sean R. McKellar",
+          "id": "https://openalex.org/A5047038846",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "McMaster University"
+          ],
+          "hIndex": 7,
+          "worksCount": 12
+        },
+        {
+          "name": "Brad Jon Schoenfeld",
+          "id": "https://openalex.org/A5001186834",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Menno Henselmans",
+          "id": "https://openalex.org/A5015884191",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Eric R. Helms",
+          "id": "https://openalex.org/A5010571907",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Auckland University of Technology"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Alan Albert Aragon",
+          "id": "https://openalex.org/A5063011243",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "California State University, Northridge"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Michaela C. Devries",
+          "id": "https://openalex.org/A5037034056",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Waterloo"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Laura E. Banfield",
+          "id": "https://openalex.org/A5006304919",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "McMaster University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "James W. Krieger",
+          "id": "https://openalex.org/A5022680857",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": null,
+          "worksCount": null
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S136578784",
+        "name": "British Journal of Sports Medicine",
+        "issnL": "0306-3674",
+        "issns": [
+          "0306-3674",
+          "1473-0480"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "BMJ",
+        "country": "GB",
+        "hIndex": 362,
+        "twoYrMeanCitedness": 5.15,
+        "worksCount": 13951,
+        "cites": 748181,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Orthopedics and Sports Medicine — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "hybrid",
+        "url": "https://doi.org/10.1136/bjsports-2017-097608",
+        "pdf": "https://bjsm.bmj.com/content/bjsports/52/6/376.full.pdf"
+      },
+      "primaryUrl": "https://doi.org/10.1136/bjsports-2017-097608",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 1055,
+        "publisher": "BMJ"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1007/s40279-017-0797-9",
+      "note": "Opplert 2017 — acute effects of dynamic stretching (review)",
+      "openalexId": "https://openalex.org/W2765463149",
+      "title": "Acute Effects of Dynamic Stretching on Muscle Flexibility and Performance: An Analysis of the Current Literature",
+      "year": 2017,
+      "date": "2017-10-23",
+      "type": "review",
+      "cites": 435,
+      "isRetracted": false,
+      "abstract": "",
+      "biblio": {
+        "volume": "48",
+        "issue": "2",
+        "firstPage": "299",
+        "lastPage": "325"
+      },
+      "authors": [
+        {
+          "name": "Jules Opplert",
+          "id": "https://openalex.org/A5040108489",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "Inserm",
+            "Université de Bourgogne"
+          ],
+          "hIndex": 8,
+          "worksCount": 12
+        },
+        {
+          "name": "Nicolas Babault",
+          "id": "https://openalex.org/A5085190237",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [
+            "Inserm",
+            "Université de Bourgogne"
+          ],
+          "hIndex": 40,
+          "worksCount": 168
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S137994755",
+        "name": "Sports Medicine",
+        "issnL": "0112-1642",
+        "issns": [
+          "0112-1642",
+          "1179-2035"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Springer Science+Business Media",
+        "country": "CH",
+        "hIndex": 394,
+        "twoYrMeanCitedness": 15.06,
+        "worksCount": 4431,
+        "cites": 674837,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Orthopedics and Sports Medicine — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "closed",
+        "url": null,
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1007/s40279-017-0797-9",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 244,
+        "publisher": "Springer Science and Business Media LLC"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1007/s40279-022-01804-x",
+      "note": "Alizadeh 2023 — resistance training improves range of motion (meta-analysis)",
+      "openalexId": "https://openalex.org/W4313829071",
+      "title": "Resistance Training Induces Improvements in Range of Motion: A Systematic Review and Meta-Analysis",
+      "year": 2023,
+      "date": "2023-01-09",
+      "type": "review",
+      "cites": 174,
+      "isRetracted": false,
+      "abstract": "BACKGROUND: Although it is known that resistance training can be as effective as stretch training to increase joint range of motion, to date no comprehensive meta-analysis has investigated the effects of resistance training on range of motion with all its potential affecting variables. OBJECTIVE: The objective of this systematic review with meta-analysis was to evaluate the effect of chronic resistance training on range of motion compared either to a control condition or stretch training or to a combination of resistance training and stretch training to stretch training, while assessing moderating variables. DESIGN: For the main analysis, a random-effect meta-analysis was used and for the subgroup analysis a mixed-effect model was implemented. Whilst subgroup analyses included sex and participants' activity levels, meta-regression included age, frequency, and duration of resistance training. DATA SOURCES: Following the systematic search in four databases (PubMed, Scopus, SPORTDiscus, and Web of Science) and reference lists, 55 studies were found to be eligible. ELIGIBILITY CRITERIA: Controlled or randomized controlled trials that separately compared the training effects of resistance training exercises with either a control group, stretching group, or combined stretch and resistance training group on range of motion in healthy participants. RESULTS: Resistance training increased range of motion (effect size [ES] = 0.73; p < 0.001) with the exception of no significant range of motion improvement with resistance training using only body mass. There were no significant differences between resistance training versus stretch training (ES = 0.08; p = 0.79) or between resistance training and stretch training versus stretch training alone (ES = - 0.001; p = 0.99). Although \"trained or active people\" increased range of motion (ES = 0.43; p < 0.001) \"untrained and sedentary\" individuals had significantly (p = 0.005) higher magnitude range of motion changes (ES = 1.042; p < 0.001). There were no detected differences between sex and contraction type. Meta-regression showed no effect of age, training duration, or frequency. CONCLUSIONS: As resistance training with external loads can improve range of motion, stretching prior to or after resistance training may not be necessary to enhance flexibility.",
+      "biblio": {
+        "volume": "53",
+        "issue": "3",
+        "firstPage": "707",
+        "lastPage": "722"
+      },
+      "authors": [
+        {
+          "name": "Shahab Alizadeh",
+          "id": "https://openalex.org/A5012280543",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "Memorial University of Newfoundland"
+          ],
+          "hIndex": 20,
+          "worksCount": 64
+        },
+        {
+          "name": "Abdolhamid Daneshjoo",
+          "id": "https://openalex.org/A5021011805",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Shahid Bahonar University of Kerman"
+          ],
+          "hIndex": 21,
+          "worksCount": 89
+        },
+        {
+          "name": "Ali Zahiri",
+          "id": "https://openalex.org/A5048418620",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Memorial University of Newfoundland"
+          ],
+          "hIndex": 6,
+          "worksCount": 9
+        },
+        {
+          "name": "Saman Hadjizadeh Anvar",
+          "id": "https://openalex.org/A5062843153",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Memorial University of Newfoundland"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Reza Goudini",
+          "id": "https://openalex.org/A5011111554",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Memorial University of Newfoundland"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Jared P. Hicks",
+          "id": "https://openalex.org/A5067933381",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Memorial University of Newfoundland"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Andreas Konrad",
+          "id": "https://openalex.org/A5088083613",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Memorial University of Newfoundland",
+            "University of Graz"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "David George Behm",
+          "id": "https://openalex.org/A5066865031",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "Memorial University of Newfoundland"
+          ],
+          "hIndex": 96,
+          "worksCount": 537
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S137994755",
+        "name": "Sports Medicine",
+        "issnL": "0112-1642",
+        "issns": [
+          "0112-1642",
+          "1179-2035"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Springer Science+Business Media",
+        "country": "CH",
+        "hIndex": 394,
+        "twoYrMeanCitedness": 15.06,
+        "worksCount": 4431,
+        "cites": 674837,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Orthopedics and Sports Medicine — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "hybrid",
+        "url": "https://doi.org/10.1007/s40279-022-01804-x",
+        "pdf": "https://link.springer.com/content/pdf/10.1007/s40279-022-01804-x.pdf"
+      },
+      "primaryUrl": "https://doi.org/10.1007/s40279-022-01804-x",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 95,
+        "publisher": "Springer Science and Business Media LLC"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.4085/1062-6050-50.1.01",
+      "note": "Pearcey 2014 — foam rolling for DOMS and performance recovery (lab study)",
+      "openalexId": "https://openalex.org/W2109931126",
+      "title": "Foam Rolling for Delayed-Onset Muscle Soreness and Recovery of Dynamic Performance Measures",
+      "year": 2014,
+      "date": "2014-11-21",
+      "type": "article",
+      "cites": 513,
+      "isRetracted": false,
+      "abstract": "CONTEXT: After an intense bout of exercise, foam rolling is thought to alleviate muscle fatigue and soreness (ie, delayed-onset muscle soreness [DOMS]) and improve muscular performance. Potentially, foam rolling may be an effective therapeutic modality to reduce DOMS while enhancing the recovery of muscular performance. OBJECTIVE: To examine the effects of foam rolling as a recovery tool after an intense exercise protocol through assessment of pressure-pain threshold, sprint time, change-of-direction speed, power, and dynamic strength-endurance. DESIGN: Controlled laboratory study. SETTING: University laboratory. PATIENTS OR OTHER PARTICIPANTS: A total of 8 healthy, physically active males (age = 22.1 ± 2.5 years, height = 177.0 ± 7.5 cm, mass = 88.4 ± 11.4 kg) participated. INTERVENTION(S): Participants performed 2 conditions, separated by 4 weeks, involving 10 sets of 10 repetitions of back squats at 60% of their 1-repetition maximum, followed by either no foam rolling or 20 minutes of foam rolling immediately, 24, and 48 hours postexercise. MAIN OUTCOME MEASURE(S): Pressure-pain threshold, sprint speed (30-m sprint time), power (broad-jump distance), change-of-direction speed (T-test), and dynamic strength-endurance. RESULTS: Foam rolling substantially improved quadriceps muscle tenderness by a moderate to large amount in the days after fatigue (Cohen d range, 0.59 to 0.84). Substantial effects ranged from small to large in sprint time (Cohen d range, 0.68 to 0.77), power (Cohen d range, 0.48 to 0.87), and dynamic strength-endurance (Cohen d = 0.54). CONCLUSIONS: Foam rolling effectively reduced DOMS and associated decrements in most dynamic performance measures.",
+      "biblio": {
+        "volume": "50",
+        "issue": "1",
+        "firstPage": "5",
+        "lastPage": "13"
+      },
+      "authors": [
+        {
+          "name": "Gregory E. P. Pearcey",
+          "id": "https://openalex.org/A5047857417",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "Memorial University of Newfoundland"
+          ],
+          "hIndex": 25,
+          "worksCount": 80
+        },
+        {
+          "name": "David J. Bradbury-Squires",
+          "id": "https://openalex.org/A5074232403",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Memorial University of Newfoundland"
+          ],
+          "hIndex": 8,
+          "worksCount": 15
+        },
+        {
+          "name": "Jon-Erik Kawamoto",
+          "id": null,
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Memorial University of Newfoundland"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Eric James Drinkwater",
+          "id": "https://openalex.org/A5004954005",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Memorial University of Newfoundland",
+            "Charles Sturt University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "David George Behm",
+          "id": "https://openalex.org/A5066865031",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Memorial University of Newfoundland"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Duane C. Button",
+          "id": "https://openalex.org/A5055193064",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "Memorial University of Newfoundland"
+          ],
+          "hIndex": 36,
+          "worksCount": 103
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S143305869",
+        "name": "Journal of Athletic Training",
+        "issnL": "1062-6050",
+        "issns": [
+          "1062-6050",
+          "1938-162X"
+        ],
+        "type": "journal",
+        "isOa": true,
+        "inDoaj": false,
+        "publisher": "National Athletic Trainers' Association",
+        "country": "US",
+        "hIndex": 158,
+        "twoYrMeanCitedness": 3.24,
+        "worksCount": 2585,
+        "cites": 122025,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Physical Therapy, Sports Therapy and Rehabilitation — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "bronze",
+        "url": "https://doi.org/10.4085/1062-6050-50.1.01",
+        "pdf": "https://meridian.allenpress.com/jat/article-pdf/50/1/5/2276619/1062-6050-50_1_01.pdf"
+      },
+      "primaryUrl": "https://doi.org/10.4085/1062-6050-50.1.01",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 250,
+        "publisher": "National Athletic Trainers' Association"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.2165/11597240-000000000-00000",
+      "note": "Simão 2012 — exercise order in resistance training (review)",
+      "openalexId": "https://openalex.org/W2050655480",
+      "title": "Exercise Order in Resistance Training",
+      "year": 2012,
+      "date": "2012-02-03",
+      "type": "review",
+      "cites": 196,
+      "isRetracted": false,
+      "abstract": "",
+      "biblio": {
+        "volume": "42",
+        "issue": "3",
+        "firstPage": "251",
+        "lastPage": "265"
+      },
+      "authors": [
+        {
+          "name": "Roberto Fares Simão Junior",
+          "id": "https://openalex.org/A5072063777",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "Universidade Federal do Rio de Janeiro"
+          ],
+          "hIndex": 51,
+          "worksCount": 287
+        },
+        {
+          "name": "Belmiro Freitas de Salles",
+          "id": "https://openalex.org/A5030468756",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Universidade Federal do Rio de Janeiro"
+          ],
+          "hIndex": 32,
+          "worksCount": 101
+        },
+        {
+          "name": "Tiago Costa de Figueiredo",
+          "id": "https://openalex.org/A5002009738",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Universidade Federal do Rio de Janeiro"
+          ],
+          "hIndex": 16,
+          "worksCount": 78
+        },
+        {
+          "name": "Ingrid Dias",
+          "id": "https://openalex.org/A5010531063",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Universidade Federal do Rio de Janeiro"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Jeffrey Michael Willardson",
+          "id": "https://openalex.org/A5008349846",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [
+            "Eastern Illinois University"
+          ],
+          "hIndex": 42,
+          "worksCount": 157
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S137994755",
+        "name": "Sports Medicine",
+        "issnL": "0112-1642",
+        "issns": [
+          "0112-1642",
+          "1179-2035"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Springer Science+Business Media",
+        "country": "CH",
+        "hIndex": 394,
+        "twoYrMeanCitedness": 15.06,
+        "worksCount": 4431,
+        "cites": 674837,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Orthopedics and Sports Medicine — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "green",
+        "url": "https://thekeep.eiu.edu/kss_fac/33",
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.2165/11597240-000000000-00000",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 72,
+        "publisher": "Springer Science and Business Media LLC"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1007/s11332-026-01903-6",
+      "note": "Hopper 2026 — post-resistance-training heat therapy: systematic review and Bayesian meta-analysis",
+      "openalexId": "https://openalex.org/W7172591657",
+      "title": "Feeling the heat: a systematic review with meta-analysis on the effects of post-resistance training heat therapy on muscular adaptations",
+      "year": 2026,
+      "date": "2026-08-20",
+      "type": "review",
+      "cites": 0,
+      "isRetracted": false,
+      "abstract": "This study aimed to perform a systematic review with a Bayesian meta-analysis to evaluate the effects of heat therapy applied shortly after resistance training on strength and hypertrophy outcomes. A systematic search of PubMed/MEDLINE, CINAHL, and Web of Science was conducted through March 2026. Eligible studies compared post-exercise heat therapy with a control condition during RT interventions lasting ≥ 4 weeks and assessed changes in muscle size and/or strength. Bayesian three-level random-effects meta-analyses were performed to estimate pooled effects for hypertrophy and strength outcomes. Methodological quality was assessed using the SMART-LD scale. Six interventions comprising 125 participants met inclusion criteria. Between-group analysis for hypertrophy provided some evidence of a small advantage favoring heat therapy (SMD: 0.12 [95% CrI: −0.09 to 0.31]), with an 89.7% posterior probability that the effect was greater than zero, and modest heterogeneity indicated across studies. In contrast, between-group analysis for strength showed little evidence of a meaningful difference between conditions (SMD: −0.05 [95% CrI: −0.28 to 0.19]), with a relatively low posterior probability (68.7%) that the effect favored the control conditions. Evaluation of risk of bias and reporting quality suggested that the included studies were generally of fair-to-poor methodological quality. Overall, these findings suggest that heat therapy applied shortly after resistance training may have a small positive effect on muscle hypertrophy; however, the posterior distribution indicates uncertainty about this inference. Given the relatively small evidence base, uncertainty in the estimates, and methodological limitations of the included studies, these results should be interpreted cautiously.",
+      "biblio": {
+        "volume": "22",
+        "issue": "3",
+        "firstPage": "323",
+        "lastPage": null
+      },
+      "authors": [
+        {
+          "name": "Aidan Hopper",
+          "id": "https://openalex.org/A5122984187",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": 1,
+          "worksCount": 9
+        },
+        {
+          "name": "Max Coleman",
+          "id": "https://openalex.org/A5063271058",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": 14,
+          "worksCount": 22
+        },
+        {
+          "name": "Alec Piñero",
+          "id": "https://openalex.org/A5018921172",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": 10,
+          "worksCount": 47
+        },
+        {
+          "name": "Adam Eithen Mohan",
+          "id": "https://openalex.org/A5007077047",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Jesse Eng",
+          "id": "https://openalex.org/A5084567062",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Qaasim Wajid",
+          "id": "https://openalex.org/A5126579384",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Patroklos Androulakis‐Korakakis",
+          "id": "https://openalex.org/A5040399311",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Milo Wolf",
+          "id": "https://openalex.org/A5010155548",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Paul Alan Swinton",
+          "id": "https://openalex.org/A5051023997",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Robert Gordon University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Brad Jon Schoenfeld",
+          "id": "https://openalex.org/A5001186834",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "Lehman College"
+          ],
+          "hIndex": 87,
+          "worksCount": 487
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S14216896",
+        "name": "Sport Sciences for Health",
+        "issnL": "1824-7490",
+        "issns": [
+          "1824-7490",
+          "1825-1234"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Springer Science+Business Media",
+        "country": "IT",
+        "hIndex": 52,
+        "twoYrMeanCitedness": 2.12,
+        "worksCount": 2137,
+        "cites": 17628,
+        "quartile": "Q3",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Orthopedics and Sports Medicine — Q3",
+          "Sports Science — Q3"
+        ]
+      },
+      "openAccess": {
+        "status": "green",
+        "url": "https://rgu-repository.worktribe.com/file/3504885/1/HOPPER%202026%20Feeling%20the%20heat%20%28AAM%29",
+        "pdf": "https://rgu-repository.worktribe.com/file/3504885/1/HOPPER%202026%20Feeling%20the%20heat%20%28AAM%29"
+      },
+      "primaryUrl": "https://doi.org/10.1007/s11332-026-01903-6",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 0,
+        "publisher": "Springer Science and Business Media LLC"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1186/s40798-025-00910-0",
+      "note": "Ahokas 2025 — post-exercise heat exposure: acute recovery and training adaptations (systematic review)",
+      "openalexId": "https://openalex.org/W4414702421",
+      "title": "Effects of Post-Exercise Heat Exposure on Acute Recovery and Training-Induced Performance Adaptations: A Systematic Review",
+      "year": 2025,
+      "date": "2025-10-01",
+      "type": "review",
+      "cites": 15,
+      "isRetracted": false,
+      "abstract": "BACKGROUND: Whole-body heat exposure, such as sauna bathing or hot water immersion (HWI) has been shown to induce various physiological adaptations that can improve athletic performance. However, the effects of post-exercise heat exposure on acute recovery and promoting training-induced performance adaptations are not well understood. The aim of this systematic review was to summarise the current evidence on the effects of post-exercise heat exposure on physical performance in healthy adults. METHODS: This review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines. A systematic search for articles was conducted in December 2023 and updated in June 2025 using the PubMed, SPOLIT, Medline, and SPORTDiscus databases. Eligible studies were randomised or crossover trials comparing whole-body post-exercise heat exposure (≥ 36 °C, e.g., hot water immersion to at least sternum level, or sauna bathing) to passive or placebo recovery. The risk of bias of the included studies was assessed using the Cochrane Collaboration Risk of Bias Tool version 2. Only studies that provided results on maximal physical performance outcomes in healthy adults were included. RESULTS: Fourteen studies, including a total of 194 participants, met the inclusion criteria. Nine studies investigated acute effects after heat exposure and five were long-term training intervention studies. The acute studies reported uncertain results, with studies showing no effects (n = 4), beneficial (n = 4), or adverse (n = 1) effects of post-exercise heat exposure on performance recovery. The chronic studies suggested that post-exercise heating may improve running performance, at least in hot conditions. However, repeated heat exposures had no effect on cycling performance or VO2max. The overall quality of the evidence was low to moderate. The heterogeneity of study designs, heating protocols, exercise modes, performance outcomes and recovery times precluded meta-analysis. CONCLUSION: Based on the current evidence, it is not possible to draw definitive conclusions about the effects of post-exercise heat exposure on recovery and physical performance development. Additional high-quality studies are needed to determine the optimal heat exposure methods and recovery strategies for different types of training and performance outcomes.",
+      "biblio": {
+        "volume": "11",
+        "issue": "1",
+        "firstPage": "106",
+        "lastPage": "106"
+      },
+      "authors": [
+        {
+          "name": "Essi K. Ahokas",
+          "id": "https://openalex.org/A5069736782",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "University of Jyväskylä"
+          ],
+          "hIndex": 7,
+          "worksCount": 18
+        },
+        {
+          "name": "Bam Hennessy",
+          "id": "https://openalex.org/A5130985206",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Jyväskylä"
+          ],
+          "hIndex": 1,
+          "worksCount": 2
+        },
+        {
+          "name": "Helen G. Hanstock",
+          "id": "https://openalex.org/A5001023094",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Mid Sweden University"
+          ],
+          "hIndex": 12,
+          "worksCount": 51
+        },
+        {
+          "name": "Heikki Kyröläinen",
+          "id": "https://openalex.org/A5000097678",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Jyväskylä"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Johanna Kaarina Ihalainen",
+          "id": "https://openalex.org/A5021878275",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [
+            "Finnish Institute of High Performance Sport KIHU",
+            "University of Jyväskylä"
+          ],
+          "hIndex": 25,
+          "worksCount": 122
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S2736513330",
+        "name": "Sports Medicine - Open",
+        "issnL": "2198-9761",
+        "issns": [
+          "2198-9761",
+          "2199-1170"
+        ],
+        "type": "journal",
+        "isOa": true,
+        "inDoaj": true,
+        "publisher": "Springer Nature",
+        "country": "CH",
+        "hIndex": 101,
+        "twoYrMeanCitedness": 9.9,
+        "worksCount": 1166,
+        "cites": 45059,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Physical Therapy, Sports Therapy and Rehabilitation — Q1",
+          "Orthopedics and Sports Medicine — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "gold",
+        "url": "https://doi.org/10.1186/s40798-025-00910-0",
+        "pdf": "https://sportsmedicine-open.springeropen.com/counter/pdf/10.1186/s40798-025-00910-0"
+      },
+      "primaryUrl": "https://doi.org/10.1186/s40798-025-00910-0",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 9,
+        "publisher": "Springer Science and Business Media LLC"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1113/jp286986",
+      "note": "Fuchs 2024 — passive heat treatment in older adults: capillarization without hypertrophy or strength gain",
+      "openalexId": "https://openalex.org/W4403187857",
+      "title": "Repeated passive heat treatment increases muscle tissue capillarization, but does not affect postprandial muscle protein synthesis rates in healthy older adults",
+      "year": 2024,
+      "date": "2024-10-07",
+      "type": "article",
+      "cites": 23,
+      "isRetracted": false,
+      "abstract": "Prolonged passive heat treatment (PHT) has been suggested to trigger skeletal muscle adaptations that may improve muscle maintenance in older individuals. To assess the effects of PHT on skeletal muscle tissue capillarization, perfusion capacity, protein synthesis rates, hypertrophy and leg strength, 14 older adults (9 males, 5 females; 73 ± 6 years) underwent 8 weeks of PHT (infrared sauna: 3× per week, 45 min at ∼60°C). Before and after PHT we collected muscle biopsies to assess skeletal muscle capillarization and fibre cross-sectional area (CSA). Basal and postprandial muscle tissue perfusion kinetics and protein synthesis rates were assessed using contrast-enhanced ultrasound and primed continuous l-[ring-13C6]phenylalanine infusions, respectively. One-repetition maximum (1RM) leg strength and vastus lateralis muscle CSA were assessed. Type I and type II muscle fibre capillarization strongly increased following PHT (capillary-to-fibre perimeter exchange index: +31 ± 18 and +33 ± 30%, respectively; P < 0.001). No changes were observed in basal (0.24 ± 0.27 vs. 0.18 ± 0.11 AU; P = 0.266) or postprandial (0.20 ± 0.12 vs. 0.18 ± 0.14 AU; P = 0.717) microvascular blood flow following PHT. Basal (0.048 ± 0.014 vs. 0.051 ± 0.019%/h; P = 0.630) and postprandial (0.041 ± 0.012 vs. 0.051 ± 0.024%/h; P = 0.199) muscle protein synthesis rates did not change in response to prolonged PHT. Furthermore, no changes in vastus lateralis muscle CSA (15.3 ± 4.6 vs. 15.2 ± 4.6 cm2; P = 0.768) or 1RM leg strength (46 ± 12 vs. 47 ± 12 kg; P = 0.087) were observed over time. In conclusion, prolonged PHT increases muscle tissue capillarization but this does not improve muscle microvascular blood flow or increase muscle protein synthesis rates in healthy, older adults. Prolonged PHT does not induce skeletal muscle hypertrophy or increase leg strength in healthy, older adults. KEY POINTS: Repeated exposure to heat has been suggested to trigger skeletal muscle adaptive responses. We investigated the effect of 8 weeks of whole-body passive heat treatment (PHT; infrared sauna: 3× per week for 45 min at ∼60°C) on skeletal muscle tissue capillarization, perfusion capacity, basal, and postprandial muscle protein synthesis rates, muscle (fibre) hypertrophy, and leg strength in healthy, older adults. Prolonged PHT increases muscle tissue capillarization, but this does not improve muscle microvascular blood flow or increase muscle protein synthesis rates. Despite increases in muscle tissue capillarization, prolonged PHT does not suffice to induce skeletal muscle hypertrophy or increase leg strength in healthy, older adults.",
+      "biblio": {
+        "volume": "603",
+        "issue": "1",
+        "firstPage": "167",
+        "lastPage": "186"
+      },
+      "authors": [
+        {
+          "name": "Cas J. Fuchs",
+          "id": "https://openalex.org/A5058673779",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "Maastricht University Medical Centre"
+          ],
+          "hIndex": 21,
+          "worksCount": 55
+        },
+        {
+          "name": "Milan W. Betz",
+          "id": "https://openalex.org/A5011374029",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Maastricht University Medical Centre"
+          ],
+          "hIndex": 10,
+          "worksCount": 23
+        },
+        {
+          "name": "Heather L. Petrick",
+          "id": "https://openalex.org/A5052362280",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Maastricht University Medical Centre"
+          ],
+          "hIndex": 18,
+          "worksCount": 49
+        },
+        {
+          "name": "Jil Weber",
+          "id": "https://openalex.org/A5086869741",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Maastricht University Medical Centre"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Joan M. Senden",
+          "id": "https://openalex.org/A5090713667",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Maastricht University Medical Centre"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Floris K. Hendriks",
+          "id": "https://openalex.org/A5048607826",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Maastricht University Medical Centre"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Julia L.M. Bels",
+          "id": "https://openalex.org/A5034638705",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Maastricht University Medical Centre"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Luc J. C. van Loon",
+          "id": "https://openalex.org/A5080778810",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Maastricht University Medical Centre"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Tim Snijders",
+          "id": "https://openalex.org/A5091283145",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "Maastricht University Medical Centre"
+          ],
+          "hIndex": 49,
+          "worksCount": 132
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S2090548",
+        "name": "The Journal of Physiology",
+        "issnL": "0022-3751",
+        "issns": [
+          "0022-3751",
+          "1469-7793"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Wiley",
+        "country": "GB",
+        "hIndex": 525,
+        "twoYrMeanCitedness": 4.05,
+        "worksCount": 43879,
+        "cites": 2959648,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Sports Science — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "hybrid",
+        "url": "https://doi.org/10.1113/jp286986",
+        "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1113/JP286986"
+      },
+      "primaryUrl": "https://doi.org/10.1113/jp286986",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 20,
+        "publisher": "Wiley"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    }
+  ]
+}

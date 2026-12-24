@@ -1,0 +1,103 @@
+### 10.1136/bmj.k1651
+year=2018 cites=952 type=article venue=BMJ | Associations of grip strength with cardiovascular, respiratory, and cancer outcomes and all cause mortality: prospective cohort study of half a million UK Biobank participants
+ABSTRACT: —
+
+### 10.1016/s2468-2667(21)00302-9
+year=2022 cites=762 type=review venue=The Lancet Public Health | Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts
+ABSTRACT: —
+
+### 10.1001/jama.2020.1382
+year=2020 cites=747 type=article venue=JAMA | Association of Daily Step Count and Step Intensity With Mortality Among US Adults
+ABSTRACT: —
+
+### 10.1093/ije/dyr112
+year=2011 cites=1007 type=review venue=International Journal of Epidemiology | Domains of physical activity and all-cause mortality: systematic review and dose–response meta-analysis of cohort studies
+ABSTRACT: —
+
+### 10.1249/mss.0000000000001939
+year=2019 cites=816 type=review venue=Medicine & Science in Sports & Exercise | Physical Activity, All-Cause and Cardiovascular Mortality, and Cardiovascular Disease
+ABSTRACT: —
+
+### 10.1002/14651858.cd004366.pub7
+year=2013 cites=1792 type=review venue=Cochrane Database of Systematic Reviews | Exercise for depression
+ABSTRACT: —
+
+### 10.1161/cir.0000000000000440
+year=2016 cites=899 type=review venue=Circulation | Sedentary Behavior and Cardiovascular Morbidity and Mortality: A Science Advisory From the American Heart Association
+ABSTRACT: —
+
+### 10.7326/m17-0212
+year=2017 cites=807 type=article venue=Annals of Internal Medicine | Patterns of Sedentary Behavior and Mortality in U.S. Middle-Aged and Older Adults: A National Cohort Study
+ABSTRACT: —
+
+### 10.1176/appi.ajp.2017.16111223
+year=2017 cites=666 type=article venue=American Journal of Psychiatry | Exercise and the Prevention of Depression: Results of the HUNT Cohort Study
+ABSTRACT: —
+
+### 10.3390/ijerph19020874
+year=2022 cites=583 type=review venue=International Journal of Environmental Research and Public Health | A Review on Aging, Sarcopenia, Falls, and Resistance Training in Community-Dwelling Older Adults
+ABSTRACT: —
+
+### 10.1177/2047487319850718
+year=2019 cites=263 type=review venue=European Journal of Preventive Cardiology | The association of resistance training with mortality: A systematic review and meta-analysis
+ABSTRACT: —
+
+### 10.1016/j.amepre.2022.03.020
+year=2022 cites=146 type=review venue=American Journal of Preventive Medicine | Resistance Training and Mortality Risk: A Systematic Review and Meta-Analysis
+ABSTRACT: —
+
+### 10.1139/apnm-2020-0245
+year=2020 cites=134 type=review venue=Applied Physiology, Nutrition, and Metabolism | Resistance training and health in adults: an overview of systematic reviews
+ABSTRACT: —
+
+### 10.1136/bjsports-2021-104876
+year=2022 cites=151 type=review venue=British Journal of Sports Medicine | Cardiorespiratory fitness and mortality from all causes, cardiovascular disease and cancer: dose–response meta-analysis of cohort studies
+ABSTRACT: —
+
+### 10.1016/j.mayocp.2022.02.029
+year=2022 cites=245 type=review venue=Mayo Clinic Proceedings | Objectively Assessed Cardiorespiratory Fitness and All-Cause Mortality Risk: An Updated Meta-analysis of 37 Cohort Studies Involving 2,258,029 Participants
+ABSTRACT: —
+
+### 10.1136/bjsports-2021-104046
+year=2021 cites=367 type=article venue=British Journal of Sports Medicine | Sleep and physical activity in relation to all-cause, cardiovascular disease and cancer mortality risk
+ABSTRACT: —
+
+### 10.1093/eurjpc/zwad229
+year=2023 cites=511 type=review venue=European Journal of Preventive Cardiology | The association between daily step count and all-cause and cardiovascular mortality: a meta-analysis
+ABSTRACT: —
+
+### 10.1016/s2468-2667(25)00164-1
+year=2025 cites=223 type=review venue=The Lancet Public Health | Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis
+ABSTRACT: —
+
+### 10.1249/mss.0000000000001448
+year=2017 cites=452 type=article venue=Medicine & Science in Sports & Exercise | Associations of Muscle Mass and Strength with All-Cause Mortality among US Older Adults
+ABSTRACT: —
+
+### 10.1136/bmj.m2031
+year=2020 cites=470 type=article venue=BMJ | Recommended physical activity and all cause and cause specific mortality in US adults: prospective cohort study
+ABSTRACT: —
+
+### 10.1161/circulationaha.121.058162
+year=2022 cites=331 type=article venue=Circulation | Long-Term Leisure-Time Physical Activity Intensity and All-Cause and Cause-Specific Mortality: A Prospective Cohort of US Adults
+ABSTRACT: —
+
+### 10.1016/j.jacc.2023.12.019
+year=2024 cites=322 type=article venue=Journal of the American College of Cardiology | Sex Differences in Association of Physical Activity With All-Cause and Cardiovascular Mortality
+ABSTRACT: —
+
+### 10.1186/s12916-024-03599-2
+year=2024 cites=36 type=article venue=BMC Medicine | Replacement of sedentary behavior with various physical activities and the risk of all-cause and cause-specific mortality
+ABSTRACT: —
+
+### 10.1007/s40520-018-0998-6
+year=2018 cites=135 type=review venue=Aging Clinical and Experimental Research | The effect of resistance training on cognitive function in the older adults: a systematic review of randomized clinical trials
+ABSTRACT: —
+
+### 10.1016/j.jad.2016.03.063
+year=2016 cites=1075 type=review venue=Journal of Affective Disorders | Exercise as a treatment for depression: A meta-analysis
+ABSTRACT: —
+
+### 10.1016/j.jamda.2015.11.003
+year=2015 cites=147 type=article venue=Journal of the American Medical Directors Association | Associations of Walking Speed, Grip Strength, and Standing Balance With Total and Cause-Specific Mortality in a General Population of Japanese Elders
+ABSTRACT: —

@@ -1,0 +1,19 @@
+{
+  "00029955": { "name": "JAMA", "quartile": "Q1", "year": 2025, "cats": ["Medicine (miscellaneous) — Q1"] },
+  "25743805": { "name": "JAMA Network Open", "quartile": "Q1", "year": 2025, "cats": ["Medicine (miscellaneous) — Q1"] },
+  "03063674": { "name": "British Journal of Sports Medicine", "quartile": "Q1", "year": 2025, "sjr": 4.847, "cats": ["Orthopedics and Sports Medicine — Q1"] },
+  "01617567": { "name": "Journal of Applied Physiology", "quartile": "Q1", "year": 2025, "sjr": 1.106, "cats": ["Medicine (miscellaneous) — Q1", "Physiology — Q2", "Physiology (medical) — Q2", "Sports Science — Q2"] },
+  "01959131": { "name": "Medicine & Science in Sports & Exercise", "quartile": "Q1", "year": 2025, "sjr": 1.481, "cats": ["Physical Therapy, Sports Therapy and Rehabilitation — Q1"] },
+  "01121642": { "name": "Sports Medicine", "quartile": "Q1", "year": 2025, "sjr": 4.065, "cats": ["Orthopedics and Sports Medicine — Q1"] },
+  "14402440": { "name": "Journal of Science and Medicine in Sport", "quartile": "Q1", "year": 2025, "sjr": 1.52, "cats": ["Orthopedics and Sports Medicine — Q1", "Physical Therapy, Sports Therapy and Rehabilitation — Q1", "Sports Science — Q1"] },
+  "14396319": { "name": "European Journal of Applied Physiology", "quartile": "Q1", "year": 2025, "sjr": 0.985, "cats": ["Medicine (miscellaneous) — Q1", "Orthopedics and Sports Medicine — Q1", "Physiology (medical) — Q2", "Public Health, Environmental and Occupational Health — Q1", "Sports Science — Q2"] },
+  "01724622": { "name": "International Journal of Sports Medicine", "quartile": "Q1", "year": 2025, "sjr": 0.773, "cats": ["Orthopedics and Sports Medicine — Q2", "Physical Therapy, Sports Therapy and Rehabilitation — Q1", "Sports Science — Q2"] },
+  "02640414": { "name": "Journal of Sports Sciences", "quartile": "Q1", "year": 2025, "sjr": 1.018, "cats": ["Physical Therapy, Sports Therapy and Rehabilitation — Q1"] },
+  "15550265": { "name": "International Journal of Sports Physiology and Performance", "quartile": "Q1", "year": 2025, "sjr": 1.833, "cats": ["Physical Therapy, Sports Therapy and Rehabilitation — Q1", "Sports Science — Q1"] },
+  "00315125": { "name": "Perceptual and Motor Skills", "quartile": "Q2", "year": 2025, "cats": ["Experimental and Cognitive Psychology — Q2", "Sensory Systems — Q2"] },
+  "19326203": { "name": "PLoS ONE", "quartile": "Q1", "year": 2025, "cats": ["Multidisciplinary — Q1"] },
+  "09580670": { "name": "Experimental Physiology", "quartile": "Q2", "year": 2025, "sjr": 0.946, "cats": ["Nutrition and Dietetics — Q2", "Physiology — Q2", "Physiology (medical) — Q2"] },
+  "00097322": { "name": "Circulation", "quartile": "Q1", "year": 2025, "cats": ["Cardiology and Cardiovascular Medicine — Q1", "Physiology (medical) — Q1"] },
+  "00223751": { "name": "The Journal of Physiology", "quartile": "Q1", "year": 2025, "sjr": 1.476, "cats": ["Sports Science — Q1"] },
+  "26249367": { "name": "Frontiers in Sports and Active Living", "quartile": "Q1", "year": 2025, "sjr": 0.825, "cats": ["Anthropology — Q1", "Orthopedics and Sports Medicine — Q2", "Physical Therapy, Sports Therapy and Rehabilitation — Q1", "Physiology — Q2", "Public Health, Environmental and Occupational Health — Q2", "Tourism, Leisure and Hospitality Management — Q2"] }
+}

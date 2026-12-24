@@ -1,0 +1,22 @@
+# Источники лэндинга «Стать сильнее» (sila)
+# Формат: DOI | заметка
+10.1249/mss.0000000000003897 | ACSM 2026 — overview of reviews, strength prescription
+10.1007/s40279-025-02344-w | 2025 meta-regressions: weekly volume & frequency dose-response
+10.1136/bjsports-2023-106807 | 2023 Bayesian network meta-analysis: resistance training prescription
+10.1113/jp277250 | 2019 J Physiol — motor unit recruitment & rate coding after 4 weeks
+10.1136/bjsm.2008.051417 | Roig? eccentric vs concentric meta-analysis
+10.1007/s40279-021-01488-9 | 2021 review: monitoring and adjusting intensity
+10.1016/j.jshs.2021.01.007 | 2021 meta-analysis: failure vs non-failure
+10.1007/s40279-015-0451-3 | 2015 meta-analysis: failure and strength
+10.1111/sms.12536 | 2015 meta-analysis: moderate vs heavy loads in older adults
+10.1080/17461391.2018.1450898 | 2018 equated volume load, different intensities
+10.3389/fphys.2022.926972 | 2022 network meta-analysis: traditional vs velocity-based
+10.1055/a-1790-8546 | 2022 meta-analysis: velocity vs percentage-based
+10.1080/02640414.2020.1822595 | 2020 meta-regression: frequency in adults 60+
+10.1007/s40279-019-01247-x | 2019 meta-analysis: resistance training in women
+10.1186/s40798-020-00260-z | 2020 systematic review: 1RM test-retest reliability
+10.1113/jp270570 | 2015 J Physiol: cold water immersion blunts strength adaptations
+10.1007/s40279-018-0862-z | 2018 review: importance of muscular strength — training considerations
+10.1519/jsc.0000000000002414 | 2018: training volume, not frequency, indicative of max strength
+10.1007/s40279-021-01460-7 | 2021 review: frequency variations in well-trained
+10.1007/s40279-020-01258-z | 2020 meta-analysis: sites of neural adaptations

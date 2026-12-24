@@ -1,0 +1,236 @@
+# sila — total 233, all 233
+format: year | cites | type | venue | doi | title
+
+2018 | 1452 | review | Sports Medicine | 10.1007/s40279-018-0862-z | The Importance of Muscular Strength: Training Considerations
+2010 | 1078 | article | International Journal of Sports Medicine | 10.1055/s-0030-1248333 | Movement Velocity as a Measure of Loading Intensity in Resistance Training
+2008 | 821 | review | British Journal of Sports Medicine | 10.1136/bjsm.2008.051417 | The effects of eccentric versus concentric resistance training on muscle strength and mass in healthy adults: a systematic review with meta-analysis
+2010 | 641 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0b013e3181d2013a | Adaptations in Athletic Performance after Ballistic Power versus Strength Training
+2020 | 628 | review | Sports Medicine - Open | 10.1186/s40798-020-00260-z | Test–Retest Reliability of the One-Repetition Maximum (1RM) Strength Assessment: a Systematic Review
+2019 | 578 | article | The Journal of Physiology | 10.1113/jp277250 | The increase in muscle force after 4 weeks of strength training is mediated by adaptations in motor unit recruitment and rate coding
+2018 | 527 | review | Sports Medicine | 10.1007/s40279-018-0872-x | Effect of Resistance Training Frequency on Gains in Muscular Strength: A Systematic Review and Meta-Analysis
+2011 | 345 | article | Critical Care | 10.1186/cc10081 | Inspiratory muscle strength training improves weaning outcome in failure to wean patients: a randomized trial
+2009 | 339 | article | European Journal of Applied Physiology | 10.1007/s00421-009-1204-5 | The effects of low-intensity resistance training with vascular restriction on leg muscle strength in older men
+2009 | 339 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e3181a4e7f0 | Lower Limb Maximal Dynamic Strength and Agility Determinants in Elite Basketball Players
+2010 | 334 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0b013e3181cf818d | Influence of Strength on Magnitude and Mechanisms of Adaptation to Power Training
+2015 | 323 | article | The Journal of Physiology | 10.1113/jp270570 | Post‐exercise cold water immersion attenuates acute anabolic signalling and long‐term adaptations in muscle to strength training
+2021 | 313 | review | Journal of Sport and Health Science | 10.1016/j.jshs.2021.01.007 | Effects of resistance training performed to repetition failure or non-failure on muscular strength and hypertrophy: A systematic review and meta-analy
+2017 | 309 | review | Sports Medicine | 10.1007/s40279-017-0835-7 | Effects of Strength Training on the Physiological Determinants of Middle- and Long-Distance Running Performance: A Systematic Review
+2015 | 303 | article | Scandinavian Journal of Medicine and Science in Sports | 10.1111/sms.12536 | Effects of resistance training with moderate vs heavy loads on muscle mass and strength in the elderly: A meta‐analysis
+2010 | 295 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e3181aa36a2 | Effect of Preseason Concurrent Muscular Strength and High-Intensity Interval Training in Professional Soccer Players
+2009 | 268 | article | European Journal of Applied Physiology | 10.1007/s00421-009-1292-2 | Effects of strength training with eccentric overload on muscle adaptation in male athletes
+2017 | 267 | article | Frontiers in Physiology | 10.3389/fphys.2017.00331 | Greater Neural Adaptations following High- vs. Low-Load Resistance Training
+2009 | 256 | article | European Journal of Applied Physiology | 10.1007/s00421-008-0980-7 | Effects of eccentric strength training on biceps femoris muscle architecture and knee joint range of movement
+2018 | 254 | article | Sports Medicine | 10.1007/s40279-018-0907-3 | Change of Direction Speed: Toward a Strength Training Approach with Accentuated Eccentric Muscle Actions
+2018 | 251 | article | European Journal of Sport Science | 10.1080/17461391.2018.1450898 | Effects of different intensities of resistance training with equated volume load on muscle strength and hypertrophy
+2021 | 242 | review | Sports Medicine | 10.1007/s40279-021-01488-9 | Training for Muscular Strength: Methods for Monitoring and Adjusting Training Intensity
+2012 | 242 | article | PLoS ONE | 10.1371/journal.pone.0052843 | Effects of Blood Flow Restricted Low-Intensity Concentric or Eccentric Training on Muscle Size and Strength
+2010 | 236 | article | Medicine & Science in Sports & Exercise | 10.1249/mss.0b013e3181c67eec | Concurrent Endurance and Strength Training Not to Failure Optimizes Performance Gains
+2008 | 234 | article | International Journal of Sports Medicine | 10.1055/s-2007-989405 | Effects of Strength Training and Vascular Occlusion
+2015 | 229 | review | Sports Medicine | 10.1007/s40279-015-0451-3 | Effect of Training Leading to Repetition Failure on Muscular Strength: A Systematic Review and Meta-Analysis
+2008 | 227 | review | Scandinavian Journal of Medicine and Science in Sports | 10.1111/j.1600-0838.2008.00788.x | Ischemic strength training: a low‐load alternative to heavy resistance exercise?
+2011 | 222 | review | Acta Physiologica | 10.1111/j.1748-1716.2011.02271.x | Neural adaptations to strength training: Moving beyond transcranial magnetic stimulation and reflex studies
+2011 | 212 | review | European Journal of Applied Physiology | 10.1007/s00421-011-2012-2 | Neural adaptations to electrical stimulation strength training
+2013 | 206 | article | European Journal of Applied Physiology | 10.1007/s00421-013-2781-x | Maximal and explosive strength training elicit distinct neuromuscular adaptations, specific to the training stimulus
+2009 | 204 | article | European Journal of Applied Physiology | 10.1007/s00421-009-1307-z | Effect of heavy strength training on thigh muscle cross-sectional area, performance determinants, and performance in well-trained cyclists
+2010 | 197 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e3181d67c4b | Influence of Previous Experience on Resistance Training on Reliability of One-Repetition Maximum Test
+2009 | 193 | article | Muscle & Nerve | 10.1002/mus.21297 | Behavior of fascicles and the myotendinous junction of human medial gastrocnemius following eccentric strength training
+2016 | 183 | article | Frontiers in Physiology | 10.3389/fphys.2016.00149 | Greater Strength Gains after Training with Accentuated Eccentric than Traditional Isoinertial Loads in Already Strength-Trained Men
+2010 | 179 | review | Experimental Gerontology | 10.1016/j.exger.2010.03.008 | Preservation of eccentric strength in older adults: Evidence, mechanisms and implications for training and rehabilitation
+2012 | 171 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e3182717318 | Familiarization and Reliability of One Repetition Maximum Strength Testing in Older Women
+2020 | 169 | review | Sports Medicine | 10.1007/s40279-020-01258-z | Determining the Sites of Neural Adaptations to Resistance Training: A Systematic Review and Meta-analysis
+2015 | 169 | article | Neuroscience | 10.1016/j.neuroscience.2015.05.057 | Increased cross-education of muscle strength and reduced corticospinal inhibition following eccentric strength training
+2016 | 164 | article | Journal of Applied Physiology | 10.1152/japplphysiol.00091.2016 | Training-specific functional, neural, and hypertrophic adaptations to explosive- vs. sustained-contraction strength training
+2012 | 163 | article | Experimental Physiology | 10.1111/j.1469-445x.2012.01065.x | Short-term training for explosive strength causes neural and mechanical adaptations
+2009 | 160 | article | European Journal of Applied Physiology | 10.1007/s00421-009-1190-7 | Neural adaptations underlying cross-education after unilateral strength training
+2011 | 158 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e31823b06ff | Associations of Maximal Strength and Muscular Endurance Test Scores with Cardiorespiratory Fitness and Body Composition
+2017 | 157 | review | European Journal of Applied Physiology | 10.1007/s00421-017-3688-8 | Acute and chronic neuromuscular adaptations to local vibration training
+2017 | 156 | article | European Journal of Applied Physiology | 10.1007/s00421-017-3560-x | Changes in agonist neural drive, hypertrophy and pre-training strength all contribute to the individual strength gains after resistance training
+2014 | 147 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000000366 | A Comparison of Traditional and Block Periodized Strength Training Programs in Trained Athletes
+2016 | 145 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000001605 | Isometric Midthigh Pull Reliability and Relationship to Deadlift One Repetition Maximum
+2017 | 144 | article | Muscle & Nerve | 10.1002/mus.25537 | Heavier and lighter load resistance training to momentary failure produce similar increases in strength with differing degrees of discomfort
+2010 | 143 | article | European Journal of Applied Physiology | 10.1007/s00421-010-1519-2 | Enhanced neural drive after maximal strength training in multiple sclerosis patients
+2014 | 141 | article | Scandinavian Journal of Medicine and Science in Sports | 10.1111/sms.12186 | Muscle conduction velocity, strength, neural activity, and morphological changes after eccentric and concentric training
+2018 | 138 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000002414 | Training Volume, Not Frequency, Indicative of Maximal Strength Adaptations to Resistance Training
+2019 | 137 | article | Journal of Sports Sciences | 10.1080/02640414.2019.1626071 | Reliability and validity of different methods of estimating the one-repetition maximum during the free-weight prone bench pull exercise
+2017 | 134 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000001787 | Effect of Resistance Training to Muscle Failure vs. Volitional Interruption at High- and Low-Intensities on Muscle Mass and Strength
+2017 | 132 | article | Scandinavian Journal of Medicine and Science in Sports | 10.1111/sms.12877 | Changes in muscle architecture of biceps femoris induced by eccentric strength training with nordic hamstring exercise
+2016 | 130 | article | AGE | 10.1007/s11357-016-9921-2 | Effects of age and sex on neuromuscular-mechanical determinants of muscle strength
+2017 | 129 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000002369 | Validity and Reliability of the Load-Velocity Relationship to Predict the One-Repetition Maximum in Deadlift
+2021 | 127 | review | International Journal of Environmental Research and Public Health | 10.3390/ijerph18105257 | Effects of Velocity-Based Training on Strength and Power in Elite Athletes—A Systematic Review
+2012 | 117 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e318220db2c | Reliability of the One-Repetition-Maximum Power Clean Test in Adolescent Athletes
+2021 | 116 | review | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000003936 | Effects of Resistance Training Performed to Failure or Not to Failure on Muscle Strength, Hypertrophy, and Power Output: A Systematic Review With Meta
+2020 | 114 | article | International Journal of Sports Physiology and Performance | 10.1123/ijspp.2019-0999 | Superior Changes in Jump, Sprint, and Change-of-Direction Performance but Not Maximal Strength Following 6 Weeks of Velocity-Based Training Compared W
+2011 | 114 | article | Nutrition | 10.1016/j.nut.2010.12.012 | Handgrip strength and its dialysis determinants in hemodialysis patients
+2024 | 113 | review | Sports Medicine | 10.1007/s40279-024-02069-2 | Exploring the Dose–Response Relationship Between Estimated Resistance Training Proximity to Failure, Strength Gain, and Muscle Hypertrophy: A Series o
+2015 | 112 | article | Water Resources Research | 10.1002/2015wr017820 | One hundred years of return period: Strengths and limitations
+2012 | 107 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e318278f0db | Effects of Different Resistance Training Frequencies on the Muscle Strength and Functional Performance of Active Women Older Than 60 Years
+2016 | 105 | article | PLoS ONE | 10.1371/journal.pone.0150799 | Effects of Heavy Strength Training on Running Performance and Determinants of Running Performance in Female Endurance Athletes
+2015 | 105 | article | Journal of science and medicine in sport | 10.1016/j.jsams.2015.01.011 | Plyometric training improves voluntary activation and strength during isometric, concentric and eccentric contractions
+2011 | 105 | article | Journal of Applied Physiology | 10.1152/japplphysiol.00064.2011 | Early neural responses to strength training
+2011 | 100 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e318239c38e | Muscle Activation Strategies During Strength Training With Heavy Loading vs. Repetitions to Failure
+2015 | 99 | article | AGE | 10.1007/s11357-015-9841-6 | Effect of resistance training with different frequencies and detraining on muscular strength and oxidative stress biomarkers in older women
+2011 | 98 | article | Gerontology | 10.1159/000323267 | Different Molecular and Structural Adaptations with Eccentric and Conventional Strength Training in Elderly Men and Women
+2017 | 97 | article | International Journal of Sports Physiology and Performance | 10.1123/ijspp.2017-0302 | Prediction of the Maximum Number of Repetitions and Repetitions in Reserve From Barbell Velocity
+2015 | 96 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000001310 | Influence of Age, Maturity, and Body Size on the Spatiotemporal Determinants of Maximal Sprint Speed in Boys
+2020 | 95 | review | Journal of Athletic Training | 10.4085/1062-6050-194-19 | The Effects of Eccentric Training on Biceps Femoris Architecture and Strength: A Systematic Review With Meta-Analysis
+2017 | 95 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000001901 | Efficacy of the Repetitions in Reserve-Based Rating of Perceived Exertion for the Bench Press in Experienced and Novice Benchers
+2010 | 93 | article | Developmental Medicine & Child Neurology | 10.1111/j.1469-8749.2009.03409.x | Neuromuscular adaptations to eccentric strength training in children and adolescents with cerebral palsy
+2014 | 91 | article | International Journal of Sports Medicine | 10.1055/s-0034-1385883 | Neuromuscular Adaptations to Different Modes of Combined Strength and Endurance Training
+2018 | 89 | article | Journal of Functional Morphology and Kinesiology | 10.3390/jfmk3040055 | The Role of Velocity Based Training in the Strength Periodization for Modern Athletes
+2015 | 87 | article | Journal of Biomedical Informatics | 10.1016/j.jbi.2015.09.020 | Recognizing the intensity of strength training exercises with wearable sensors
+2017 | 86 | article | European Journal of Translational Myology | 10.4081/ejtm.2017.6339 | Strength training with repetitions to failure does not provide additional strength and muscle hypertrophy gains in young women
+2015 | 86 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000000954 | Influence of Load Intensity on Postexercise Hypotension and Heart Rate Variability after a Strength Training Session
+2015 | 86 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000001250 | Effects of Menstrual Phase–Dependent Resistance Training Frequency on Muscular Hypertrophy and Strength
+2025 | 82 | review | Scientific Reports | 10.1038/s41598-025-03070-z | Effects of strength training on neuromuscular adaptations in the development of maximal strength: a systematic review and meta-analysis
+2018 | 82 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000002864 | Individual Muscle Hypertrophy and Strength Responses to High vs. Low Resistance Training Frequencies
+2017 | 82 | article | European Journal of Sport Science | 10.1080/17461391.2017.1415377 | Neural mechanisms of strength increase after one‐week motor imagery training
+2009 | 81 | article | European Journal of Applied Physiology | 10.1007/s00421-009-1096-4 | Functional maximal strength training induces neural transfer to single-joint tasks
+2021 | 80 | review | Sports Medicine | 10.1007/s40279-021-01460-7 | Effects of Variations in Resistance Training Frequency on Strength Development in Well-Trained Populations and Implications for In-Season Athlete Trai
+2020 | 78 | article | Biology of Sport | 10.5114/biolsport.2020.96317 | Effect of resistance training to muscle failure vs non-failure on strength, hypertrophy and muscle architecture in trained individuals
+2020 | 76 | article | Journal of Human Kinetics | 10.2478/hukin-2020-0011 | Methods for Regulating and Monitoring Resistance Training
+2018 | 76 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000002559 | High-Frequency Resistance Training Is Not More Effective Than Low-Frequency Resistance Training in Increasing Muscle Mass and Strength in Well-Trained
+2017 | 76 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000002278 | Effects of Low-Load, Higher-Repetition vs. High-Load, Lower-Repetition Resistance Training Not Performed to Failure on Muscle Strength, Mass, and Echo
+2020 | 75 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000003530 | Autoregulation in Resistance Training: A Comparison of Subjective Versus Objective Methods
+2015 | 75 | article | AGE | 10.1007/s11357-015-9838-1 | Effects of eccentric-focused and conventional resistance training on strength and functional capacity of older adults
+2011 | 75 | article | Scandinavian Journal of Medicine and Science in Sports | 10.1111/j.1600-0838.2011.01317.x | Effects of eccentric training on hand strength in subjects with lateral epicondylalgia: a randomized‐controlled trial
+2021 | 74 | review | PLoS ONE | 10.1371/journal.pone.0259790 | Effects of velocity based training vs. traditional 1RM percentage-based training on improving strength, jump, linear sprint and change of direction sp
+2018 | 73 | review | European Journal of Applied Physiology | 10.1007/s00421-018-3937-5 | Determining the potential sites of neural adaptation to cross-education: implications for the cross-education of muscle strength
+2018 | 71 | article | Journal of Neurophysiology | 10.1152/jn.00609.2018 | Maximal strength training: the impact of eccentric overload
+2023 | 70 | review | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000004543 | Long-Term Neurophysiological Adaptations to Strength Training: A Systematic Review With Cross-Sectional Studies
+2020 | 69 | article | International Journal of Environmental Research and Public Health | 10.3390/ijerph17041163 | Comparison of the Effect of Different Resistance Training Frequencies on Phase Angle and Handgrip Strength in Obese Women: A Randomized Controlled Tri
+2010 | 69 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e3181c69ef6 | A Comparison of Traditional and Weekly Undulating Periodized Strength Training Programs With Total Volume and Intensity Equated
+2019 | 68 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000003086 | Comparison of the Effects of Eccentric, Concentric, and Eccentric-Concentric Isotonic Resistance Training at Two Velocities on Strength and Muscle Hyp
+2009 | 65 | article | Scandinavian Journal of Medicine and Science in Sports | 10.1111/j.1600-0838.2008.00845.x | Biomechanical determinants of maximal stair climbing capacity in healthy elderly women
+2022 | 64 | review | Frontiers in Physiology | 10.3389/fphys.2022.926972 | The effectiveness of traditional vs. velocity-based strength training on explosive and maximal strength performance: A network meta-analysis
+2025 | 64 | review | Sports Medicine | 10.1007/s40279-025-02344-w | The Resistance Training Dose Response: Meta-Regressions Exploring the Effects of Weekly Volume and Frequency on Muscle Hypertrophy and Strength Gains
+2023 | 64 | article | British Journal of Sports Medicine | 10.1136/bjsports-2022-106069 | Investigating the autoregulation of applied blood flow restriction training pressures in healthy, physically active adults: an intervention study eval
+2017 | 64 | article | Sports | 10.3390/sports5030070 | Comparison of Different Minimal Velocity Thresholds to Establish Deadlift One Repetition Maximum
+2014 | 64 | article | Scandinavian Journal of Medicine and Science in Sports | 10.1111/sms.12292 | Task‐specific neural adaptations to isoinertial resistance training
+2018 | 62 | article | Sports | 10.3390/sports6040163 | Similar Strength and Power Adaptations between Two Different Velocity-Based Training Regimens in Collegiate Female Volleyball Players
+2014 | 62 | article | Journal of Diabetes and its Complications | 10.1016/j.jdiacomp.2014.11.002 | Linear and undulating periodized strength plus aerobic training promote similar benefits and lead to improvement of insulin resistance on obese adoles
+2020 | 61 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000003609 | Velocity Performance Feedback During the Free-Weight Bench Press Testing Procedure: An Effective Strategy to Increase the Reliability and One Repetiti
+2021 | 60 | article | International Journal of Sports Physiology and Performance | 10.1123/ijspp.2020-0451 | Improved Strength and Recovery After Velocity-Based Training: A Randomized Controlled Trial
+2013 | 59 | article | Nutrition Metabolism and Cardiovascular Diseases | 10.1016/j.numecd.2013.04.010 | Correlates of muscle strength in diabetes: The study on the assessment of determinants of muscle and bone strength abnormalities in diabetes (SAMBA)
+2020 | 57 | article | International Journal of Sports Medicine | 10.1055/a-1073-7809 | Influence of a Field Hamstring Eccentric Training on Muscle Strength and Flexibility
+2014 | 55 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000000456 | Multiarticular Isokinetic High-Load Eccentric Training Induces Large Increases in Eccentric and Concentric Strength and Jumping Performance
+2021 | 54 | article | Journal of Applied Physiology | 10.1152/japplphysiol.00218.2021 | Lack of increased rate of force development after strength training is explained by specific neural, not muscular, motor unit adaptations
+2022 | 53 | article | Sports | 10.3390/sports10010007 | Changes in Body Composition and Strength after 12 Weeks of High-Intensity Functional Training with Two Different Loads in Physically Active Men and Wo
+2019 | 50 | article | International Journal of Sports Medicine | 10.1055/a-0977-5478 | Eccentric-concentric Ratio: A Key Factor for Defining Strength Training in Soccer
+2020 | 49 | article | Apunts Sports Medicine | 10.1016/j.apunsm.2020.03.002 | Effects of strength training based on velocity versus traditional training on muscle mass, neuromuscular activation, and indicators of maximal power a
+2019 | 49 | article | Frontiers in Physiology | 10.3389/fphys.2019.00839 | Complexity: A Novel Load Progression Strategy in Strength Training
+2015 | 49 | article | Ergonomics | 10.1080/00140139.2015.1075605 | Determinants and magnitudes of manual force strengths and joint moments during two-handed standing maximal horizontal pushing and pulling
+2020 | 48 | article | PLoS ONE | 10.1371/journal.pone.0235377 | Low-intensity blood flow restriction calf muscle training leads to similar functional and structural adaptations than conventional low-load strength t
+2014 | 48 | article | Muscle & Nerve | 10.1002/mus.24271 | Load‐controlled moderate and high‐intensity resistance training programs provoke similar strength gains in young women
+2019 | 47 | article | Journal of Applied Physiology | 10.1152/japplphysiol.00139.2019 | The relative strength of common synaptic input to motor neurons is not a determinant of the maximal rate of force development in humans
+2018 | 47 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000002482 | Different Patterns in Muscular Strength and Hypertrophy Adaptations in Untrained Individuals Undergoing Nonperiodized and Periodized Strength Regimens
+2022 | 46 | review | Frontiers in Physiology | 10.3389/fphys.2022.873370 | The Effects of Eccentric Strength Training on Flexibility and Strength in Healthy Samples and Laboratory Settings: A Systematic Review
+2022 | 46 | article | Journal of Physical Education and Sport | 10.7752/jpes.2022.07203 | Grip strength performance as a determinant of body composition, muscular strength and cardiovascular endurance
+2014 | 44 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000000528 | Effects of Eccentric Strength Training on Different Maximal Strength and Speed-Strength Parameters of the Lower Extremity
+2011 | 44 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e31820f505f | Short-Term Effects of Resistance Training Frequency on Body Composition and Strength in Middle-Aged Women
+2011 | 44 | review | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e318212de69 | What Has Transcranial Magnetic Stimulation Taught Us About Neural Adaptations To Strength Training? A Brief Review
+2016 | 43 | article | Strength and conditioning journal | 10.1519/ssc.0000000000000262 | Eccentric Strength Training: A Review of the Available Technology
+2020 | 42 | review | Journal of Sports Sciences | 10.1080/02640414.2020.1822595 | A meta-regression of the effects of resistance training frequency on muscular strength and hypertrophy in adults over 60 years of age
+2014 | 41 | article | Respiratory Physiology & Neurobiology | 10.1016/j.resp.2014.02.014 | Determinants of inspiratory muscle strength in healthy humans
+2020 | 40 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000003934 | Effects of Four Different Velocity-Based Training Programming Models on Strength Gains and Physical Performance
+2019 | 40 | article | Bone | 10.1016/j.bone.2019.115192 | Regional changes in indices of bone strength of upper and lower limbs in response to high-intensity impact loading or high-intensity resistance traini
+2014 | 40 | article | Isokinetics and Exercise Science | 10.3233/ies-140534 | Reliability of one-repetition maximum test in untrained young adult men and women
+2025 | 39 | article | Sports | 10.3390/sports13090298 | Computational Analysis of Neuromuscular Adaptations to Strength and Plyometric Training: An Integrated Modeling Study
+2019 | 38 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000003130 | Effects of Different Weekly Sets-Equated Resistance Training Frequencies on Muscular Strength, Muscle Mass, and Body Fat in Older Women
+2018 | 37 | article | PeerJ | 10.7717/peerj.5020 | Effects of equal-volume resistance training with different training frequencies in muscle size and strength in trained men
+2022 | 36 | article | International Journal of Sports Science & Coaching | 10.1177/17479541221099641 | “Is it a slow day or a go day?”: The perceptions and applications of velocity-based training within elite strength and conditioning
+2008 | 36 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e31816a861f | Running-Specific, Periodized Strength Training Attenuates Loss of Stride Length During Intense Endurance Running
+2022 | 35 | article | PeerJ | 10.7717/peerj.13013 | Reliability and validity of the multi-point method and the 2-point method’s variations of estimating the one-repetition maximum for deadlift and back 
+2012 | 33 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e3182752d4a | Effect of Training Status on Reliability of One Repetition Maximum Testing in Women
+2019 | 32 | article | International journal of exercise science | 10.70252/qsom3270 | Similar Effects of 24 Weeks of Resistance Training Performed with Different Frequencies on Muscle Strength, Muscle Mass, and Muscle Quality in Older W
+2018 | 32 | article | International Journal of Sports Physiology and Performance | 10.1123/ijspp.2018-0254 | Effects of Concentric and Eccentric Strength Training on Fatigue Induced by Concentric and Eccentric Exercises
+2017 | 32 | article | Aging Clinical and Experimental Research | 10.1007/s40520-017-0873-x | Functional capacity improves in-line with neuromuscular performance after 12 weeks of non-linear periodization strength training in the elderly
+2016 | 32 | article | International journal of exercise science | 10.70252/ncec8246 | The effects of eccentric, velocity-based training on strength and power in collegiate athletes
+2022 | 31 | review | International Journal of Sports Medicine | 10.1055/a-1790-8546 | Comparison of Velocity and Percentage-based Training on Maximal Strength: Meta-analysis
+2023 | 30 | article | Physiological Reports | 10.14814/phy2.15679 | The effects of resistance training to near failure on strength, hypertrophy, and motor unit adaptations in previously trained adults
+2021 | 30 | article | Applied Physiology, Nutrition, and Metabolism | 10.1139/apnm-2020-0746 | Effect of whole-body resistance training at different load intensities on circulating inflammatory biomarkers, body fat, muscular strength, and physic
+2019 | 29 | article | Frontiers in Oncology | 10.3389/fonc.2019.00918 | Reliability and Agreement of the 10-Repetition Maximum Test in Breast Cancer Survivors
+2024 | 27 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000004827 | Effects of Different Resistance Training Frequencies on Body Composition, Muscular Strength, Muscle Quality, and Metabolic Biomarkers in Sarcopenic Ol
+2021 | 27 | article | PeerJ | 10.7717/peerj.10909 | Resistance training with different repetition duration to failure: effect on hypertrophy, strength and muscle activation
+2020 | 26 | article | Journal of Functional Morphology and Kinesiology | 10.3390/jfmk5030051 | Effects of Different Resistance Training Frequencies on Body Composition, Cardiometabolic Risk Factors, and Handgrip Strength in Overweight and Obese 
+2021 | 26 | article | Applied Physiology, Nutrition, and Metabolism | 10.1139/apnm-2021-0088 | Effects of resistance training at different intensities of load on cross-education of muscle strength
+2018 | 26 | article | Journal of Clinical Densitometry | 10.1016/j.jocd.2018.03.003 | Muscular Maximal Strength Indices and Bone Variables in a Group of Elderly Women
+2024 | 24 | article | Heliyon | 10.1016/j.heliyon.2024.e30644 | Optimizing strength training protocols in young females: A comparative study of velocity-based and percentage-based training programs
+2019 | 24 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000003145 | Influence of High- and Low-Frequency Resistance Training on Lean Body Mass and Muscle Strength Gains in Untrained Men
+2014 | 24 | article | Muscle & Nerve | 10.1002/mus.24075 | Variability and distribution of muscle strength and its determinants in humans
+2023 | 23 | review | International Journal of Sports Medicine | 10.1055/a-2095-8254 | The Effect of Various Training Variables on Developing Muscle Strength in Velocity-based Training: A Systematic Review and Meta-analysis
+2020 | 22 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000003799 | Comparison of 2 Weekly Frequencies of Resistance Training on Muscular Strength, Body Composition, and Metabolic Biomarkers in Resistance-Trained Older
+2016 | 22 | article | European Journal of Applied Physiology | 10.1007/s00421-016-3367-1 | Neural adaptations to submaximal isokinetic eccentric strength training
+2009 | 22 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0b013e3181b2ba55 | Strength and Power Determinants of Grinding Performance in America's Cup Sailors
+2022 | 21 | article | Sports | 10.3390/sports10120207 | The Addition of High-Load Resistance Exercises to a High-Intensity Functional Training Program Elicits Further Improvements in Body Composition and St
+2023 | 20 | article | Sports | 10.3390/sports11070125 | Velocity-Based Strength Training: The Validity and Personal Monitoring of Barbell Velocity with the Apple Watch
+2022 | 19 | article | Scientific Reports | 10.1038/s41598-022-13241-x | Evolution of determinant factors of maximal sprinting and repeated sprint ability in women soccer players
+2021 | 18 | article | Int. J. Comput. Sci. Sport | 10.2478/ijcss-2021-0007 | Validation of Velocity Measuring Devices in Velocity Based Strength Training
+2011 | 18 | article | Parkinson's Disease | 10.1155/2012/928736 | Reliability in One-Repetition Maximum Performance in People with Parkinson's Disease
+2020 | 17 | article | Current Eye Research | 10.1080/02713683.2020.1780265 | Determinant Factors of Intraocular Pressure Responses to a Maximal Isometric Handgrip Test: Hand Dominance, Handgrip Strength and Sex
+2023 | 16 | article | PLoS ONE | 10.1371/journal.pone.0288649 | Validity and reliability of upper body push and pull tests to determine one-repetition maximum
+2023 | 15 | article | Sports | 10.3390/sports12010002 | High-Intensity Interval Training Combined with High-Load Strength Training Improves Aerobic Fitness, Match Goals and Match Result during the In-Season
+2020 | 15 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000003284 | Validity and Reliability of a Standardized Protocol for Assessing the One Repetition Maximum Performance During Overhead Pressing Exercises
+2020 | 15 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000003545 | Determinants of Climbing Performance: When Finger Flexor Strength and Endurance Count
+2025 | 14 | article | Strength and conditioning journal | 10.1519/ssc.0000000000000917 | Evidence for Periodizing Strength and/or Endurance Training According to Menstrual Cycle Phases to Optimize Female Athlete Performance Is Lacking
+2021 | 14 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000004143 | One Repetition Maximum Test-Retest Reliability and Safety Using Keiser Pneumatic Resistance Training Machines With Older Women
+2017 | 12 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000002202 | Resistance Training Status and Effectiveness of Low-Frequency Resistance Training on Upper-Body Strength and Power in Highly Trained Soccer Players
+2022 | 11 | article | Experimental Gerontology | 10.1016/j.exger.2022.111807 | Heterogeneity in resistance training-induced muscle strength responses is associated with training frequency and insulin resistance in postmenopausal 
+2024 | 10 | article | Journal of Sports Sciences | 10.1080/02640414.2024.2445430 | Support leg joint kinetic determinants of maximal speed sprint performance
+2011 | 10 | article | Motriz: Revista de Educação Física | 10.1590/s1980-65742011000400015 | The reliability of the one maximum repetition in sedentary, active and strength-trained subjects
+2024 | 8 | article | European Journal of Sport Science | 10.1002/ejsc.12055 | High‐frequency resistance training improves maximal lower‐limb strength more than low frequency
+2024 | 7 | article | Sports | 10.3390/sports12070198 | Effect of Different Reduced Training Frequencies after 12 Weeks of Concurrent Resistance and Aerobic Training on Muscle Strength and Morphology
+2024 | 7 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000004874 | Velocity-Based Training Affects Function, Strength, and Power in Persons with Parkinson's Disease
+2022 | 7 | article | PLoS ONE | 10.1371/journal.pone.0262507 | Determinants of whole-body maximal aerobic performance in young male and female athletes: The roles of lower extremity muscle size, strength and power
+2021 | 7 | article | Kinesiology | 10.26582/k.53.2.4 | Concurrent Validity and Reliability of the Load-Velocity Relationship to Predict the One-Repetition Maximum during Three Weightlifting Derivatives
+2025 | 6 | article | Sports | 10.3390/sports13060175 | From Monitoring to Prediction: Velocity-Based Strength Training in Female Floorball Athletes
+2018 | 6 | article | PLoS ONE | 10.1371/journal.pone.0206784 | Frequency of resistance training does not affect inhibitory control or improve strength in well-trained young adults
+2009 | 6 | article | Taiikugaku kenkyu (Japan Journal of Physical Education Health and Sport Sciences) | 10.5432/jjpehss.a540114 | Effect of resistance training at a frequency of once a week on muscular strength in college students
+2025 | 5 | article | Applied Physiology, Nutrition, and Metabolism | 10.1139/apnm-2024-0546 | Reliability of the two-point method applied in field conditions and its validity in estimating the one-repetition maximum using the load–velocity rela
+2022 | 5 | article | PeerJ | 10.7717/peerj.14370 | Reliability of kettlebell swing one and five repetition maximum
+2026 | 4 | article | Avrasya Spor Bilimleri ve Eğitim Dergisi | 10.47778/ejsse.132 | Comparison of Velocity-Based and Traditional Strength Training Methods on Physiological and Motoric Parameters
+2024 | 4 | article | Sport Science Spectrum | 10.32782/spectrum/2024-2-4 | BIOMECHANICAL ANALYSIS: EXPLORING GENDER-SPECIFIC DIFFERENCES IN VELOCITY-BASED STRENGTH TRAINING
+2020 | 4 | article | German Journal of Sports Medicine | 10.5960/dzsm.2020.423 | The Hatfield-system vs. weekly undulating periodized strength training
+2012 | 4 | article | Rigakuryoho Kagaku | 10.1589/rika.27.291 | Evaluating the Usefulness of Power Spectrum Entropy of Acceleration Time-series in Setting the Load for High-intensity Strength Training for the Frail
+2026 | 3 | article | Frontiers in Physiology | 10.3389/fphys.2026.1772708 | Autoregulation during blood flow restricted exercise offers no additional benefit on thigh muscle hypertrophy and strength adaptations in trained part
+2025 | 3 | article | Journal of Functional Morphology and Kinesiology | 10.3390/jfmk10020160 | Intra-Session Reliability and Predictive Value of Maximum Voluntary Isometric Contraction for Estimating One-Repetition Maximum in Older Women: A Rand
+2022 | 3 | article | The Journal of Sports Medicine and Physical Fitness | 10.23736/s0022-4707.22.14189-7 | Comparison of external load indicators between official matches and sport-specific training in semi-professional soccer players: focus on intensity an
+2022 | 3 | article | International journal of exercise science | 10.70252/ahhg1569 | Muscle architecture and strength changes induced by different resistance training frequencies and detraining
+2018 | 3 | article | AFRICAN HUMAN MOBILITY REVIEW | 10.14426/ahmr.v4i3.852 | Understanding Relationships and Remittance Flow During the Migration Period: Strength of Social Ties as a Factor Determining Remittance Behaviour
+2024 | 3 | article | Advances in Education Humanities and Social Science Research | 10.56028/aehssr.9.1.92.2024 | The Impact of Velocity-Based Strength Training on Lower Extremity Explosiveness in Butterfly Swimmers
+2020 | 3 | article | Applied Sciences | 10.3390/app10248831 | Supramaximal Eccentric Training for Alpine Ski Racing—Strength Training with the Lifter
+2018 | 3 | article | Institutional Repositories DataBase (IRDB) | 10.20407/fmj.4.4_93 | Reliability of one repetition maximum measurement for leg extension using an improved leg extension machine
+2011 | 3 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0000401698.59746.1d | Muscle Activation Strategies During Strength Training With Heavy Loading Versus Repetitions To Failure
+2026 | 2 | article | International Journal of Sports Physical Therapy | 10.26603/001c.147897 | Perceived Exertion, Neuromuscular Activation, and Training Volume in Older Adults: Validating RPE-1 in Moderate-Velocity Elastic Band Resistance Train
+2012 | 2 | article | Korean Journal of Sport Science | 10.24985/kjss.2012.23.3.675 | A Comparison of Linear and Non-linear Periodization Strength Training on Body Composition, Maximal Strength and Power in Kabaddi Players
+2024 | 1 | article | International Journal of Disabilities Sports & Health Sciences | 10.33438/ijdshs.1461018 | The Effect of Velocity-Based Contraction Strength Training on Performance in Female 400m Athletes
+2018 | 1 | article | Lincoln Repository (University of Lincoln) | 10.13140/rg.2.2.10406.57922 | The Effects of a Six Week Velocity Based Resistance Training Intervention on Maximal Strength in Trained Males
+2026 | 1 | article | Sports | 10.3390/sports14050181 | Combining Multisensory Cueing and Velocity-Based Training to Enhance Shot Put Performance in an F12 Para-Athlete: A Case Report
+2025 | 1 | article | Science & Sports | 10.1016/j.scispo.2025.02.002 | Impact of menstruation on strength gains: A 12-week study
+2024 | 1 | article | Sports Health: A Multidisciplinary Approach | 10.1177/19417381241273295 | Systematic Evaluation of Isometric Maximal Muscle Strength in an Orthopaedic Cohort
+2016 | 1 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0000486429.41955.81 | Effect Of Training Frequency On Muscle Mass, Strength And Power Performance During Reduced Resistance Training
+2014 | 1 | article | Indian Journal of Physiotherapy and Occupational Therapy - An International Journal | 10.5958/j.0973-5674.8.1.026 | Effect of Time of Day and Concentric or Eccentric Strength Training on Muscle Strength
+2010 | 1 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0000384297.95899.de | Maximal Strength Training: The Effects on Intramuscular Economy and its Determinants
+2017 | 1 | article | Pulmonary and Critical Care Medicine | 10.15761/pccm.1000137 | Maximal and submaximal oxygen uptake efficiency slope: influence of cardiorespiratory variables and maximal dynamic strength
+2026 | 0 | article | Eurasian Journal of Sport Science | 10.65149/eajss.2026.v6i6.a001 | Application of heart rate monitoring for assessing the intensity of training loads in speed–strength sports: a case study of combat sports
+2024 | 0 | article | Saudi Journal of Medicine and Public Health | 10.64483/2024126211035 | Dose and Intensity in Blood Flow Restriction Resistance Training for Musculoskeletal Rehabilitation: Occlusion Pressure, External Load, Volume and Fre
+2009 | 0 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0000355672.17102.a8 | Effects Of Different Intensities And Frequencies Of Resistance Training On Muscle Mass, Strength, And Sarcopenia Classification In Older Men And Women
+2011 | 0 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0000402341.11254.31 | Influence of Periodized Strength Training on Females With and Without Low Back Pain
+2010 | 0 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0000386090.24873.90 | Influence of Periodized Strength Training on Females With and Without Chronic Non-Specific Low Back Pain
+2022 | 0 | article | Exercise Science | 10.15857/ksep.2022.00346 | Effects of Blood Flow Restriction Non-Linear Periodization Strength Training on Muscle Strength and Function in Elite Athletes
+2026 | 0 | article | The Journal of Strength and Conditioning Research | 10.1519/jsc.0000000000005617 | A Comparison of Traditional and Autoregulated Periodized Strength Training in Resistance-Trained Men: A Randomized, Crossover Study
+2019 | 0 | article | Journal of Exercise Science and Physiotherapy | 10.18376/jesp/2019/v15/i1/111318 | A Comparison of Linear and Daily Undulating Periodized Strength Training Programes for Quadriceps Strength in Normal Young Male Population
+2026 | 0 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0001259860.03193.23 | Effects Of 12-week Periodized Strength Training On Maximal Strength And Steroid Hormone Metabolism In Elite U18 Male Soccer Players
+2026 | 0 | article | Journal of Functional Morphology and Kinesiology | 10.3390/jfmk11040389 | Trunk Rotation Isokinetic Strength Changes During a 15-Week Periodized Strength Training Program in Three Chinese Elite Paralympic and Deaflympic Thro
+2016 | 0 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0000487413.00098.33 | Effects of Periodized Strength Training Regimens on Functional and Morphological Adaptations of Skeletal Muscle: 2878 Board #1 June 3, 1
+2026 | 0 | article | Journal of Modern Education and Culture | 10.70767/jmec.v3i3.1010 | Velocity-Based Strength Training: An Integrative Analysis of Methodological Evolution, Training Advantages, and Limiting Factors
+2026 | 0 | review | BMC Sports Science Medicine and Rehabilitation | 10.1186/s13102-026-02067-z | Does baseline strength influence adaptations to velocity loss threshold-based resistance training?
+2026 | 0 | article | PLoS ONE | 10.1371/journal.pone.0363133 | Effects of velocity-based strength training versus percentage-based strength training on technical error rates in collegiate lion dance athletes: A ra
+2026 | 0 | article | Health sport rehabilitation | 10.58962/hsr.1394 | Velocity-based functional strength training on neuromuscular performance in kabaddi players: a randomized controlled trial
+2026 | 0 | article | BMC Sports Science Medicine and Rehabilitation | 10.1186/s13102-026-02131-8 | Effects of velocity-based and traditional resistance training on physical performance, anaerobic capacity, and perceptual responses in trained male fo
+2026 | 0 | article | Journal of Physical Education and Sport | 10.7752/jpes.2026.03040 | Effects of a structured training program on maximal strength levels in amateur powerlifters
+2024 | 0 | article | Jurnal Intelek | 10.24191/ji.v19i2.26492 | Resistance training voluntary to failure effects to muscle thickness and strength in overweight women
+2023 | 0 | article | Jurnal Intelek | 10.24191/ji.v18i2.22338 | The Effects of Resistance Training Voluntary to Failure on Muscle Mass and Strength in Overweight Men
+2026 | 0 | article | Journal of Cachexia Sarcopenia and Muscle | 10.1002/jcsm.70445 | Resistance Training to Failure Improves Strength and Performance in Frail Older Adults Regardless of Intensity
+2011 | 0 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0000401841.25612.5d | Reliability of the One Repetition-Maximum Power Clean Test in Trained Adolescent Athletes
+2024 | 0 | article | Journal of Carcinogenesis | 10.66838/j.carcinog.23.1.1182-1188 | From Brain to Muscle: Central and Peripheral Neural Adaptations Underlying Strength Gains Following Resistance Training
+2024 | 0 | article | Medicine & Science in Sports & Exercise | 10.1249/01.mss.0001054284.96059.bd | Isokinetic Strength Of Knee Extensors And Flexors Are Important Determinants Of The Maximal Running Speed In Elite Soccer Players.

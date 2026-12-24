@@ -1,0 +1,23 @@
+# Источники родительского лэндинга «Эффективные тренировки»
+# Формат: DOI | зачем в разборе
+10.1249/mss.0b013e318213fefb | Garber 2011 — ACSM position stand: quantity & quality of exercise
+10.1249/mss.0b013e3181915670 | ACSM 2009 — progression models in resistance training (position stand)
+10.1249/mss.0000000000003897 | ACSM 2026 — resistance training prescription: overview of 137 reviews
+10.1080/02640414.2016.1210197 | Schoenfeld 2016 — weekly volume dose-response for hypertrophy (meta-regression)
+10.1249/mss.0000000000001764 | Schoenfeld 2018 — volume enhances hypertrophy but not strength in trained men (RCT)
+10.1007/s40279-016-0543-8 | Schoenfeld 2016 — training frequency and hypertrophy (meta-analysis)
+10.1007/s40279-018-0872-x | Grgic 2018 — training frequency and strength (meta-analysis)
+10.1007/s40279-024-02069-2 | Robinson 2024 — proximity to failure dose-response (meta-regressions)
+10.2165/11315230-000000000-00000 | de Salles 2009 — rest interval between sets (review)
+10.1519/jsc.0b013e31823a3e2d | Wilson 2011 — concurrent training interference (meta-analysis)
+10.1113/jp272270 | Coffey 2016 — concurrent exercise training: do opposites distract? (review)
+10.1007/s40279-014-0260-0 | Fullagar 2014 — sleep and athletic performance (review)
+10.1186/1550-2783-10-5 | Aragon 2013 — nutrient timing: is there a post-exercise anabolic window?
+10.1136/bjsports-2017-097608 | Morton 2017 — protein supplementation meta-analysis (49 RCTs)
+10.1007/s40279-017-0797-9 | Opplert 2017 — acute effects of dynamic stretching (review)
+10.1007/s40279-022-01804-x | Alizadeh 2023 — resistance training improves range of motion (meta-analysis)
+10.4085/1062-6050-50.1.01 | Pearcey 2014 — foam rolling for DOMS and performance recovery (lab study)
+10.2165/11597240-000000000-00000 | Simão 2012 — exercise order in resistance training (review)
+10.1007/s11332-026-01903-6 | Hopper 2026 — post-resistance-training heat therapy: systematic review and Bayesian meta-analysis
+10.1186/s40798-025-00910-0 | Ahokas 2025 — post-exercise heat exposure: acute recovery and training adaptations (systematic review)
+10.1113/jp286986 | Fuchs 2024 — passive heat treatment in older adults: capillarization without hypertrophy or strength gain

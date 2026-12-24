@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 570" width="640" height="570" role="img" aria-labelledby="t d">
+  <title id="t">Как нагрузка превращается в результат</title>
+  <desc id="d">Три шага: нагрузка даёт сигнал, восстановление запускает синтез белка, адаптация делает прежнюю нагрузку легче.</desc>
+  <defs>
+    <style>
+      .t { font-family: ui-sans-serif, system-ui, 'Segoe UI', Arial, sans-serif; }
+      .title { font-size: 25px; font-weight: 700; fill: #2b2b2b; letter-spacing: -0.01em; }
+      .h { font-size: 25px; font-weight: 700; fill: #2b2b2b; }
+      .c { font-size: 19px; fill: #57506a; }
+      .num { font-size: 17px; font-weight: 700; fill: #ffffff; }
+    </style>
+  </defs>
+
+  <rect width="640" height="570" fill="#ffffff"/>
+  <text x="32" y="44" class="t title">Как нагрузка превращается в результат</text>
+
+  <!-- 1. Нагрузка -->
+  <rect x="32" y="70" width="576" height="138" rx="18" fill="#EFE7FA"/>
+  <circle cx="66" cy="106" r="19" fill="#7C5CC4"/>
+  <text x="66" y="112" text-anchor="middle" class="t num">1</text>
+  <text x="98" y="115" class="t h">Нагрузка</text>
+  <text x="98" y="152" class="t c">Тяжёлый подход, быстрый прыжок или</text>
+  <text x="98" y="180" class="t c">долгая работа дают сигнал к изменениям.</text>
+  <g transform="translate(548,138)">
+    <rect x="-44" y="-26" width="12" height="56" rx="3" fill="#7C5CC4"/>
+    <rect x="-56" y="-18" width="10" height="40" rx="3" fill="#2B2B2B"/>
+    <rect x="32" y="-26" width="12" height="56" rx="3" fill="#7C5CC4"/>
+    <rect x="46" y="-18" width="10" height="40" rx="3" fill="#2B2B2B"/>
+    <line x1="-50" y1="2" x2="50" y2="2" stroke="#2B2B2B" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Arrow 1 -->
+  <g stroke="#7C5CC4" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="66" y1="210" x2="66" y2="230"/>
+    <polyline points="58,222 66,232 74,222"/>
+  </g>
+
+  <!-- 2. Восстановление -->
+  <rect x="32" y="242" width="576" height="138" rx="18" fill="#EFE7FA"/>
+  <circle cx="66" cy="278" r="19" fill="#7C5CC4"/>
+  <text x="66" y="284" text-anchor="middle" class="t num">2</text>
+  <text x="98" y="287" class="t h">Восстановление</text>
+  <text x="98" y="324" class="t c">Сон, еда и отдых запускают синтез</text>
+  <text x="98" y="352" class="t c">мышечного белка и починку тканей.</text>
+  <g transform="translate(548,310)">
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#2B2B2B" stroke-width="7"/>
+    <line x1="0" y1="0" x2="0" y2="-21" stroke="#7C5CC4" stroke-width="6" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="17" y2="10" stroke="#7C5CC4" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="4" fill="#2B2B2B"/>
+  </g>
+
+  <!-- Arrow 2 -->
+  <g stroke="#7C5CC4" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="66" y1="382" x2="66" y2="402"/>
+    <polyline points="58,394 66,404 74,394"/>
+  </g>
+
+  <!-- 3. Адаптация -->
+  <rect x="32" y="414" width="576" height="138" rx="18" fill="#EFE7FA"/>
+  <circle cx="66" cy="450" r="19" fill="#7C5CC4"/>
+  <text x="66" y="456" text-anchor="middle" class="t num">3</text>
+  <text x="98" y="459" class="t h">Адаптация</text>
+  <text x="98" y="496" class="t c">Тело собирает чуть больше, чем было, —</text>
+  <text x="98" y="524" class="t c">и прежняя нагрузка снова кажется лёгкой.</text>
+  <g transform="translate(548,482)">
+    <rect x="-36" y="10" width="18" height="24" rx="4" fill="#7C5CC4"/>
+    <rect x="-10" y="-4" width="18" height="38" rx="4" fill="#7C5CC4"/>
+    <rect x="16" y="-22" width="18" height="56" rx="4" fill="#7C5CC4"/>
+    <line x1="-40" y1="22" x2="34" y2="-28" stroke="#2B2B2B" stroke-width="5" stroke-linecap="round"/>
+    <polyline points="17,-30 35,-30 33,-12" fill="none" stroke="#2B2B2B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

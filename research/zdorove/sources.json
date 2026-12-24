@@ -1,0 +1,3777 @@
+{
+  "slug": "zdorove",
+  "generatedAt": "2026-12-24T00:35:32.761Z",
+  "count": 26,
+  "sources": [
+    {
+      "doi": "10.1136/bmj.k1651",
+      "note": "",
+      "openalexId": "https://openalex.org/W2792158605",
+      "title": "Associations of grip strength with cardiovascular, respiratory, and cancer outcomes and all cause mortality: prospective cohort study of half a million UK Biobank participants",
+      "year": 2018,
+      "date": "2018-05-08",
+      "type": "article",
+      "cites": 954,
+      "isRetracted": false,
+      "abstract": "OBJECTIVE: To investigate the association of grip strength with disease specific incidence and mortality and whether grip strength enhances the prediction ability of an established office based risk score. DESIGN: Prospective population based study. SETTING: UK Biobank. PARTICIPANTS: 502 293 participants (54% women) aged 40-69 years. MAIN OUTCOME MEASURES: All cause mortality as well as incidence of and mortality from cardiovascular disease, respiratory disease, chronic obstructive pulmonary disease, and cancer (all cancer, colorectal, lung, breast, and prostate). RESULTS: Of the participants included in analyses, 13 322 (2.7%) died over a mean of 7.1 (range 5.3-9.9) years' follow-up. In women and men, respectively, hazard ratios per 5 kg lower grip strength were higher (all at P<0.05) for all cause mortality (1.20, 95% confidence interval 1.17 to 1.23, and 1.16, 1.15 to 1.17) and cause specific mortality from cardiovascular disease (1.19, 1.13 to 1.25, and 1.22, 1.18 to 1.26), all respiratory disease (1.31, 1.22 to 1.40, and 1.24, 1.20 to 1.28), chronic obstructive pulmonary disease (1.24, 1.05 to 1.47, and 1.19, 1.09 to 1.30), all cancer (1.17, 1.13 to 1.21, 1.10, 1.07 to 1.13), colorectal cancer (1.17, 1.04 to 1.32, and 1.18, 1.09 to 1.27), lung cancer (1.17, 1.07 to 1.27, and 1.08, 1.03 to 1.13), and breast cancer (1.24, 1.10 to 1.39) but not prostate cancer (1.05, 0.96 to 1.15). Several of these relations had higher hazard ratios in the younger age group. Muscle weakness (defined as grip strength <26 kg for men and <16 kg for women) was associated with a higher hazard for all health outcomes, except colon cancer in women and prostate cancer and lung cancer in both men and women. The addition of handgrip strength improved the prediction ability, based on C index change, of an office based risk score (age, sex, diabetes diagnosed, body mass index, systolic blood pressure, and smoking) for all cause (0.013) and cardiovascular mortality (0.012) and incidence of cardiovascular disease (0.009). CONCLUSION: Higher grip strength was associated with a range of health outcomes and improved prediction of an office based risk score. Further work on the use of grip strength in risk scores or risk screening is needed to establish its potential clinical utility.",
+      "biblio": {
+        "volume": "361",
+        "issue": null,
+        "firstPage": "k1651",
+        "lastPage": "k1651"
+      },
+      "authors": [
+        {
+          "name": "Carlos A. Celis-Morales",
+          "id": "https://openalex.org/A5071165773",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "University of Glasgow"
+          ],
+          "hIndex": 79,
+          "worksCount": 610
+        },
+        {
+          "name": "Paul I. Welsh",
+          "id": "https://openalex.org/A5021225266",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Glasgow"
+          ],
+          "hIndex": 87,
+          "worksCount": 514
+        },
+        {
+          "name": "Donald M. Lyall",
+          "id": "https://openalex.org/A5058374848",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Glasgow"
+          ],
+          "hIndex": 57,
+          "worksCount": 215
+        },
+        {
+          "name": "Lewis Steell",
+          "id": "https://openalex.org/A5056664025",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Glasgow"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Fanny Emily Petermann-Rocha",
+          "id": "https://openalex.org/A5035748553",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Glasgow"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Jana J. Anderson",
+          "id": "https://openalex.org/A5032744281",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Glasgow"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Stamatina Iliodromiti",
+          "id": "https://openalex.org/A5066371670",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Glasgow"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Anne Sillars",
+          "id": "https://openalex.org/A5075628180",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Glasgow"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Nicholas Graham",
+          "id": "https://openalex.org/A5020643827",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Glasgow"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Daniel Mackay",
+          "id": "https://openalex.org/A5055433632",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Glasgow"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S4393917726",
+        "name": "BMJ",
+        "issnL": "1756-1833",
+        "issns": [
+          "1756-1833",
+          "0959-8138"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "BMJ",
+        "country": null,
+        "hIndex": 490,
+        "twoYrMeanCitedness": 3.39,
+        "worksCount": 67147,
+        "cites": 1715295,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Medicine (miscellaneous) — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "hybrid",
+        "url": "https://doi.org/10.1136/bmj.k1651",
+        "pdf": "https://www.bmj.com/content/bmj/361/bmj.k1651.full.pdf"
+      },
+      "primaryUrl": "https://doi.org/10.1136/bmj.k1651",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 530,
+        "publisher": "BMJ"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1016/s2468-2667(21)00302-9",
+      "note": "",
+      "openalexId": "https://openalex.org/W4214876227",
+      "title": "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts",
+      "year": 2022,
+      "date": "2022-03-01",
+      "type": "review",
+      "cites": 763,
+      "isRetracted": false,
+      "abstract": "BACKGROUND: Although 10 000 steps per day is widely promoted to have health benefits, there is little evidence to support this recommendation. We aimed to determine the association between number of steps per day and stepping rate with all-cause mortality. METHODS: In this meta-analysis, we identified studies investigating the effect of daily step count on all-cause mortality in adults (aged ≥18 years), via a previously published systematic review and expert knowledge of the field. We asked participating study investigators to process their participant-level data following a standardised protocol. The primary outcome was all-cause mortality collected from death certificates and country registries. We analysed the dose-response association of steps per day and stepping rate with all-cause mortality. We did Cox proportional hazards regression analyses using study-specific quartiles of steps per day and calculated hazard ratios (HRs) with inverse-variance weighted random effects models. FINDINGS: We identified 15 studies, of which seven were published and eight were unpublished, with study start dates between 1999 and 2018. The total sample included 47 471 adults, among whom there were 3013 deaths (10·1 per 1000 participant-years) over a median follow-up of 7·1 years ([IQR 4·3-9·9]; total sum of follow-up across studies was 297 837 person-years). Quartile median steps per day were 3553 for quartile 1, 5801 for quartile 2, 7842 for quartile 3, and 10 901 for quartile 4. Compared with the lowest quartile, the adjusted HR for all-cause mortality was 0·60 (95% CI 0·51-0·71) for quartile 2, 0·55 (0·49-0·62) for quartile 3, and 0·47 (0·39-0·57) for quartile 4. Restricted cubic splines showed progressively decreasing risk of mortality among adults aged 60 years and older with increasing number of steps per day until 6000-8000 steps per day and among adults younger than 60 years until 8000-10 000 steps per day. Adjusting for number of steps per day, comparing quartile 1 with quartile 4, the association between higher stepping rates and mortality was attenuated but remained significant for a peak of 30 min (HR 0·67 [95% CI 0·56-0·83]) and a peak of 60 min (0·67 [0·50-0·90]), but not significant for time (min per day) spent walking at 40 steps per min or faster (1·12 [0·96-1·32]) and 100 steps per min or faster (0·86 [0·58-1·28]). INTERPRETATION: Taking more steps per day was associated with a progressively lower risk of all-cause mortality, up to a level that varied by age. The findings from this meta-analysis can be used to inform step guidelines for public health promotion of physical activity. FUNDING: US Centers for Disease Control and Prevention.",
+      "biblio": {
+        "volume": "7",
+        "issue": "3",
+        "firstPage": "e219",
+        "lastPage": "e228"
+      },
+      "authors": [
+        {
+          "name": "Amanda E. Paluch",
+          "id": "https://openalex.org/A5018260464",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "University of Massachusetts Amherst"
+          ],
+          "hIndex": 25,
+          "worksCount": 98
+        },
+        {
+          "name": "Shivangi Bajpai",
+          "id": "https://openalex.org/A5066698738",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Massachusetts Amherst"
+          ],
+          "hIndex": 3,
+          "worksCount": 15
+        },
+        {
+          "name": "David R. Bassett",
+          "id": "https://openalex.org/A5103058073",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Tennessee at Knoxville"
+          ],
+          "hIndex": 87,
+          "worksCount": 420
+        },
+        {
+          "name": "Mercedes R. Carnethon",
+          "id": "https://openalex.org/A5058511529",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Northwestern University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Ulf Ekelund",
+          "id": "https://openalex.org/A5064338533",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Norwegian Institute of Public Health",
+            "Norwegian School of Sport Sciences"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Kelly R. Evenson",
+          "id": "https://openalex.org/A5021298249",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of North Carolina at Chapel Hill"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Deborah A. Galuska",
+          "id": "https://openalex.org/A5000942463",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Centers for Disease Control and Prevention",
+            "National Center for Chronic Disease Prevention and Health Promotion"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Barbara J.M.H. Jefferis",
+          "id": "https://openalex.org/A5047559482",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University College London"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "William E. Kraus",
+          "id": "https://openalex.org/A5017226394",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Duke University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "I-min M Lee",
+          "id": "https://openalex.org/A5037910706",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Brigham and Women's Hospital",
+            "Harvard University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S2764808104",
+        "name": "The Lancet Public Health",
+        "issnL": "2468-2667",
+        "issns": [
+          "2468-2667"
+        ],
+        "type": "journal",
+        "isOa": true,
+        "inDoaj": true,
+        "publisher": "Elsevier BV",
+        "country": "GB",
+        "hIndex": 175,
+        "twoYrMeanCitedness": 18,
+        "worksCount": 1707,
+        "cites": 135725,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Public Health, Environmental and Occupational Health — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "gold",
+        "url": "https://doi.org/10.1016/s2468-2667(21)00302-9",
+        "pdf": "https://www.thelancet.com/article/S2468266721003029/pdf"
+      },
+      "primaryUrl": "https://doi.org/10.1016/s2468-2667(21)00302-9",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 607,
+        "publisher": "Elsevier BV"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1001/jama.2020.1382",
+      "note": "",
+      "openalexId": "https://openalex.org/W3012745165",
+      "title": "Association of Daily Step Count and Step Intensity With Mortality Among US Adults",
+      "year": 2020,
+      "date": "2020-03-24",
+      "type": "article",
+      "cites": 747,
+      "isRetracted": false,
+      "abstract": "Importance: It is unclear whether the number of steps per day and the intensity of stepping are associated with lower mortality. Objective: Describe the dose-response relationship between step count and intensity and mortality. Design, Setting, and Participants: Representative sample of US adults aged at least 40 years in the National Health and Nutrition Examination Survey who wore an accelerometer for up to 7 days ( from 2003-2006). Mortality was ascertained through December 2015. Exposures: Accelerometer-measured number of steps per day and 3 step intensity measures (extended bout cadence, peak 30-minute cadence, and peak 1-minute cadence [steps/min]). Accelerometer data were based on measurements obtained during a 7-day period at baseline. Main Outcomes and Measures: The primary outcome was all-cause mortality. Secondary outcomes were cardiovascular disease (CVD) and cancer mortality. Hazard ratios (HRs), mortality rates, and 95% CIs were estimated using cubic splines and quartile classifications adjusting for age; sex; race/ethnicity; education; diet; smoking status; body mass index; self-reported health; mobility limitations; and diagnoses of diabetes, stroke, heart disease, heart failure, cancer, chronic bronchitis, and emphysema. Results: A total of 4840 participants (mean age, 56.8 years; 2435 [54%] women; 1732 [36%] individuals with obesity) wore accelerometers for a mean of 5.7 days for a mean of 14.4 hours per day. The mean number of steps per day was 9124. There were 1165 deaths over a mean 10.1 years of follow-up, including 406 CVD and 283 cancer deaths. The unadjusted incidence density for all-cause mortality was 76.7 per 1000 person-years (419 deaths) for the 655 individuals who took less than 4000 steps per day; 21.4 per 1000 person-years (488 deaths) for the 1727 individuals who took 4000 to 7999 steps per day; 6.9 per 1000 person-years (176 deaths) for the 1539 individuals who took 8000 to 11 999 steps per day; and 4.8 per 1000 person-years (82 deaths) for the 919 individuals who took at least 12 000 steps per day. Compared with taking 4000 steps per day, taking 8000 steps per day was associated with significantly lower all-cause mortality (HR, 0.49 [95% CI, 0.44-0.55]), as was taking 12 000 steps per day (HR, 0.35 [95% CI, 0.28-0.45]). Unadjusted incidence density for all-cause mortality by peak 30 cadence was 32.9 per 1000 person-years (406 deaths) for the 1080 individuals who took 18.5 to 56.0 steps per minute; 12.6 per 1000 person-years (207 deaths) for the 1153 individuals who took 56.1 to 69.2 steps per minute; 6.8 per 1000 person-years (124 deaths) for the 1074 individuals who took 69.3 to 82.8 steps per minute; and 5.3 per 1000 person-years (108 deaths) for the 1037 individuals who took 82.9 to 149.5 steps per minute. Greater step intensity was not significantly associated with lower mortality after adjustment for total steps per day (eg, highest vs lowest quartile of peak 30 cadence: HR, 0.90 [95% CI, 0.65-1.27]; P value for trend = .34). Conclusions and Relevance: Based on a representative sample of US adults, a greater number of daily steps was significantly associated with lower all-cause mortality. There was no significant association between step intensity and mortality after adjusting for total steps per day.",
+      "biblio": {
+        "volume": "323",
+        "issue": "12",
+        "firstPage": "1151",
+        "lastPage": "1160"
+      },
+      "authors": [
+        {
+          "name": "Pedro F. Saint‐Maurice",
+          "id": "https://openalex.org/A5069208106",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "Division of Cancer Epidemiology and Genetics"
+          ],
+          "hIndex": 39,
+          "worksCount": 177
+        },
+        {
+          "name": "Richard P. Troiano",
+          "id": "https://openalex.org/A5037381371",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "National Cancer Institute"
+          ],
+          "hIndex": 79,
+          "worksCount": 162
+        },
+        {
+          "name": "David R. Bassett",
+          "id": "https://openalex.org/A5103058073",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Tennessee at Knoxville"
+          ],
+          "hIndex": 87,
+          "worksCount": 420
+        },
+        {
+          "name": "Barry I. Graubard",
+          "id": "https://openalex.org/A5062588511",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Division of Cancer Epidemiology and Genetics"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Susan A. Carlson",
+          "id": "https://openalex.org/A5048626264",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Centers for Disease Control and Prevention",
+            "National Center for Chronic Disease Prevention and Health Promotion"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Eric J. Shiroma",
+          "id": "https://openalex.org/A5002396490",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "National Institute on Aging"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Janet Elizabeth Fulton",
+          "id": "https://openalex.org/A5034930000",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Centers for Disease Control and Prevention",
+            "National Center for Chronic Disease Prevention and Health Promotion"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Charles E. Matthews",
+          "id": "https://openalex.org/A5054480104",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [
+            "Division of Cancer Epidemiology and Genetics"
+          ],
+          "hIndex": 101,
+          "worksCount": 474
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S172573765",
+        "name": "JAMA",
+        "issnL": "0002-9955",
+        "issns": [
+          "0002-9955",
+          "0098-7484",
+          "1538-3598",
+          "2376-8118"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "American Medical Association",
+        "country": "US",
+        "hIndex": 1045,
+        "twoYrMeanCitedness": 10.38,
+        "worksCount": 324718,
+        "cites": 7197166,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Medicine (miscellaneous) — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "bronze",
+        "url": "https://doi.org/10.1001/jama.2020.1382",
+        "pdf": "https://jamanetwork.com/journals/jama/articlepdf/2763292/jama_saintmaurice_2020_oi_200016.pdf"
+      },
+      "primaryUrl": "https://doi.org/10.1001/jama.2020.1382",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 641,
+        "publisher": "American Medical Association (AMA)"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1093/ije/dyr112",
+      "note": "",
+      "openalexId": "https://openalex.org/W2124173430",
+      "title": "Domains of physical activity and all-cause mortality: systematic review and dose–response meta-analysis of cohort studies",
+      "year": 2011,
+      "date": "2011-09-05",
+      "type": "review",
+      "cites": 1007,
+      "isRetracted": false,
+      "abstract": "BACKGROUND: The dose-response relation between physical activity and all-cause mortality is not well defined at present. We conducted a systematic review and meta-analysis to determine the association with all-cause mortality of different domains of physical activity and of defined increases in physical activity and energy expenditure. METHODS: MEDLINE, Embase and the Cochrane Library were searched up to September 2010 for cohort studies examining all-cause mortality across different domains and levels of physical activity in adult general populations. We estimated combined risk ratios (RRs) associated with defined increments and recommended levels, using random-effects meta-analysis and dose-response meta-regression models. RESULTS: Data from 80 studies with 1 338 143 participants (118 121 deaths) were included. Combined RRs comparing highest with lowest activity levels were 0.65 [95% confidence interval (95% CI) 0.60-0.71] for total activity, 0.74 (95% CI 0.70-0.77) for leisure activity, 0.64 (95% CI 0.55-0.75) for activities of daily living and 0.83 (95% CI 0.71-0.97) for occupational activity. RRs per 1-h increment per week were 0.91 (95% CI 0.87-0.94) for vigorous exercise and 0.96 (95% CI 0.93-0.98) for moderate-intensity activities of daily living. RRs corresponding to 150 and 300 min/week of moderate to vigorous activity were 0.86 (95% CI 0.80-0.92) and 0.74 (95% CI 0.65-0.85), respectively. Mortality reductions were more pronounced in women. CONCLUSION: Higher levels of total and domain-specific physical activity were associated with reduced all-cause mortality. Risk reduction per unit of time increase was largest for vigorous exercise. Moderate-intensity activities of daily living were to a lesser extent beneficial in reducing mortality.",
+      "biblio": {
+        "volume": "40",
+        "issue": "5",
+        "firstPage": "1382",
+        "lastPage": "1400"
+      },
+      "authors": [
+        {
+          "name": "G Samitz",
+          "id": "https://openalex.org/A5042772857",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "University of Vienna"
+          ],
+          "hIndex": 3,
+          "worksCount": 8
+        },
+        {
+          "name": "Matthias Egger",
+          "id": "https://openalex.org/A5077161809",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Bern",
+            "University of Vienna"
+          ],
+          "hIndex": 180,
+          "worksCount": 1561
+        },
+        {
+          "name": "Marcel Zwahlen",
+          "id": "https://openalex.org/A5083305100",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "University of Bern",
+            "University of Vienna"
+          ],
+          "hIndex": 95,
+          "worksCount": 576
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S13389975",
+        "name": "International Journal of Epidemiology",
+        "issnL": "0300-5771",
+        "issns": [
+          "0300-5771",
+          "1464-3685"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Oxford University Press",
+        "country": "GB",
+        "hIndex": 348,
+        "twoYrMeanCitedness": 5.87,
+        "worksCount": 14078,
+        "cites": 817907,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Epidemiology — Q1",
+          "Medicine (miscellaneous) — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "green",
+        "url": "https://boris.unibe.ch/7295/",
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1093/ije/dyr112",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 684,
+        "publisher": "Oxford University Press (OUP)"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1249/mss.0000000000001939",
+      "note": "",
+      "openalexId": "https://openalex.org/W2945136105",
+      "title": "Physical Activity, All-Cause and Cardiovascular Mortality, and Cardiovascular Disease",
+      "year": 2019,
+      "date": "2019-05-16",
+      "type": "review",
+      "cites": 818,
+      "isRetracted": false,
+      "abstract": "PURPOSE: Conduct a systematic umbrella review to evaluate the relationship of physical activity (PA) with all-cause mortality, cardiovascular mortality, and incident cardiovascular disease (CVD); to evaluate the shape of the dose-response relationships; and to evaluate these relationships relative to the 2008 Physical Activity Guidelines Advisory Committee Report. METHODS: Primary search encompassing 2006 to March, 2018 for existing systematic reviews, meta-analyses, and pooled analyses reporting on these relationships. Graded the strength of evidence using a matrix developed for the Physical Activity Guidelines Advisory Committee. RESULTS: The association of self-reported moderate-to-vigorous physical activity (MVPA) on all-cause mortality, CVD mortality, and atherosclerotic CVD-including incident coronary heart disease, ischemic stroke and heart failure-are very similar. Increasing MVPA to guidelines amounts in the inactive US population has the potential to have an important and substantial positive impact on these outcomes in the adult population. The following points are clear: the associations of PA with beneficial health outcomes begin when adopting very modest (one-third of guidelines) amounts; any MVPA is better than none; meeting the 2008 PA guidelines reduces mortality and CVD risk to about 75% of the maximal benefit obtained by physical activity alone; PA amounts beyond guidelines recommendations amount reduces risk even more, but greater amounts of PA are required to obtain smaller health benefits; and there is no evidence of excess risk over the maximal effect observed at about three to five times the amounts associated with current guidelines. When PA is quantified in terms of energy expenditure (MET·h·wk), these relationships hold for walking, running, and biking. CONCLUSIONS: To avoid the risks associated with premature mortality and the development of ischemic heart disease, ischemic stroke, and all-cause heart failure, all adults should strive to reach the 2008 Physical Activity Guidelines for Americans.",
+      "biblio": {
+        "volume": "51",
+        "issue": "6",
+        "firstPage": "1270",
+        "lastPage": "1281"
+      },
+      "authors": [
+        {
+          "name": "William E. Kraus",
+          "id": "https://openalex.org/A5017226394",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "Duke University"
+          ],
+          "hIndex": 126,
+          "worksCount": 945
+        },
+        {
+          "name": "Kenneth E. Powell",
+          "id": "https://openalex.org/A5108542794",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Centers for Disease Control and Prevention"
+          ],
+          "hIndex": 59,
+          "worksCount": 143
+        },
+        {
+          "name": "William L. Haskell",
+          "id": "https://openalex.org/A5090238935",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Stanford University"
+          ],
+          "hIndex": 130,
+          "worksCount": 509
+        },
+        {
+          "name": "Kathleen F. Janz",
+          "id": "https://openalex.org/A5044947457",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Iowa"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Wayne W. Campbell",
+          "id": "https://openalex.org/A5015917265",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Purdue University West Lafayette"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "John Michael Jakicic",
+          "id": "https://openalex.org/A5045643047",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Pittsburgh"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Richard P. Troiano",
+          "id": "https://openalex.org/A5037381371",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "United States Department of Health and Human Services",
+            "National Cancer Institute"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Kyle Sprow",
+          "id": "https://openalex.org/A5073574008",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "United States Department of Health and Human Services",
+            "National Cancer Institute"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Andrea D. Torres",
+          "id": "https://openalex.org/A5083964463",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "ICF International (United States)"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Katrina L. Piercy",
+          "id": "https://openalex.org/A5020072645",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [
+            "Office of Disease Prevention and Health Promotion"
+          ],
+          "hIndex": 20,
+          "worksCount": 56
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S14544163",
+        "name": "Medicine & Science in Sports & Exercise",
+        "issnL": "0195-9131",
+        "issns": [
+          "0195-9131",
+          "1530-0315"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Lippincott Williams & Wilkins",
+        "country": "US",
+        "hIndex": 408,
+        "twoYrMeanCitedness": 0.46,
+        "worksCount": 94100,
+        "cites": 1312439,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Orthopedics and Sports Medicine — Q1",
+          "Physical Therapy, Sports Therapy and Rehabilitation — Q1",
+          "Sports Science — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "green",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6527136/",
+        "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6527136/pdf/nihms-1521575.pdf"
+      },
+      "primaryUrl": "https://doi.org/10.1249/mss.0000000000001939",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 625,
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1002/14651858.cd004366.pub7",
+      "note": "",
+      "openalexId": "https://openalex.org/W2995753449",
+      "title": "Exercise for depression",
+      "year": 2013,
+      "date": "2013-09-12",
+      "type": "review",
+      "cites": 1794,
+      "isRetracted": false,
+      "abstract": "BACKGROUND: Depression is a common and important cause of morbidity and mortality worldwide. Depression is commonly treated with antidepressants and/or psychological therapy, but some people may prefer alternative approaches such as exercise. There are a number of theoretical reasons why exercise may improve depression. This is an update of an earlier review first published in 2009. OBJECTIVES: To determine the effectiveness of exercise in the treatment of depression in adults compared with no treatment or a comparator intervention. SEARCH METHODS: We searched the Cochrane Depression, Anxiety and Neurosis Review Group's Controlled Trials Register (CCDANCTR) to 13 July 2012. This register includes relevant randomised controlled trials from the following bibliographic databases: The Cochrane Library (all years); MEDLINE (1950 to date); EMBASE (1974 to date) and PsycINFO (1967 to date). We also searched www.controlled-trials.com, ClinicalTrials.gov and the WHO International Clinical Trials Registry Platform. No date or language restrictions were applied to the search. We conducted an additional search of the CCDANCTR up to 1st March 2013 and any potentially eligible trials not already included are listed as 'awaiting classification.' SELECTION CRITERIA: Randomised controlled trials in which exercise (defined according to American College of Sports Medicine criteria) was compared to standard treatment, no treatment or a placebo treatment, pharmacological treatment, psychological treatment or other active treatment in adults (aged 18 and over) with depression, as defined by trial authors. We included cluster trials and those that randomised individuals. We excluded trials of postnatal depression. DATA COLLECTION AND ANALYSIS: Two review authors extracted data on primary and secondary outcomes at the end of the trial and end of follow-up (if available). We calculated effect sizes for each trial using Hedges' g method and a standardised mean difference (SMD) for the overall pooled effect, using a random-effects model risk ratio for dichotomous data. Where trials used a number of different tools to assess depression, we included the main outcome measure only in the meta-analysis. Where trials provided several 'doses' of exercise, we used data from the biggest 'dose' of exercise, and performed sensitivity analyses using the lower 'dose'. We performed subgroup analyses to explore the influence of method of diagnosis of depression (diagnostic interview or cut-off point on scale), intensity of exercise and the number of sessions of exercise on effect sizes. Two authors performed the 'Risk of bias' assessments. Our sensitivity analyses explored the influence of study quality on outcome. MAIN RESULTS: Thirty-nine trials (2326 participants) fulfilled our inclusion criteria, of which 37 provided data for meta-analyses. There were multiple sources of bias in many of the trials; randomisation was adequately concealed in 14 studies, 15 used intention-to-treat analyses and 12 used blinded outcome assessors. For the 35 trials (1356 participants) comparing exercise with no treatment or a control intervention, the pooled SMD for the primary outcome of depression at the end of treatment was -0.62 (95% confidence interval (CI) -0.81 to -0.42), indicating a moderate clinical effect. There was moderate heterogeneity (I² = 63%). When we included only the six trials (464 participants) with adequate allocation concealment, intention-to-treat analysis and blinded outcome assessment, the pooled SMD for this outcome was not statistically significant (-0.18, 95% CI -0.47 to 0.11). Pooled data from the eight trials (377 participants) providing long-term follow-up data on mood found a small effect in favour of exercise (SMD -0.33, 95% CI -0.63 to -0.03). Twenty-nine trials reported acceptability of treatment, three trials reported quality of life, none reported cost, and six reported adverse events. For acceptability of treatment (assessed by number of drop-outs during the intervention), the risk ratio was 1.00 (95% CI 0.97 to 1.04). Seven trials compared exercise with psychological therapy (189 participants), and found no significant difference (SMD -0.03, 95% CI -0.32 to 0.26). Four trials (n = 300) compared exercise with pharmacological treatment and found no significant difference (SMD -0.11, -0.34, 0.12). One trial (n = 18) reported that exercise was more effective than bright light therapy (MD -6.40, 95% CI -10.20 to -2.60). For each trial that was included, two authors independently assessed for sources of bias in accordance with the Cochrane Collaboration 'Risk of bias' tool. In exercise trials, there are inherent difficulties in blinding both those receiving the intervention and those delivering the intervention. Many trials used participant self-report rating scales as a method for post-intervention analysis, which also has the potential to bias findings. AUTHORS' CONCLUSIONS: Exercise is moderately more effective than a control intervention for reducing symptoms of depression, but analysis of methodologically robust trials only shows a smaller effect in favour of exercise. When compared to psychological or pharmacological therapies, exercise appears to be no more effective, though this conclusion is based on a few small trials.",
+      "biblio": {
+        "volume": "2026",
+        "issue": "1",
+        "firstPage": "CD004366",
+        "lastPage": "CD004366"
+      },
+      "authors": [
+        {
+          "name": "Andrew J Clegg",
+          "id": "https://openalex.org/A5069847534",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "University of Lancashire"
+          ],
+          "hIndex": 45,
+          "worksCount": 242
+        },
+        {
+          "name": "James Edward Hill",
+          "id": "https://openalex.org/A5041590917",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Lancashire"
+          ],
+          "hIndex": 19,
+          "worksCount": 172
+        },
+        {
+          "name": "Donncha S. Mullin",
+          "id": "https://openalex.org/A5015365444",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "NHS Lothian",
+            "University of Edinburgh"
+          ],
+          "hIndex": 13,
+          "worksCount": 36
+        },
+        {
+          "name": "Catherine Harris",
+          "id": "https://openalex.org/A5137319265",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Lancashire"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "C Smith",
+          "id": "https://openalex.org/A5016610399",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Lancashire"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Catherine Elizabeth Lightbody",
+          "id": "https://openalex.org/A5088501886",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Lancashire"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Kerry M. Dwan",
+          "id": "https://openalex.org/A5032242852",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of York"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Gary M. Cooney",
+          "id": "https://openalex.org/A5056756125",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "St. Patrick's Hospital"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Gillian Elizabeth Mead",
+          "id": "https://openalex.org/A5091307119",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Edinburgh"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Caroline Leigh Watkins",
+          "id": "https://openalex.org/A5033343224",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [
+            "University of Lancashire"
+          ],
+          "hIndex": 54,
+          "worksCount": 491
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S4210172715",
+        "name": "Cochrane Database of Systematic Reviews",
+        "issnL": "1361-6137",
+        "issns": [
+          "1361-6137",
+          "1464-780X",
+          "1465-184X",
+          "1465-1858",
+          "1469-493X"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Wiley",
+        "country": "GB",
+        "hIndex": 487,
+        "twoYrMeanCitedness": 5.08,
+        "worksCount": 25511,
+        "cites": 1869194,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Medicine (miscellaneous) — Q1",
+          "Pharmacology (medical) — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "green",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9721454/",
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1002/14651858.cd004366.pub7",
+      "crossref": {
+        "updates": [
+          {
+            "type": "new_version",
+            "doi": "10.1002/14651858.cd004366.pub6",
+            "label": "New version",
+            "updated": "2026-01-08T00:00:00Z"
+          }
+        ],
+        "relations": {},
+        "citedBy": 23,
+        "publisher": "Wiley"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1161/cir.0000000000000440",
+      "note": "",
+      "openalexId": "https://openalex.org/W2511876639",
+      "title": "Sedentary Behavior and Cardiovascular Morbidity and Mortality: A Science Advisory From the American Heart Association",
+      "year": 2016,
+      "date": "2016-08-15",
+      "type": "review",
+      "cites": 899,
+      "isRetracted": false,
+      "abstract": "Epidemiological evidence is accumulating that indicates greater time spent in sedentary behavior is associated with all-cause and cardiovascular morbidity and mortality in adults such that some countries have disseminated broad guidelines that recommend minimizing sedentary behaviors. Research examining the possible deleterious consequences of excess sedentary behavior is rapidly evolving, with the epidemiology-based literature ahead of potential biological mechanisms that might explain the observed associations. This American Heart Association science advisory reviews the current evidence on sedentary behavior in terms of assessment methods, population prevalence, determinants, associations with cardiovascular disease incidence and mortality, potential underlying mechanisms, and interventions. Recommendations for future research on this emerging cardiovascular health topic are included. Further evidence is required to better inform public health interventions and future quantitative guidelines on sedentary behavior and cardiovascular health outcomes.",
+      "biblio": {
+        "volume": "134",
+        "issue": "13",
+        "firstPage": "e262",
+        "lastPage": "e279"
+      },
+      "authors": [
+        {
+          "name": "Deborah Rohm Young",
+          "id": "https://openalex.org/A5083430178",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": 63,
+          "worksCount": 299
+        },
+        {
+          "name": "Marie‐France Hivert",
+          "id": "https://openalex.org/A5054864150",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": 89,
+          "worksCount": 732
+        },
+        {
+          "name": "Sofiya Alhassan",
+          "id": "https://openalex.org/A5031811501",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": 23,
+          "worksCount": 98
+        },
+        {
+          "name": "Sarah M. Camhi",
+          "id": "https://openalex.org/A5057969033",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Jane F. Ferguson",
+          "id": "https://openalex.org/A5078392652",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Peter Todd Katzmarzyk",
+          "id": "https://openalex.org/A5068517389",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Cora Elizabeth Lewis",
+          "id": "https://openalex.org/A5069988352",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Neville G. Owen",
+          "id": "https://openalex.org/A5081875119",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Cynthia K. Perry",
+          "id": "https://openalex.org/A5062817095",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Juned Siddique",
+          "id": "https://openalex.org/A5052400786",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": null,
+          "worksCount": null
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S116251202",
+        "name": "Circulation",
+        "issnL": "0009-7322",
+        "issns": [
+          "0009-7322",
+          "1524-4539"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Lippincott Williams & Wilkins",
+        "country": "US",
+        "hIndex": 894,
+        "twoYrMeanCitedness": 2.57,
+        "worksCount": 125537,
+        "cites": 6675393,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Cardiology and Cardiovascular Medicine — Q1",
+          "Physiology (medical) — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "closed",
+        "url": null,
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1161/cir.0000000000000440",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 633,
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.7326/m17-0212",
+      "note": "",
+      "openalexId": "https://openalex.org/W2754072676",
+      "title": "Patterns of Sedentary Behavior and Mortality in U.S. Middle-Aged and Older Adults: A National Cohort Study",
+      "year": 2017,
+      "date": "2017-09-11",
+      "type": "article",
+      "cites": 807,
+      "isRetracted": false,
+      "abstract": "BACKGROUND: Excessive sedentary time is ubiquitous in Western societies. Previous studies have relied on self-reporting to evaluate the total volume of sedentary time as a prognostic risk factor for mortality and have not examined whether the manner in which sedentary time is accrued (in short or long bouts) carries prognostic relevance. OBJECTIVE: To examine the association between objectively measured sedentary behavior (its total volume and accrual in prolonged, uninterrupted bouts) and all-cause mortality. DESIGN: Prospective cohort study. SETTING: Contiguous United States. PARTICIPANTS: 7985 black and white adults aged 45 years or older. MEASUREMENTS: Sedentary time was measured using a hip-mounted accelerometer. Prolonged, uninterrupted sedentariness was expressed as mean sedentary bout length. Hazard ratios (HRs) were calculated comparing quartiles 2 through 4 to quartile 1 for each exposure (quartile cut points: 689.7, 746.5, and 799.4 min/d for total sedentary time; 7.7, 9.6, and 12.4 min/bout for sedentary bout duration) in models that included moderate to vigorous physical activity. RESULTS: Over a median follow-up of 4.0 years, 340 participants died. In multivariable-adjusted models, greater total sedentary time (HR, 1.22 [95% CI, 0.74 to 2.02]; HR, 1.61 [CI, 0.99 to 2.63]; and HR, 2.63 [CI, 1.60 to 4.30]; P for trend < 0.001) and longer sedentary bout duration (HR, 1.03 [CI, 0.67 to 1.60]; HR, 1.22 [CI, 0.80 to 1.85]; and HR, 1.96 [CI, 1.31 to 2.93]; P for trend < 0.001) were both associated with a higher risk for all-cause mortality. Evaluation of their joint association showed that participants classified as high for both sedentary characteristics (high sedentary time [≥12.5 h/d] and high bout duration [≥10 min/bout]) had the greatest risk for death. LIMITATION: Participants may not be representative of the general U.S. population. CONCLUSION: Both the total volume of sedentary time and its accrual in prolonged, uninterrupted bouts are associated with all-cause mortality, suggesting that physical activity guidelines should target reducing and interrupting sedentary time to reduce risk for death. PRIMARY FUNDING SOURCE: National Institutes of Health.",
+      "biblio": {
+        "volume": "167",
+        "issue": "7",
+        "firstPage": "465",
+        "lastPage": "475"
+      },
+      "authors": [
+        {
+          "name": "Keith M. Diaz",
+          "id": "https://openalex.org/A5072956107",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "Medical University of South Carolina",
+            "University of South Carolina"
+          ],
+          "hIndex": 43,
+          "worksCount": 242
+        },
+        {
+          "name": "Virginia J. Howard",
+          "id": "https://openalex.org/A5082076462",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Medical University of South Carolina",
+            "University of South Carolina"
+          ],
+          "hIndex": 103,
+          "worksCount": 857
+        },
+        {
+          "name": "Brent E. Hutto",
+          "id": "https://openalex.org/A5083700571",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Medical University of South Carolina",
+            "University of South Carolina"
+          ],
+          "hIndex": 35,
+          "worksCount": 95
+        },
+        {
+          "name": "Natalie Colabianchi",
+          "id": "https://openalex.org/A5030947434",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Medical University of South Carolina",
+            "University of South Carolina"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "John E. Vena",
+          "id": "https://openalex.org/A5025359962",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Medical University of South Carolina",
+            "University of South Carolina"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Monika M. Safford",
+          "id": "https://openalex.org/A5030383200",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Medical University of South Carolina",
+            "University of South Carolina"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Steven N. Blair",
+          "id": "https://openalex.org/A5105003630",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Medical University of South Carolina",
+            "University of South Carolina"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Steven P. Hooker",
+          "id": "https://openalex.org/A5051956762",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [
+            "Medical University of South Carolina",
+            "University of South Carolina"
+          ],
+          "hIndex": 49,
+          "worksCount": 223
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S119722071",
+        "name": "Annals of Internal Medicine",
+        "issnL": "0003-4819",
+        "issns": [
+          "0003-4819",
+          "1539-3704"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "American College of Physicians",
+        "country": "US",
+        "hIndex": 630,
+        "twoYrMeanCitedness": 4.91,
+        "worksCount": 62758,
+        "cites": 2971137,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Internal Medicine — Q1",
+          "Medicine (miscellaneous) — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "green",
+        "url": "https://europepmc.org/articles/PMC5961729",
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.7326/m17-0212",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 493,
+        "publisher": "American College of Physicians"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1176/appi.ajp.2017.16111223",
+      "note": "",
+      "openalexId": "https://openalex.org/W2762311171",
+      "title": "Exercise and the Prevention of Depression: Results of the HUNT Cohort Study",
+      "year": 2017,
+      "date": "2017-10-03",
+      "type": "article",
+      "cites": 666,
+      "isRetracted": false,
+      "abstract": "OBJECTIVE: The purpose of the present study was to address 1) whether exercise provides protection against new-onset depression and anxiety and 2) if so, the intensity and amount of exercise required to gain protection and, lastly, 3) the mechanisms that underlie any association. METHOD: A \"healthy\" cohort of 33,908 adults, selected on the basis of having no symptoms of common mental disorder or limiting physical health conditions, was prospectively followed for 11 years. Validated measures of exercise, depression, anxiety, and a range of potential confounding and mediating factors were collected. RESULTS: Undertaking regular leisure-time exercise was associated with reduced incidence of future depression but not anxiety. The majority of this protective effect occurred at low levels of exercise and was observed regardless of intensity. After adjustment for confounders, the population attributable fraction suggests that, assuming the relationship is causal, 12% of future cases of depression could have been prevented if all participants had engaged in at least 1 hour of physical activity each week. The social and physical health benefits of exercise explained a small proportion of the protective effect. Previously proposed biological mechanisms, such as alterations in parasympathetic vagal tone, did not appear to have a role in explaining the protection against depression. CONCLUSIONS: Regular leisure-time exercise of any intensity provides protection against future depression but not anxiety. Relatively modest changes in population levels of exercise may have important public mental health benefits and prevent a substantial number of new cases of depression.",
+      "biblio": {
+        "volume": "175",
+        "issue": "1",
+        "firstPage": "28",
+        "lastPage": "36"
+      },
+      "authors": [
+        {
+          "name": "Samuel B. Harvey",
+          "id": "https://openalex.org/A5066131206",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "Norwegian Institute of Public Health",
+            "Black Dog Institute"
+          ],
+          "hIndex": 64,
+          "worksCount": 246
+        },
+        {
+          "name": "Simon Nygaard Øverland",
+          "id": "https://openalex.org/A5038819524",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Norwegian Institute of Public Health",
+            "Black Dog Institute"
+          ],
+          "hIndex": 64,
+          "worksCount": 215
+        },
+        {
+          "name": "Stephani L. Hatch",
+          "id": "https://openalex.org/A5048959863",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Norwegian Institute of Public Health",
+            "Black Dog Institute"
+          ],
+          "hIndex": 61,
+          "worksCount": 251
+        },
+        {
+          "name": "Simon C. Wessely",
+          "id": "https://openalex.org/A5091639078",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Norwegian Institute of Public Health",
+            "Black Dog Institute"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Arnstein Mykletun",
+          "id": "https://openalex.org/A5005088237",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Norwegian Institute of Public Health",
+            "Black Dog Institute"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Matthew H. Hotopf",
+          "id": "https://openalex.org/A5000331489",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [
+            "Norwegian Institute of Public Health",
+            "Black Dog Institute"
+          ],
+          "hIndex": 127,
+          "worksCount": 1010
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S116025658",
+        "name": "American Journal of Psychiatry",
+        "issnL": "0002-953X",
+        "issns": [
+          "0002-953X",
+          "1535-7228"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "American Psychiatric Association",
+        "country": "US",
+        "hIndex": 568,
+        "twoYrMeanCitedness": 8.71,
+        "worksCount": 47682,
+        "cites": 2208243,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Psychiatry and Mental Health — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "bronze",
+        "url": "https://doi.org/10.1176/appi.ajp.2017.16111223",
+        "pdf": "https://ajp.psychiatryonline.org/doi/pdf/10.1176/appi.ajp.2017.16111223"
+      },
+      "primaryUrl": "https://doi.org/10.1176/appi.ajp.2017.16111223",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 422,
+        "publisher": "American Psychiatric Association Publishing"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.3390/ijerph19020874",
+      "note": "",
+      "openalexId": "https://openalex.org/W4206425173",
+      "title": "A Review on Aging, Sarcopenia, Falls, and Resistance Training in Community-Dwelling Older Adults",
+      "year": 2022,
+      "date": "2022-01-13",
+      "type": "review",
+      "cites": 585,
+      "isRetracted": false,
+      "abstract": "As aging continues to grow in our society, sarcopenia and associated fall risk is considered a public health problem since falling is the third cause of chronic disability. Falls are negatively related to functionality and independence and positively associated with morbidity and mortality. The cost of treatment of secondary injuries related to falls is high. For example, one in ten fall incidents leads to bone fractures and several other comorbidities. As demonstrated by several experimental studies, adopting a more active lifestyle is critical for reducing the number of fall episodes and their consequences. Therefore, it is essential to debate the proven physical exercise methods to reduce falls and fall-related effects. Since muscle mass, muscle strength, bone density, and cartilage function may play significant roles in daily activities, resistance training may positively and significantly affect the elderly. This narrative review aimed to examine current evidence on existing resistance training using resistance machines and bodyweight or low-cost equipment for the elderly and how they are related to falls and fall-related consequences. We provide theoretical links between aging, sarcopenia, and falls linking to resistance training and offer practical suggestions to exercise professionals seeking to promote regular physical exercise to promote quality of life in this population. Exercise programs focusing on strength may significantly influence muscle mass and muscle strength, minimizing functional decline and risk of falling. Resistance training programs should be customized to each elderly according to age, sex, and other fundamental and individual aspects. This narrative review provides evidence to support recommendations for practical resistance training in the elderly related to intensity and volume. A properly designed resistance training program with adequate instructions and technique is safe for the elderly. It should include an individualized approach based on existing equipment (i.e., body weight, resistance machines). Existing literature shows that exercise performance towards 2-3 sets of 1-2 exercises per major muscle group, performing 5-8 repetitions or achieving intensities of 50-80% of 1RM, 2-3 times per week should be recommended, followed by training principles such as periodization and progression. Bearing this in mind, health and exercise professionals should combine efforts focusing on efficient strategies to reduce falls among the elderly and promote higher experiences of well-being at advanced stages in life.",
+      "biblio": {
+        "volume": "19",
+        "issue": "2",
+        "firstPage": "874",
+        "lastPage": null
+      },
+      "authors": [
+        {
+          "name": "Filipe Fernandes Rodrigues",
+          "id": "https://openalex.org/A5076969172",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "Universidade de Leiria e Oeste",
+            "Life Quality Research Centre"
+          ],
+          "hIndex": 36,
+          "worksCount": 169
+        },
+        {
+          "name": "Christophe Domingos",
+          "id": "https://openalex.org/A5053340045",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Life Quality Research Centre"
+          ],
+          "hIndex": 11,
+          "worksCount": 28
+        },
+        {
+          "name": "Diogo Monteiro",
+          "id": "https://openalex.org/A5049155230",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Universidade de Leiria e Oeste",
+            "Centro de Investigação em Desporto Saúde e Desenvolvimento Humano"
+          ],
+          "hIndex": 43,
+          "worksCount": 343
+        },
+        {
+          "name": "Pedro Morouço",
+          "id": "https://openalex.org/A5081725895",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "Universidade de Leiria e Oeste"
+          ],
+          "hIndex": 35,
+          "worksCount": 236
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S15239247",
+        "name": "International Journal of Environmental Research and Public Health",
+        "issnL": "1660-4601",
+        "issns": [
+          "1660-4601",
+          "1661-7827"
+        ],
+        "type": "journal",
+        "isOa": true,
+        "inDoaj": false,
+        "publisher": "Multidisciplinary Digital Publishing Institute",
+        "country": "CH",
+        "hIndex": 386,
+        "twoYrMeanCitedness": 6.77,
+        "worksCount": 66961,
+        "cites": 2432579,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Public Health, Environmental and Occupational Health — Q1",
+          "Health, Toxicology and Mutagenesis — Q2",
+          "Pollution — Q2"
+        ]
+      },
+      "openAccess": {
+        "status": "gold",
+        "url": "https://doi.org/10.3390/ijerph19020874",
+        "pdf": "https://www.mdpi.com/1660-4601/19/2/874/pdf?version=1642074633"
+      },
+      "primaryUrl": "https://doi.org/10.3390/ijerph19020874",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 325,
+        "publisher": "MDPI AG"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1177/2047487319850718",
+      "note": "",
+      "openalexId": "https://openalex.org/W2946651999",
+      "title": "The association of resistance training with mortality: A systematic review and meta-analysis",
+      "year": 2019,
+      "date": "2019-05-19",
+      "type": "review",
+      "cites": 263,
+      "isRetracted": false,
+      "abstract": "BACKGROUND: The benefits of aerobic exercise are well-studied; there is no consensus on the association between resistance training and major adverse cardiovascular outcomes. This systematic review and meta-analysis aimed to address this issue. DESIGN AND METHODS: We searched for randomized trials and cohort studies that evaluated the association between resistance training and mortality and cardiovascular events. Two investigators screened the identified abstracts and full-texts independently and in duplicate. Cochrane tools were used to assess the risk of bias. We calculated hazard ratios and 95% confidence intervals using random effect models. RESULTS: From the 1430 studies identified, 11 (one randomized trial and 10 cohort studies) met the inclusion criteria, totaling 370,256 participants with mean follow-up of 8.85 years. The meta-analysis showed that, compared with no exercise, resistance training was associated with 21% (hazard ratio (95% confidence interval (CI)), 0.79 (0.69-0.91)) and 40% (hazard ratio (95% CI), 0.60 (0.49-0.72)) lower all-cause mortality alone and when combined with aerobic exercise, respectively. Furthermore, resistance training had a borderline association with lower cardiovascular mortality (hazard ratio (95% CI), 0.83 (0.67-1.03)). In addition, resistance training showed no significant association with cancer mortality. Risk of bias was low to intermediate in the included studies. One cohort study looked at the effect of resistance training on coronary heart disease events in men and found a 23% risk reduction (risk ratio, 0.77, CI: 0.61-0.98). CONCLUSION: Resistance training is associated with lower mortality and appears to have an additive effect when combined with aerobic exercise. There are insufficient data to determine the potential beneficial effect of resistance training on non-fatal events or the effect of substituting aerobic exercise with resistance training.",
+      "biblio": {
+        "volume": "26",
+        "issue": "15",
+        "firstPage": "1647",
+        "lastPage": "1665"
+      },
+      "authors": [
+        {
+          "name": "Farzane Saeidifard",
+          "id": "https://openalex.org/A5050887442",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "Mayo Clinic"
+          ],
+          "hIndex": 11,
+          "worksCount": 49
+        },
+        {
+          "name": "José R. Medina‐Inojosa",
+          "id": "https://openalex.org/A5083715084",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Mayo Clinic"
+          ],
+          "hIndex": 40,
+          "worksCount": 267
+        },
+        {
+          "name": "Colin P. West",
+          "id": "https://openalex.org/A5065992780",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Mayo Clinic"
+          ],
+          "hIndex": 85,
+          "worksCount": 291
+        },
+        {
+          "name": "Thomas Patrick Olson",
+          "id": "https://openalex.org/A5078998559",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Mayo Clinic"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Virend Kristen Somers",
+          "id": "https://openalex.org/A5084645609",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Mayo Clinic"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Amanda R. Bonikowske",
+          "id": "https://openalex.org/A5089038989",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Mayo Clinic"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Larry J. Prokop",
+          "id": "https://openalex.org/A5073495332",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Mayo Clinic"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Manlio Vinciguerra",
+          "id": "https://openalex.org/A5069528663",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "International Clinical Research Center, St. Anne's University Hospital Brno",
+            "St. Anne's University Hospital Brno"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Francisco Alejandro López-Jiménez",
+          "id": "https://openalex.org/A5001963115",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "Mayo Clinic"
+          ],
+          "hIndex": 96,
+          "worksCount": 793
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S201064403",
+        "name": "European Journal of Preventive Cardiology",
+        "issnL": "2047-4873",
+        "issns": [
+          "2047-4873",
+          "2047-4881"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Oxford University Press",
+        "country": "GB",
+        "hIndex": 146,
+        "twoYrMeanCitedness": 3.42,
+        "worksCount": 8299,
+        "cites": 143905,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Cardiology and Cardiovascular Medicine — Q1",
+          "Epidemiology — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "closed",
+        "url": null,
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1177/2047487319850718",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 192,
+        "publisher": "Oxford University Press (OUP)"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1016/j.amepre.2022.03.020",
+      "note": "",
+      "openalexId": "https://openalex.org/W4280529837",
+      "title": "Resistance Training and Mortality Risk: A Systematic Review and Meta-Analysis",
+      "year": 2022,
+      "date": "2022-05-20",
+      "type": "review",
+      "cites": 146,
+      "isRetracted": false,
+      "abstract": "Introduction This study aimed to systematically review and meta-analyze the relationship between resistance training and all-cause, cardiovascular disease, and cancer mortality. Methods Systematic review and meta-analysis following PRISMA guidelines (International Prospective Register of Systematic Reviews Registration Number CRD42019136654) was conducted. MEDLINE (OVID), Embase, Emcare, SPORTDiscus, The Cochrane Library, and SCOPUS were searched from inception to June 6, 2021. Included studies reported resistance training as the exposure and all-cause mortality, cardiovascular disease‒specific mortality, and/or cancer-specific mortality as outcome/s. Only studies conducted among nonclinical adult populations (aged ≥18 years) and written in English were included. Results A total of 10 studies were included in the meta-analyses. Compared with undertaking no resistance training, undertaking any amount of resistance training reduced the risk of all-cause mortality by 15% (RR of 6 studies=0.85; 95% CI=0.77, 0.93), cardiovascular disease mortality by 19% (RR of 4 studies=0.81; 95% CI=0.66, 1.00), and cancer mortality by 14% (RR of 5 studies=0.86; 95% CI=0.78, 0.95). A dose-response meta-analysis of 4 studies suggested a nonlinear relationship between resistance training and the risk of all-cause mortality. A maximum risk reduction of 27% was observed at around 60 minutes per week of resistance training (RR=0.74; 95% CI=0.64, 0.86). Mortality risk reductions diminished at higher volumes. Discussion This systematic review and meta-analysis provides the strongest evidence to date that resistance training is associated with reduced risk of all-cause, cardiovascular disease, and cancer-specific mortality. More research is needed to determine whether any potential mortality benefits gained from resistance training diminish at higher volumes.",
+      "biblio": {
+        "volume": "63",
+        "issue": "2",
+        "firstPage": "277",
+        "lastPage": "285"
+      },
+      "authors": [
+        {
+          "name": "Prathiyankara Shailendra",
+          "id": "https://openalex.org/A5069763696",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "University of South Australia"
+          ],
+          "hIndex": 2,
+          "worksCount": 4
+        },
+        {
+          "name": "Katherine Lorraine Baldock",
+          "id": "https://openalex.org/A5011388351",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of South Australia"
+          ],
+          "hIndex": 21,
+          "worksCount": 65
+        },
+        {
+          "name": "Lok Sze Katrina Li",
+          "id": "https://openalex.org/A5020512241",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of South Australia"
+          ],
+          "hIndex": 18,
+          "worksCount": 39
+        },
+        {
+          "name": "Jason A. Bennie",
+          "id": "https://openalex.org/A5065297795",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Southern Queensland"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Terry Boyle",
+          "id": "https://openalex.org/A5011232720",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "University of South Australia"
+          ],
+          "hIndex": 36,
+          "worksCount": 153
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S195759676",
+        "name": "American Journal of Preventive Medicine",
+        "issnL": "0749-3797",
+        "issns": [
+          "0749-3797",
+          "1873-2607"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Elsevier BV",
+        "country": "NL",
+        "hIndex": 344,
+        "twoYrMeanCitedness": 4.72,
+        "worksCount": 10206,
+        "cites": 671153,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Epidemiology — Q1",
+          "Public Health, Environmental and Occupational Health — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "closed",
+        "url": null,
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1016/j.amepre.2022.03.020",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 104,
+        "publisher": "Elsevier BV"
+      },
+      "abstractSource": "Europe PMC"
+    },
+    {
+      "doi": "10.1139/apnm-2020-0245",
+      "note": "",
+      "openalexId": "https://openalex.org/W3093313712",
+      "title": "Resistance training and health in adults: an overview of systematic reviews",
+      "year": 2020,
+      "date": "2020-10-01",
+      "type": "review",
+      "cites": 134,
+      "isRetracted": false,
+      "abstract": "The objective of this overview of systematic reviews was to determine the benefits and harms of resistance training (RT) on health outcomes in adults aged 18 years or older, compared with not participating in RT. Four electronic databases were searched in February 2019 for systematic reviews published in the past 10 years. Eligibility criteria were determined a priori for population (community dwelling adults), intervention (exclusively RT), comparator (no RT or different doses of RT), and health outcomes (critical: mortality, physical functioning, health-related quality of life, and adverse events; important: cardiovascular disease, type 2 diabetes mellitus, mental health, brain health, cognitive function, cancer, fall-related injuries or falls, and bone health). We selected 1 review per outcome and we used the GRADE process to assess the strength of evidence. We screened 2089 records and 375 full-text articles independently, in duplicate. Eleven systematic reviews were included, representing 364 primary studies and 382 627 unique participants. RT was associated with a reduction in all-cause mortality and cardiovascular disease incidence, and an improvement in physical functioning. Effects on health-related quality of life or cognitive function were less certain. Adverse events were not consistently monitored or reported in RT studies, but serious adverse events were not common. Systematic reviews for the remaining important health outcomes could not be identified. Overall, RT training improved health outcomes in adults and the benefits outweighed the harms. (PROSPERO registration no.: CRD42019121641.) Novelty This overview was required to inform whether there was new evidence to support changes to the recommended guidelines for resistance training.",
+      "biblio": {
+        "volume": "45",
+        "issue": "10 (Suppl. 2)",
+        "firstPage": "S165",
+        "lastPage": "S179"
+      },
+      "authors": [
+        {
+          "name": "Rasha El-Kotob",
+          "id": "https://openalex.org/A5033495938",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "University Health Network",
+            "University of Waterloo"
+          ],
+          "hIndex": 9,
+          "worksCount": 33
+        },
+        {
+          "name": "Matteo Ponzano",
+          "id": "https://openalex.org/A5021347253",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Waterloo"
+          ],
+          "hIndex": 17,
+          "worksCount": 63
+        },
+        {
+          "name": "Jean‐Philippe Chaput",
+          "id": "https://openalex.org/A5040084323",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Children's Hospital of Eastern Ontario"
+          ],
+          "hIndex": 104,
+          "worksCount": 564
+        },
+        {
+          "name": "Ian Janssen",
+          "id": "https://openalex.org/A5009123832",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Queen's University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Michelle E. Kho",
+          "id": "https://openalex.org/A5073865207",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "McMaster University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Veronica Joan Poitras",
+          "id": "https://openalex.org/A5052922671",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Robert R. Ross",
+          "id": "https://openalex.org/A5035023003",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Queen's University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Amanda Ross‐White",
+          "id": "https://openalex.org/A5005851972",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Queen's University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Travis John Saunders",
+          "id": "https://openalex.org/A5078925863",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Prince Edward Island"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Lora M. Giangregorio",
+          "id": "https://openalex.org/A5040569546",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "University of Waterloo",
+            "Research Institute for Aging"
+          ],
+          "hIndex": 54,
+          "worksCount": 279
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S173941543",
+        "name": "Applied Physiology, Nutrition, and Metabolism",
+        "issnL": "1715-5312",
+        "issns": [
+          "1715-5312",
+          "1715-5320"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Canadian Science Publishing",
+        "country": "CA",
+        "hIndex": 146,
+        "twoYrMeanCitedness": 3.34,
+        "worksCount": 3554,
+        "cites": 143132,
+        "quartile": "Q2",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Endocrinology, Diabetes and Metabolism — Q2",
+          "Medicine (miscellaneous) — Q2",
+          "Nutrition and Dietetics — Q2",
+          "Physiology — Q2",
+          "Physiology (medical) — Q2",
+          "Sports Science — Q3"
+        ]
+      },
+      "openAccess": {
+        "status": "hybrid",
+        "url": "https://doi.org/10.1139/apnm-2020-0245",
+        "pdf": "https://cdnsciencepub.com/doi/pdf/10.1139/apnm-2020-0245"
+      },
+      "primaryUrl": "https://doi.org/10.1139/apnm-2020-0245",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 85,
+        "publisher": "Canadian Science Publishing"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1136/bjsports-2021-104876",
+      "note": "",
+      "openalexId": "https://openalex.org/W4206495747",
+      "title": "Cardiorespiratory fitness and mortality from all causes, cardiovascular disease and cancer: dose–response meta-analysis of cohort studies",
+      "year": 2022,
+      "date": "2022-01-12",
+      "type": "review",
+      "cites": 151,
+      "isRetracted": false,
+      "abstract": "OBJECTIVE: Current evidence of the associations between cardiorespiratory fitness (CRF) and mortality is limited. We performed a meta-analysis to assess the dose-response association of CRF with mortality from all causes, cardiovascular disease (CVD) and cancer in healthy population. METHODS: PubMed, EMBASE and Web of Science were searched up to 26 December 2019 for reports of cohort studies giving risk estimates for all-cause, CVD and cancer mortality by level of CRF. Cohort studies were included if CRF was assessed by an exercise stress test and reported as at least three levels or per incremental increase, and the association of CRF with all-cause, CVD and cancer mortality was evaluated. Generalised least-squares regression models were used to assess the quantitative relation of CRF with all-cause, CVD and cancer mortality. RESULTS: 34 cohort studies were eligible for the meta-analysis. The pooled relative risks (RRs) for all-cause, CVD and cancer mortality per one-metabolic equivalent increase in CRF were 0.88 (95% CI 0.83 to 0.93), 0.87 (95% CI0.83 to 0.91) and 0.93 (95% CI 0.91 to 0.96), respectively. As compared with lowest CRF, with intermediate CRF, the summary RRs for all-cause, CVD and cancer mortality were 0.67 (95% CI 0.61 to 0.74), 0.60 (95% CI 0.51 to 0.69) and 0.76 (95% CI 0.69 to 0.84), respectively, and with highest CRF were 0.47 (95% CI 0.39 to 0.56), 0.49 (95% CI 0.42 to 0.56) and 0.57 (95% CI 0.46 to 0.70), respectively. CONCLUSION: Our analysis showed inverse dose-response associations of CRF with all-cause, CVD and cancer mortality, which provides evidence for public health recommendations for preventing all-cause, CVD and cancer mortality. PROSPERO REGISTRATION NUMBER: CRD42020208883.",
+      "biblio": {
+        "volume": "56",
+        "issue": "13",
+        "firstPage": "733",
+        "lastPage": "739"
+      },
+      "authors": [
+        {
+          "name": "Minghui Han",
+          "id": null,
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "Zhengzhou University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Ranran Qie",
+          "id": "https://openalex.org/A5065814178",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Zhengzhou University"
+          ],
+          "hIndex": 27,
+          "worksCount": 82
+        },
+        {
+          "name": "Xuezhong Shi",
+          "id": null,
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Zhengzhou University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Yongli Yang",
+          "id": null,
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Zhengzhou University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Jie Lu",
+          "id": null,
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Zhengzhou University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Fulan Hu",
+          "id": null,
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Shenzhen University",
+            "Shenzhen University Health Science Center"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Ming Zhang",
+          "id": "https://openalex.org/A5100447254",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Shenzhen University",
+            "Shenzhen University Health Science Center"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Zhenzhong Zhang",
+          "id": null,
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Zhengzhou University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Dongsheng Hu",
+          "id": null,
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Zhengzhou University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Yang Zhao",
+          "id": null,
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "Zhengzhou University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S136578784",
+        "name": "British Journal of Sports Medicine",
+        "issnL": "0306-3674",
+        "issns": [
+          "0306-3674",
+          "1473-0480"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "BMJ",
+        "country": "GB",
+        "hIndex": 362,
+        "twoYrMeanCitedness": 5.15,
+        "worksCount": 13951,
+        "cites": 748181,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Medicine (miscellaneous) — Q1",
+          "Orthopedics and Sports Medicine — Q1",
+          "Physical Therapy, Sports Therapy and Rehabilitation — Q1",
+          "Sports Science — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "closed",
+        "url": null,
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1136/bjsports-2021-104876",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 117,
+        "publisher": "BMJ"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1016/j.mayocp.2022.02.029",
+      "note": "",
+      "openalexId": "https://openalex.org/W4280489349",
+      "title": "Objectively Assessed Cardiorespiratory Fitness and All-Cause Mortality Risk: An Updated Meta-analysis of 37 Cohort Studies Involving 2,258,029 Participants",
+      "year": 2022,
+      "date": "2022-05-11",
+      "type": "review",
+      "cites": 245,
+      "isRetracted": false,
+      "abstract": "Objective To detail the magnitude and specificity of the association between cardiorespiratory fitness (CRF) and all-cause mortality risk. Methods Cohort studies with at least 1 year of follow-up were sought from inception until December 2021 in MEDLINE, Embase, Web of Science, and a manual search of relevant articles. Relative risks (RRs) with 95% CIs were pooled using random-effects models. Quality of the evidence was assessed using the Grading of Recommendations Assessment, Development and Evaluation tool. Results A total of 37 unique studies comprising of 2,258,029 participants with 108,613 all-cause mortality events were eligible. The pooled multivariable-adjusted RR for all-cause mortality comparing the top vs bottom tertiles of CRF levels was 0.55 (95% CI, 0.50 to 0.61). When CRF was expressed in metabolic equivalent task (MET) units, the corresponding pooled RR was 0.56 (95% CI, 0.50 to 0.62). For every 1-MET increase in CRF, the RR for all-cause mortality was 0.89 (95% CI, 0.86 to 0.92). Strength of the association did not differ by publication year, age, sex, follow-up duration, CRF assessment method, or risk of bias. Conclusion Aggregate analysis of observational cohort studies confirms a strong inverse and independent association between CRF and all-cause mortality risk. The results suggest that guideline bodies should consider the inclusion of CRF in standard risk panels for mortality risk assessment.",
+      "biblio": {
+        "volume": "97",
+        "issue": "6",
+        "firstPage": "1054",
+        "lastPage": "1073"
+      },
+      "authors": [
+        {
+          "name": "Jari Antero Laukkanen",
+          "id": "https://openalex.org/A5053917493",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "University of Eastern Finland",
+            "Central Finland Health Care District"
+          ],
+          "hIndex": 78,
+          "worksCount": 578
+        },
+        {
+          "name": "Nzechukwu Michael Isiozor",
+          "id": "https://openalex.org/A5006171640",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Eastern Finland"
+          ],
+          "hIndex": 13,
+          "worksCount": 33
+        },
+        {
+          "name": "Setor Kwadzo Kunutsor",
+          "id": "https://openalex.org/A5070151669",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [
+            "University Hospitals Bristol NHS Foundation Trust",
+            "Southmead Hospital"
+          ],
+          "hIndex": 84,
+          "worksCount": 541
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S58241369",
+        "name": "Mayo Clinic Proceedings",
+        "issnL": "0025-6196",
+        "issns": [
+          "0025-6196",
+          "1942-5546"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Elsevier BV",
+        "country": "GB",
+        "hIndex": 309,
+        "twoYrMeanCitedness": 2.88,
+        "worksCount": 24855,
+        "cites": 667754,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Medicine (miscellaneous) — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "green",
+        "url": "https://research-information.bris.ac.uk/en/publications/2bb83f42-47e2-4c97-b5df-35efd3029659",
+        "pdf": "https://research-information.bris.ac.uk/ws/files/314942003/CRF_Mortality_Final.pdf"
+      },
+      "primaryUrl": "https://doi.org/10.1016/j.mayocp.2022.02.029",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 227,
+        "publisher": "Elsevier BV"
+      },
+      "abstractSource": "Europe PMC"
+    },
+    {
+      "doi": "10.1136/bjsports-2021-104046",
+      "note": "",
+      "openalexId": "https://openalex.org/W3173761420",
+      "title": "Sleep and physical activity in relation to all-cause, cardiovascular disease and cancer mortality risk",
+      "year": 2021,
+      "date": "2021-06-29",
+      "type": "article",
+      "cites": 367,
+      "isRetracted": false,
+      "abstract": "OBJECTIVES: Although both physical inactivity and poor sleep are deleteriously associated with mortality, the joint effects of these two behaviours remain unknown. This study aimed to investigate the joint association of physical activity (PA) and sleep with all-cause and cause-specific mortality risks. METHODS: 380 055 participants aged 55.9 (8.1) years (55% women) from the UK Biobank were included. Baseline PA levels were categorised as high, medium, low and no moderate-to-vigorous PA (MVPA) based on current public health guidelines. We categorised sleep into healthy, intermediate and poor with an established composited sleep score of chronotype, sleep duration, insomnia, snoring and daytime sleepiness. We derived 12 PA-sleep combinations, accordingly. Mortality risks were ascertained to May 2020 for all-cause, total cardiovascular disease (CVD), CVD subtypes (coronary heart disease, haemorrhagic stroke, ischaemic stroke), as well as total cancer and lung cancer. RESULTS: After an average follow-up of 11.1 years, sleep scores showed dose-response associations with all-cause, total CVD and ischaemic stroke mortality. Compared with high PA-healthy sleep group (reference), the no MVPA-poor sleep group had the highest mortality risks for all-cause (HR (95% CIs), (1.57 (1.35 to 1.82)), total CVD (1.67 (1.27 to 2.19)), total cancer (1.45 (1.18 to 1.77)) and lung cancer (1.91 (1.30 to 2.81))). The deleterious associations of poor sleep with all outcomes, except for stroke, was amplified with lower PA. CONCLUSION: The detrimental associations of poor sleep with all-cause and cause-specific mortality risks are exacerbated by low PA, suggesting likely synergistic effects. Our study supports the need to target both behaviours in research and clinical practice.",
+      "biblio": {
+        "volume": "56",
+        "issue": "13",
+        "firstPage": "718",
+        "lastPage": "724"
+      },
+      "authors": [
+        {
+          "name": "Bo‐Huei Huang",
+          "id": "https://openalex.org/A5020112962",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "The University of Sydney"
+          ],
+          "hIndex": 16,
+          "worksCount": 33
+        },
+        {
+          "name": "Mitch J. Duncan",
+          "id": "https://openalex.org/A5087058777",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Newcastle Australia"
+          ],
+          "hIndex": 59,
+          "worksCount": 344
+        },
+        {
+          "name": "Peter A. Cistulli",
+          "id": "https://openalex.org/A5077231143",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "The University of Sydney"
+          ],
+          "hIndex": 78,
+          "worksCount": 550
+        },
+        {
+          "name": "Natasha Nassar",
+          "id": "https://openalex.org/A5085123564",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "The University of Sydney"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Mark Hamer",
+          "id": "https://openalex.org/A5040846869",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University College London"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Emmanuel Stamatakis",
+          "id": "https://openalex.org/A5034717510",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "The University of Sydney"
+          ],
+          "hIndex": 99,
+          "worksCount": 636
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S136578784",
+        "name": "British Journal of Sports Medicine",
+        "issnL": "0306-3674",
+        "issns": [
+          "0306-3674",
+          "1473-0480"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "BMJ",
+        "country": "GB",
+        "hIndex": 362,
+        "twoYrMeanCitedness": 5.15,
+        "worksCount": 13951,
+        "cites": 748181,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Medicine (miscellaneous) — Q1",
+          "Orthopedics and Sports Medicine — Q1",
+          "Physical Therapy, Sports Therapy and Rehabilitation — Q1",
+          "Sports Science — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "bronze",
+        "url": "https://doi.org/10.1136/bjsports-2021-104046",
+        "pdf": "https://bjsm.bmj.com/content/bjsports/56/13/718.full.pdf"
+      },
+      "primaryUrl": "https://doi.org/10.1136/bjsports-2021-104046",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 331,
+        "publisher": "BMJ"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1093/eurjpc/zwad229",
+      "note": "",
+      "openalexId": "https://openalex.org/W4385684774",
+      "title": "The association between daily step count and all-cause and cardiovascular mortality: a meta-analysis",
+      "year": 2023,
+      "date": "2023-08-09",
+      "type": "review",
+      "cites": 511,
+      "isRetracted": false,
+      "abstract": "AIMS: There is good evidence showing that inactivity and walking minimal steps/day increase the risk of cardiovascular (CV) disease and general ill-health. The optimal number of steps and their role in health is, however, still unclear. Therefore, in this meta-analysis, we aimed to evaluate the relationship between step count and all-cause mortality and CV mortality. METHODS AND RESULTS: We systematically searched relevant electronic databases from inception until 12 June 2022. The main endpoints were all-cause mortality and CV mortality. An inverse-variance weighted random-effects model was used to calculate the number of steps/day and mortality. Seventeen cohort studies with a total of 226 889 participants (generally healthy or patients at CV risk) with a median follow-up 7.1 years were included in the meta-analysis. A 1000-step increment was associated with a 15% decreased risk of all-cause mortality [hazard ratio (HR) 0.85; 95% confidence interval (CI) 0.81-0.91; P < 0.001], while a 500-step increment was associated with a 7% decrease in CV mortality (HR 0.93; 95% CI 0.91-0.95; P < 0.001). Compared with the reference quartile with median steps/day 3867 (2500-6675), the Quartile 1 (Q1, median steps: 5537), Quartile 2 (Q2, median steps 7370), and Quartile 3 (Q3, median steps 11 529) were associated with lower risk for all-cause mortality (48, 55, and 67%, respectively; P < 0.05, for all). Similarly, compared with the lowest quartile of steps/day used as reference [median steps 2337, interquartile range 1596-4000), higher quartiles of steps/day (Q1 = 3982, Q2 = 6661, and Q3 = 10 413) were linearly associated with a reduced risk of CV mortality (16, 49, and 77%; P < 0.05, for all). Using a restricted cubic splines model, we observed a nonlinear dose-response association between step count and all-cause and CV mortality (Pnonlineraly < 0.001, for both) with a progressively lower risk of mortality with an increased step count. CONCLUSION: This meta-analysis demonstrates a significant inverse association between daily step count and all-cause mortality and CV mortality with more the better over the cut-off point of 3867 steps/day for all-cause mortality and only 2337 steps for CV mortality.",
+      "biblio": {
+        "volume": "30",
+        "issue": "18",
+        "firstPage": "1975",
+        "lastPage": "1985"
+      },
+      "authors": [
+        {
+          "name": "Maciej Banach",
+          "id": "https://openalex.org/A5046431472",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "Johns Hopkins University",
+            "Medical University of Lodz"
+          ],
+          "hIndex": 158,
+          "worksCount": 1617
+        },
+        {
+          "name": "Joanna Lewek",
+          "id": "https://openalex.org/A5087139917",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Medical University of Lodz",
+            "Polish Mother’s Memorial Hospital Research Institute"
+          ],
+          "hIndex": 18,
+          "worksCount": 86
+        },
+        {
+          "name": "Stanisław Surma",
+          "id": "https://openalex.org/A5005241986",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Medical University of Silesia"
+          ],
+          "hIndex": 28,
+          "worksCount": 402
+        },
+        {
+          "name": "Peter Edward Penson",
+          "id": "https://openalex.org/A5040885516",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Liverpool",
+            "Liverpool John Moores University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Amirhossein Sahebkar",
+          "id": "https://openalex.org/A5036163332",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Mashhad University of Medical Sciences"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Seth Shay Martin",
+          "id": "https://openalex.org/A5014267007",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Johns Hopkins University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Gani Bajraktari",
+          "id": "https://openalex.org/A5002163579",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University Clinical Center of Kosovo",
+            "University of Prishtina"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Michael Y. Henein",
+          "id": "https://openalex.org/A5020420865",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Umeå University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Željko Reiner",
+          "id": "https://openalex.org/A5045816461",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University Hospital Centre Zagreb"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Agata Magdalena Bielecka-Dabrowa",
+          "id": "https://openalex.org/A5036780188",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Medical University of Lodz",
+            "Polish Mother’s Memorial Hospital Research Institute"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S201064403",
+        "name": "European Journal of Preventive Cardiology",
+        "issnL": "2047-4873",
+        "issns": [
+          "2047-4873",
+          "2047-4881"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Oxford University Press",
+        "country": "GB",
+        "hIndex": 146,
+        "twoYrMeanCitedness": 3.42,
+        "worksCount": 8299,
+        "cites": 143905,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Cardiology and Cardiovascular Medicine — Q1",
+          "Epidemiology — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "hybrid",
+        "url": "https://doi.org/10.1093/eurjpc/zwad229",
+        "pdf": "https://academic.oup.com/eurjpc/advance-article-pdf/doi/10.1093/eurjpc/zwad229/51171844/zwad229.pdf"
+      },
+      "primaryUrl": "https://doi.org/10.1093/eurjpc/zwad229",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 274,
+        "publisher": "Oxford University Press (OUP)"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1016/s2468-2667(25)00164-1",
+      "note": "",
+      "openalexId": "https://openalex.org/W4412618373",
+      "title": "Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis",
+      "year": 2025,
+      "date": "2025-07-23",
+      "type": "review",
+      "cites": 223,
+      "isRetracted": false,
+      "abstract": "BACKGROUND: Despite the rapid increase in evidence from the past decade on daily steps and health-related outcomes, existing systematic reviews primarily focused on few outcomes, such as all-cause mortality. This study synthesised the prospective dose-response relationship between daily steps and health outcomes including all-cause mortality, cardiovascular disease, cancer, type 2 diabetes, cognitive outcomes, mental health outcomes, physical function, and falls. METHODS: For this systematic review and meta-analysis, we searched PubMed and EBSCO CINAHL for literature published between Jan 1, 2014, and Feb 14, 2025, supplemented by other search strategies. Eligible prospective studies examined the relationship between device-measured daily steps and health outcomes among adults without restrictions on language or publication type. Pairs of reviewers (BN, KO, ML, and TN) independently did the study selection, data extraction, and risk of bias assessment using the 9-point Newcastle-Ottawa Scale. Hazard ratios (HRs) from individual studies were synthesised using random-effects dose-response meta-analysis where possible. Certainty of evidence was assessed using GRADE. This trial is registered with PROSPERO (CRD42024529706). FINDINGS: 57 studies from 35 cohorts were included in the systematic review and 31 studies from 24 cohorts were included in meta-analyses. For all-cause mortality, cardiovascular disease incidence, dementia, and falls, an inverse non-linear dose-response association was found, with inflection points at around 5000-7000 steps per day. An inverse linear association was found for cardiovascular disease mortality, cancer incidence, cancer mortality, type 2 diabetes incidence, and depressive symptoms. Based on our meta-analyses, compared with 2000 steps per day, 7000 steps per day was associated with a 47% lower risk of all-cause mortality (HR 0·53 [95% CI 0·46-0·60]; I2=36·3; 14 studies), a 25% lower risk of cardiovascular disease incidence (HR 0·75 [0·67-0·85]; I2=38·3%; six studies), a 47% lower risk of cardiovascular disease mortality (HR 0·53 [0·37-0·77]; I2=78·2%; three studies), a non-significant 6% lower risk of cancer incidence (HR 0·94 [0·87-1·01]; I2=73·7%; two studies), a 37% lower risk of cancer mortality (HR 0·63 [0·55-0·72]; I2=64·5%; three studies), a 14% lower risk of type 2 diabetes (HR 0·86 [0·74-0·99]; I2=48·5%; four studies), a 38% lower risk of dementia (HR 0·62 [0·53-0·73]; I2=0%; two studies), a 22% lower risk of depressive symptoms (HR 0·78 [0·73-0·83]; I2=36·2%; three studies), and a 28% lower risk of falls (HR 0·72 [0·65-0·81]; I2=47·5%; four studies). Studies on physical function (not based on meta-analysis) reported similar inverse associations. The evidence certainty was moderate for all outcomes except for cardiovascular disease mortality (low), cancer incidence (low), physical function (low), and falls (very low). INTERPRETATION: Although 10 000 steps per day can still be a viable target for those who are more active, 7000 steps per day is associated with clinically meaningful improvements in health outcomes and might be a more realistic and achievable target for some. The findings of the study should be interpreted in light of limitations, such as the small number of studies available for most outcomes, a lack of age-specific analysis and biases at the individual study level, including residual confounding. FUNDING: National Health and Medical Research Council, New South Wales Health, and Ian Potter Foundation.",
+      "biblio": {
+        "volume": "10",
+        "issue": "8",
+        "firstPage": "e668",
+        "lastPage": "e681"
+      },
+      "authors": [
+        {
+          "name": "Ding Ding",
+          "id": "https://openalex.org/A5100352097",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "The University of Sydney"
+          ],
+          "hIndex": 78,
+          "worksCount": 528
+        },
+        {
+          "name": "Binh Nguyen",
+          "id": "https://openalex.org/A5020971684",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "The University of Sydney"
+          ],
+          "hIndex": 26,
+          "worksCount": 62
+        },
+        {
+          "name": "Tracy Nau",
+          "id": "https://openalex.org/A5033477949",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "The University of Sydney"
+          ],
+          "hIndex": 13,
+          "worksCount": 35
+        },
+        {
+          "name": "Mengyun Luo",
+          "id": "https://openalex.org/A5031021434",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "The University of Sydney"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Borja del Pozo Cruz",
+          "id": "https://openalex.org/A5017937142",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Universidad Europea de Madrid"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Paddy C. Dempsey",
+          "id": "https://openalex.org/A5084591261",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Baker Heart and Diabetes Institute",
+            "Deakin University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Zachary Munn",
+          "id": "https://openalex.org/A5073208432",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "The University of Adelaide"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Barbara J.M.H. Jefferis",
+          "id": "https://openalex.org/A5047559482",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University College London"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Cathie Sherrington",
+          "id": null,
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "The University of Sydney",
+            "Institute for Musculoskeletal Health"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Elizabeth A Calleja",
+          "id": null,
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "National Heart Foundation of Australia"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S2764808104",
+        "name": "The Lancet Public Health",
+        "issnL": "2468-2667",
+        "issns": [
+          "2468-2667"
+        ],
+        "type": "journal",
+        "isOa": true,
+        "inDoaj": true,
+        "publisher": "Elsevier BV",
+        "country": "GB",
+        "hIndex": 175,
+        "twoYrMeanCitedness": 18,
+        "worksCount": 1707,
+        "cites": 135725,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Public Health, Environmental and Occupational Health — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "gold",
+        "url": "https://doi.org/10.1016/s2468-2667(25)00164-1",
+        "pdf": "https://www.thelancet.com/pdfs/journals/lanpub/PIIS2468-2667(25)00164-1.pdf"
+      },
+      "primaryUrl": "https://doi.org/10.1016/s2468-2667(25)00164-1",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 186,
+        "publisher": "Elsevier BV"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1249/mss.0000000000001448",
+      "note": "",
+      "openalexId": "https://openalex.org/W2762920249",
+      "title": "Associations of Muscle Mass and Strength with All-Cause Mortality among US Older Adults",
+      "year": 2017,
+      "date": "2017-10-05",
+      "type": "article",
+      "cites": 453,
+      "isRetracted": false,
+      "abstract": "INTRODUCTION: Recent studies suggested that muscle mass and muscle strength may independently or synergistically affect aging-related health outcomes in older adults; however, prospective data on mortality in the general population are sparse. METHODS: We aimed to prospectively examine individual and joint associations of low muscle mass and low muscle strength with all-cause mortality in a nationally representative sample. This study included 4449 participants age 50 yr and older from the National Health and Nutrition Examination Survey 1999 to 2002 with public use 2011 linked mortality files. Weighted multivariable logistic regression models were adjusted for age, sex, race, body mass index (BMI), smoking, alcohol use, education, leisure time physical activity, sedentary time, and comorbid diseases. RESULTS: Overall, the prevalence of low muscle mass was 23.1% defined by appendicular lean mass (ALM) and 17.0% defined by ALM/BMI, and the prevalence of low muscle strength was 19.4%. In the joint analyses, all-cause mortality was significantly higher among individuals with low muscle strength, whether they had low muscle mass (odds ratio [OR], 2.03; 95% confidence interval [CI], 1.27-3.24 for ALM; OR, 2.53; 95% CI, 1.64-3.88 for ALM/BMI) or not (OR, 2.66; 95% CI, 1.53-4.62 for ALM; OR, 2.17; 95% CI, 1.29-3.64 for ALM/BMI). In addition, the significant associations between low muscle strength and all-cause mortality persisted across different levels of metabolic syndrome, sedentary time, and LTPA. CONCLUSIONS: Low muscle strength was independently associated with elevated risk of all-cause mortality, regardless of muscle mass, metabolic syndrome, sedentary time, or LTPA among US older adults, indicating the importance of muscle strength in predicting aging-related health outcomes in older adults.",
+      "biblio": {
+        "volume": "50",
+        "issue": "3",
+        "firstPage": "458",
+        "lastPage": "467"
+      },
+      "authors": [
+        {
+          "name": "Ran Li",
+          "id": "https://openalex.org/A5100428058",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "China Institute of Sport Science",
+            "Indiana University Indianapolis"
+          ],
+          "hIndex": 24,
+          "worksCount": 103
+        },
+        {
+          "name": "Jin Xia",
+          "id": "https://openalex.org/A5108262484",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "China Institute of Sport Science",
+            "Indiana University Indianapolis"
+          ],
+          "hIndex": 12,
+          "worksCount": 34
+        },
+        {
+          "name": "X I Zhang",
+          "id": "https://openalex.org/A5025152100",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "China Institute of Sport Science",
+            "Indiana University Indianapolis"
+          ],
+          "hIndex": 2,
+          "worksCount": 3
+        },
+        {
+          "name": "Wambui G. Gathirua‐Mwangi",
+          "id": "https://openalex.org/A5032352726",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "China Institute of Sport Science",
+            "Indiana University Indianapolis"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Jianjun Guo",
+          "id": "https://openalex.org/A5100666673",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "China Institute of Sport Science"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Yufeng Li",
+          "id": "https://openalex.org/A5100355153",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "China Institute of Sport Science"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Steve McKenzie",
+          "id": "https://openalex.org/A5056143789",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "China Institute of Sport Science",
+            "Indiana University Indianapolis"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Yiqing Song",
+          "id": "https://openalex.org/A5046425563",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "China Institute of Sport Science",
+            "Indiana University Indianapolis"
+          ],
+          "hIndex": 79,
+          "worksCount": 306
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S14544163",
+        "name": "Medicine & Science in Sports & Exercise",
+        "issnL": "0195-9131",
+        "issns": [
+          "0195-9131",
+          "1530-0315"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Lippincott Williams & Wilkins",
+        "country": "US",
+        "hIndex": 408,
+        "twoYrMeanCitedness": 0.46,
+        "worksCount": 94100,
+        "cites": 1312439,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Orthopedics and Sports Medicine — Q1",
+          "Physical Therapy, Sports Therapy and Rehabilitation — Q1",
+          "Sports Science — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "green",
+        "url": "https://europepmc.org/articles/PMC5820209",
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1249/mss.0000000000001448",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 374,
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1136/bmj.m2031",
+      "note": "",
+      "openalexId": "https://openalex.org/W3038506903",
+      "title": "Recommended physical activity and all cause and cause specific mortality in US adults: prospective cohort study",
+      "year": 2020,
+      "date": "2020-07-01",
+      "type": "article",
+      "cites": 470,
+      "isRetracted": false,
+      "abstract": "OBJECTIVE: To determine the association between recommended physical activity according to the 2018 physical activity guidelines for Americans and all cause and cause specific mortality using a nationally representative sample of US adults. DESIGN: Population based cohort study. SETTING: National Health Interview Survey (1997-2014) with linkage to the National Death Index records to 31 December 2015. PARTICIPANTS: 479 856 adults aged 18 years or older. EXPOSURES: Participant self-reports of the amount of leisure time spent in aerobic physical activity and muscle strengthening activity each week were combined and categorised into four groups: insufficient activity, aerobic activity only, muscle strengthening only, and both aerobic and muscle strengthening activities according to the physical activity guidelines. MAIN OUTCOME MEASURES: All cause mortality and cause specific mortality (cardiovascular disease, cancer, chronic lower respiratory tract diseases, accidents and injuries, Alzheimer's disease, diabetes mellitus, influenza and pneumonia, and nephritis, nephrotic syndrome, or nephrosis) obtained from the National Death Index records. RESULTS: During a median follow-up of 8.75 years, 59 819 adults died from all causes, 13 509 from cardiovascular disease, 14 375 from cancer, 3188 from chronic lower respiratory tract diseases, 2477 from accidents and injuries, 1470 from Alzheimer's disease, 1803 from diabetes mellitus, 1135 from influenza and pneumonia, and 1129 from nephritis, nephrotic syndrome, or nephrosis. Compared with those who did not meet the physical activity guidelines (n=268 193), those who engaged in recommended muscle strengthening activity (n=21 428; hazard ratio 0.89, 95% confidence interval 0.85 to 0.94) or aerobic activity (n=113 851; 0.71, 0.69 to 0.72) were found to be at reduced risk of all cause mortality; and even larger survival benefits were found in those engaged in both activities (n=76 384; 0.60, 0.57 to 0.62). In addition, similar patterns were reported for cause specific mortality from cardiovascular disease, cancer, and chronic lower respiratory tract diseases. CONCLUSIONS: Adults who engage in leisure time aerobic and muscle strengthening activities at levels recommended by the 2018 physical activity guidelines for Americans show greatly reduced risk of all cause and cause specific mortality. These data suggest that the physical activity levels recommended in the guidelines are associated with important survival benefits.",
+      "biblio": {
+        "volume": "370",
+        "issue": null,
+        "firstPage": "m2031",
+        "lastPage": "m2031"
+      },
+      "authors": [
+        {
+          "name": "Min Zhao",
+          "id": "https://openalex.org/A5078316900",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "Shandong University",
+            "Chinese Academy of Medical Sciences & Peking Union Medical College"
+          ],
+          "hIndex": 43,
+          "worksCount": 195
+        },
+        {
+          "name": "Sreenivas P. Veeranki",
+          "id": "https://openalex.org/A5013818371",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "The University of Texas Medical Branch at Galveston"
+          ],
+          "hIndex": 25,
+          "worksCount": 119
+        },
+        {
+          "name": "Costan G. Magnussen",
+          "id": "https://openalex.org/A5085360666",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Tasmania",
+            "University of Turku"
+          ],
+          "hIndex": 70,
+          "worksCount": 427
+        },
+        {
+          "name": "Bo Xi",
+          "id": "https://openalex.org/A5083443331",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "Shandong University"
+          ],
+          "hIndex": 64,
+          "worksCount": 366
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S4393917726",
+        "name": "BMJ",
+        "issnL": "1756-1833",
+        "issns": [
+          "1756-1833",
+          "0959-8138"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "BMJ",
+        "country": null,
+        "hIndex": 490,
+        "twoYrMeanCitedness": 3.39,
+        "worksCount": 67147,
+        "cites": 1715295,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Medicine (miscellaneous) — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "hybrid",
+        "url": "https://doi.org/10.1136/bmj.m2031",
+        "pdf": "https://www.bmj.com/content/bmj/370/bmj.m2031.full.pdf"
+      },
+      "primaryUrl": "https://doi.org/10.1136/bmj.m2031",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 324,
+        "publisher": "BMJ"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1161/circulationaha.121.058162",
+      "note": "",
+      "openalexId": "https://openalex.org/W4287219229",
+      "title": "Long-Term Leisure-Time Physical Activity Intensity and All-Cause and Cause-Specific Mortality: A Prospective Cohort of US Adults",
+      "year": 2022,
+      "date": "2022-07-25",
+      "type": "article",
+      "cites": 331,
+      "isRetracted": false,
+      "abstract": "BACKGROUND: The 2018 physical activity guidelines for Americans recommend a minimum of 150 to 300 min/wk of moderate physical activity (MPA), 75 to 150 min/wk of vigorous physical activity (VPA), or an equivalent combination of both. However, it remains unclear whether higher levels of long-term VPA and MPA are, independently and jointly, associated with lower mortality. METHODS: A total of 116 221 adults from 2 large prospective US cohorts (Nurses' Health Study and Health Professionals Follow-up Study, 1988-2018) were analyzed. Detailed self-reported leisure-time physical activity was assessed with a validated questionnaire, repeated up to 15 times during the follow-up. Cox regression was used to estimate the hazard ratio and 95% CI of the association between long-term leisure-time physical activity intensity and all-cause and cause-specific mortality. RESULTS: During 30 years of follow-up, we identified 47 596 deaths. In analyses mutually adjusted for MPA and VPA, hazard ratios comparing individuals meeting the long-term leisure-time VPA guideline (75-149 min/wk) versus no VPA were 0.81 (95% CI, 0.76-0.87) for all-cause mortality, 0.69 (95% CI, 0.60-0.78) for cardiovascular disease (CVD) mortality, and 0.85 (95% CI, 0.79-0.92) for non-CVD mortality. Meeting the long-term leisure-time MPA guideline (150-299 min/wk) was similarly associated with lower mortality: 19% to 25% lower risk of all-cause, CVD, and non-CVD mortality. Compared with those meeting the long-term leisure-time physical activity guidelines, participants who reported 2 to 4 times above the recommended minimum of long-term leisure-time VPA (150-299 min/wk) or MPA (300-599 min/wk) showed 2% to 4% and 3% to 13% lower mortality, respectively. Higher levels of either long-term leisure-time VPA (≥300 min/wk) or MPA (≥600 min/wk) did not clearly show further lower all-cause, CVD, and non-CVD mortality or harm. In joint analyses, for individuals who reported <300 min/wk of long-term leisure-time MPA, additional leisure-time VPA was associated with lower mortality; however, among those who reported ≥300 min/wk of long-term leisure-time MPA, additional leisure-time VPA did not appear to be associated with lower mortality beyond MPA. CONCLUSIONS: The nearly maximum association with lower mortality was achieved by performing ≈150 to 300 min/wk of long-term leisure-time VPA, 300 to 600 min/wk of long-term leisure-time MPA, or an equivalent combination of both.",
+      "biblio": {
+        "volume": "146",
+        "issue": "7",
+        "firstPage": "523",
+        "lastPage": "534"
+      },
+      "authors": [
+        {
+          "name": "Dong Hoon Lee",
+          "id": "https://openalex.org/A5100436317",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "Harvard University"
+          ],
+          "hIndex": 54,
+          "worksCount": 209
+        },
+        {
+          "name": "Leandro F. M. Rezende",
+          "id": "https://openalex.org/A5009506935",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Universidade Federal de São Paulo"
+          ],
+          "hIndex": 47,
+          "worksCount": 183
+        },
+        {
+          "name": "Hee‐Kyung Joh",
+          "id": "https://openalex.org/A5029832606",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Harvard University",
+            "Seoul National University"
+          ],
+          "hIndex": 29,
+          "worksCount": 88
+        },
+        {
+          "name": "NaNa Keum",
+          "id": "https://openalex.org/A5012751911",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Harvard University",
+            "Dongguk University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Gerson Luis de Moraes Ferrari",
+          "id": "https://openalex.org/A5032070623",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Universidad de Santiago de Chile"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Juan Pablo Rey-López",
+          "id": "https://openalex.org/A5023693830",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Valencian International University",
+            "Universidad Católica de Murcia"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Eric B. Rimm",
+          "id": "https://openalex.org/A5054114697",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Brigham and Women's Hospital",
+            "Harvard University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Fred K. Tabung",
+          "id": "https://openalex.org/A5068795037",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Harvard University",
+            "The Ohio State University Comprehensive Cancer Center – Arthur G. James Cancer Hospital and Richard J. Solove Research Institute"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Edward L. Giovannucci",
+          "id": "https://openalex.org/A5038373228",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [
+            "Harvard University"
+          ],
+          "hIndex": 238,
+          "worksCount": 2378
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S116251202",
+        "name": "Circulation",
+        "issnL": "0009-7322",
+        "issns": [
+          "0009-7322",
+          "1524-4539"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Lippincott Williams & Wilkins",
+        "country": "US",
+        "hIndex": 894,
+        "twoYrMeanCitedness": 2.57,
+        "worksCount": 125537,
+        "cites": 6675393,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Cardiology and Cardiovascular Medicine — Q1",
+          "Physiology (medical) — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "green",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9378548/",
+        "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9378548/pdf/nihms-1812217.pdf"
+      },
+      "primaryUrl": "https://doi.org/10.1161/circulationaha.121.058162",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 281,
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1016/j.jacc.2023.12.019",
+      "note": "",
+      "openalexId": "https://openalex.org/W4391924134",
+      "title": "Sex Differences in Association of Physical Activity With All-Cause and Cardiovascular Mortality",
+      "year": 2024,
+      "date": "2024-02-01",
+      "type": "article",
+      "cites": 322,
+      "isRetracted": false,
+      "abstract": "BACKGROUND: Although physical activity is widely recommended for reducing cardiovascular and all-cause mortality risks, female individuals consistently lag behind male individuals in exercise engagement. OBJECTIVES: The goal of this study was to evaluate whether physical activity derived health benefits may differ by sex. METHODS: In a prospective study of 412,413 U.S. adults (55% female, age 44 ± 17 years) who provided survey data on leisure-time physical activity, we examined sex-specific multivariable-adjusted associations of physical activity measures (frequency, duration, intensity, type) with all-cause and cardiovascular mortality from 1997 through 2019. RESULTS: During 4,911,178 person-years of follow-up, there were 39,935 all-cause deaths including 11,670 cardiovascular deaths. Regular leisure-time physical activity compared with inactivity was associated with 24% (HR: 0.76; 95% CI: 0.73-0.80) and 15% (HR: 0.85; 95% CI: 0.82-0.89) lower risk of all-cause mortality in women and men, respectively (Wald F = 12.0, sex interaction P < 0.001). Men reached their maximal survival benefit of HR 0.81 from 300 min/wk of moderate-to-vigorous physical activity, whereas women achieved similar benefit at 140 min/wk and then continued to reach a maximum survival benefit of HR 0.76 also at ∼300 min/wk. Sex-specific findings were similar for cardiovascular death (Wald F = 20.1, sex interaction P < 0.001) and consistent across all measures of aerobic activity as well as muscle strengthening activity (Wald F = 6.7, sex interaction P = 0.009). CONCLUSIONS: Women compared with men derived greater gains in all-cause and cardiovascular mortality risk reduction from equivalent doses of leisure-time physical activity. These findings could enhance efforts to close the \"gender gap\" by motivating especially women to engage in any regular leisure-time physical activity.",
+      "biblio": {
+        "volume": "83",
+        "issue": "8",
+        "firstPage": "783",
+        "lastPage": "793"
+      },
+      "authors": [
+        {
+          "name": "Hongwei Ji",
+          "id": "https://openalex.org/A5033852093",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "Beijing Tsinghua Chang Gung Hospital",
+            "Tsinghua University"
+          ],
+          "hIndex": 24,
+          "worksCount": 109
+        },
+        {
+          "name": "Martha Gulati",
+          "id": "https://openalex.org/A5037695205",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Cedars-Sinai Medical Center",
+            "Cedars-Sinai Smidt Heart Institute"
+          ],
+          "hIndex": 79,
+          "worksCount": 583
+        },
+        {
+          "name": "Tzu Yu Huang",
+          "id": "https://openalex.org/A5110668704",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Cedars-Sinai Medical Center",
+            "Cedars-Sinai Smidt Heart Institute"
+          ],
+          "hIndex": 4,
+          "worksCount": 16
+        },
+        {
+          "name": "Alan C. Kwan",
+          "id": "https://openalex.org/A5004524938",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Cedars-Sinai Medical Center",
+            "Cedars-Sinai Smidt Heart Institute"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "David Ouyang",
+          "id": "https://openalex.org/A5083779857",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Cedars-Sinai Medical Center",
+            "Cedars-Sinai Smidt Heart Institute"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Joseph E. Ebinger",
+          "id": "https://openalex.org/A5102867305",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Cedars-Sinai Medical Center",
+            "Cedars-Sinai Smidt Heart Institute"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Kaitlin Blackstone Casaletto",
+          "id": "https://openalex.org/A5052238774",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of California, San Francisco"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Kerrie L. Moreau",
+          "id": "https://openalex.org/A5063228181",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Colorado Anschutz"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Hicham Skali",
+          "id": "https://openalex.org/A5028237471",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Brigham and Women's Hospital"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Susan C. Cheng",
+          "id": "https://openalex.org/A5025695986",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "Cedars-Sinai Medical Center",
+            "Cedars-Sinai Smidt Heart Institute"
+          ],
+          "hIndex": 99,
+          "worksCount": 720
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S60865174",
+        "name": "Journal of the American College of Cardiology",
+        "issnL": "0735-1097",
+        "issns": [
+          "0735-1097",
+          "1558-3597"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Elsevier BV",
+        "country": "US",
+        "hIndex": 654,
+        "twoYrMeanCitedness": 1.43,
+        "worksCount": 133621,
+        "cites": 3423130,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Cardiology and Cardiovascular Medicine — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "hybrid",
+        "url": "https://doi.org/10.1016/j.jacc.2023.12.019",
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1016/j.jacc.2023.12.019",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 267,
+        "publisher": "Elsevier BV"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1186/s12916-024-03599-2",
+      "note": "",
+      "openalexId": "https://openalex.org/W4402478604",
+      "title": "Replacement of sedentary behavior with various physical activities and the risk of all-cause and cause-specific mortality",
+      "year": 2024,
+      "date": "2024-09-12",
+      "type": "article",
+      "cites": 36,
+      "isRetracted": false,
+      "abstract": "BACKGROUND: Sedentary behavior (SB) has emerged as a significant health concern that deserves attention. This study aimed to examine the associations between prolonged sedentary behavior and the risk of all-cause and cause-specific mortality as well as to explore desirable alternatives to sitting in terms of physical activity (PA). METHODS: Two prospective cohort investigations were conducted using the UK Biobank and NHANES datasets, with a total of 490,659 and 33,534 participants, respectively. Cox proportional hazards regression models were used to estimate the associations between SB and the risk of all-cause and cause-specific mortality due to cancer, cardiovascular disease (CVD), respiratory diseases, and digestive diseases. In addition, we employed isotemporal substitution models to examine the protective effect of replacing sitting with various forms of PA. RESULTS: During the average follow-up times of 13.5 and 6.7 years, 36,109 and 3057 deaths were documented in the UK Biobank and NHANES, respectively. Both cohorts demonstrated that, compared with individuals sitting less than 5 h per day, individuals with longer periods of sitting had higher risks of all-cause and cause-specific mortality due to cancer, CVD, and respiratory diseases but not digestive diseases. Moreover, replacing SB per day with PA, even substituting 30 min of walking for pleasure, reduced the risk of all-cause mortality by 3.5% (hazard ratio [HR] 0.965, 95% confidence interval [CI] 0.954-0.977), whereas cause-specific mortality from cancer, CVD, and respiratory diseases was reduced by 1.6% (HR 0.984, 95% CI 0.968-1.000), 4.4% (HR 0.956, 95% CI 0.930-0.982), and 15.5% (HR 0.845, 95% CI 0.795-0.899), respectively. Furthermore, the protective effects of substitution became more pronounced as the intensity of exercise increased or the alternative duration was extended to 1 h. CONCLUSIONS: SB was significantly correlated with substantially increased risks of all-cause mortality and cause-specific mortality from cancer, CVD, and respiratory diseases. However, substituting sitting with various forms of PA, even for short periods involving relatively light and relaxing physical activity, effectively reduced the risk of both overall and cause-specific mortality.",
+      "biblio": {
+        "volume": "22",
+        "issue": "1",
+        "firstPage": "385",
+        "lastPage": "385"
+      },
+      "authors": [
+        {
+          "name": "Qinyu Chang",
+          "id": "https://openalex.org/A5002196966",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "Central South University",
+            "Xiangya Hospital Central South University"
+          ],
+          "hIndex": 9,
+          "worksCount": 17
+        },
+        {
+          "name": "Yiqun Zhu",
+          "id": "https://openalex.org/A5088142163",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Central South University",
+            "Xiangya Hospital Central South University"
+          ],
+          "hIndex": 13,
+          "worksCount": 24
+        },
+        {
+          "name": "Zhichen Liu",
+          "id": "https://openalex.org/A5087554849",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Xiangya Hospital Central South University"
+          ],
+          "hIndex": 23,
+          "worksCount": 135
+        },
+        {
+          "name": "Jun Sheng Cheng",
+          "id": "https://openalex.org/A5101705358",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Central South University",
+            "Third Xiangya Hospital"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Huaying Liang",
+          "id": "https://openalex.org/A5083874166",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Central South University",
+            "Xiangya Hospital Central South University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Fengyu Lin",
+          "id": "https://openalex.org/A5058738192",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Central South University",
+            "Xiangya Hospital Central South University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Dianwu Li",
+          "id": "https://openalex.org/A5057198739",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Central South University",
+            "Xiangya Hospital Central South University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Juan Peng",
+          "id": "https://openalex.org/A5042744407",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Central South University",
+            "Third Xiangya Hospital"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Pinhua Pan",
+          "id": "https://openalex.org/A5016167992",
+          "position": "middle",
+          "corresponding": true,
+          "institutions": [
+            "Central South University",
+            "Xiangya Hospital Central South University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Yan Zhang",
+          "id": "https://openalex.org/A5057438717",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "Central South University",
+            "Xiangya Hospital Central South University"
+          ],
+          "hIndex": 13,
+          "worksCount": 27
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S135560524",
+        "name": "BMC Medicine",
+        "issnL": "1741-7015",
+        "issns": [
+          "1741-7015"
+        ],
+        "type": "journal",
+        "isOa": true,
+        "inDoaj": true,
+        "publisher": "BioMed Central",
+        "country": "GB",
+        "hIndex": 280,
+        "twoYrMeanCitedness": 11.11,
+        "worksCount": 6401,
+        "cites": 442844,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Medicine (miscellaneous) — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "gold",
+        "url": "https://doi.org/10.1186/s12916-024-03599-2",
+        "pdf": "https://link.springer.com/content/pdf/10.1186/s12916-024-03599-2.pdf"
+      },
+      "primaryUrl": "https://doi.org/10.1186/s12916-024-03599-2",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 31,
+        "publisher": "Springer Science and Business Media LLC"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    },
+    {
+      "doi": "10.1007/s40520-018-0998-6",
+      "note": "",
+      "openalexId": "https://openalex.org/W2884255004",
+      "title": "The effect of resistance training on cognitive function in the older adults: a systematic review of randomized clinical trials",
+      "year": 2018,
+      "date": "2018-07-13",
+      "type": "review",
+      "cites": 136,
+      "isRetracted": false,
+      "abstract": "Background Aging is often accompanied by decline in aspects of cognitive function. Cognitive decline has harmful effects on living independence and general health. Resistance training is seen as a promising intervention to prevent or delay cognitive deterioration, yet the evidence from reviews is less consistent. Aim To assess the effect of resistance training on cognition in the elderly with and without mild cognitive impairment and to provide an up-to-date overview. Methods A search was conducted using PUBMED, Web of science, MEDLINE, CINAHL, Cochrane Library, EMBASE, Wan Fang, and China National Knowledge Infrastructure. The searches were limited to articles published in English or Chinese from January 2010 to September 2017. Results The search returned 2634 records, of which 12 articles were included in the systematic review. Main results showed that resistance training had positive effects on the executive function and global cognitive function of the elderly, and short-term interventions had little positive effect on memory and attention. Secondary results demonstrated that there was a significant benefit of triweekly resistance training in global cognitive function and biweekly in executive function of the elderly. Conclusions Resistance training had positive effects on the executive cognitive ability and global cognitive function among the elderly; however, it had a weak-positive impact on memory. No significant improvement was found in attention. Triweekly resistance training has a better effect on general cognitive ability than biweekly. Further studies are needed focusing on the development and application of resistance training among the elderly.",
+      "biblio": {
+        "volume": "30",
+        "issue": "11",
+        "firstPage": "1259",
+        "lastPage": "1273"
+      },
+      "authors": [
+        {
+          "name": "Zhihui Li",
+          "id": null,
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "Jilin University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Xin Peng",
+          "id": "https://openalex.org/A5089583633",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Jilin University"
+          ],
+          "hIndex": 18,
+          "worksCount": 51
+        },
+        {
+          "name": "Wei Xiang",
+          "id": "https://openalex.org/A5069695538",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Jilin University"
+          ],
+          "hIndex": 9,
+          "worksCount": 38
+        },
+        {
+          "name": "Jiaqi Han",
+          "id": "https://openalex.org/A5040133666",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Jilin University"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Kun Li",
+          "id": "https://openalex.org/A5100377573",
+          "position": "last",
+          "corresponding": true,
+          "institutions": [
+            "Jilin University"
+          ],
+          "hIndex": 32,
+          "worksCount": 166
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S107309357",
+        "name": "Aging Clinical and Experimental Research",
+        "issnL": "1594-0667",
+        "issns": [
+          "1594-0667",
+          "1720-8319"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Springer Science+Business Media",
+        "country": "IT",
+        "hIndex": 140,
+        "twoYrMeanCitedness": 5.68,
+        "worksCount": 5389,
+        "cites": 146100,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Geriatrics and Gerontology — Q1",
+          "Aging — Q2"
+        ]
+      },
+      "openAccess": {
+        "status": "closed",
+        "url": null,
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1007/s40520-018-0998-6",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 99,
+        "publisher": "Springer Science and Business Media LLC"
+      },
+      "abstractSource": "Europe PMC"
+    },
+    {
+      "doi": "10.1016/j.jad.2016.03.063",
+      "note": "",
+      "openalexId": "https://openalex.org/W2399049602",
+      "title": "Exercise as a treatment for depression: A meta-analysis",
+      "year": 2016,
+      "date": "2016-05-22",
+      "type": "review",
+      "cites": 1075,
+      "isRetracted": false,
+      "abstract": "Background This meta-analysis of randomized controlled trials (RCTs) examines the efficacy of physical exercise as treatment for unipolar depression, both as an independent intervention and as an adjunct intervention to antidepressant medication. Methods We searched PsycINFO, EMBASE, MEDLINE, CENTRAL, and Sports Discus for articles published until November 2014. Effect sizes were computed with random effects models. The main outcome was reduction in depressive symptoms or remission. Results A total of 23 RCTs and 977 participants were included. Physical exercise had a moderate to large significant effect on depression compared to control conditions (g=-0.68), but the effect was small and not significant at follow-up (g=-0.22). Exercise compared to no intervention yielded a large and significant effect size (g=-1.24), and exercise had a moderate and significant effect compared to usual care (g=-0.48). The effects of exercise when compared to psychological treatments or antidepressant medication were small and not significant (g=-0.22 and g=-0.08, respectively). Exercise as an adjunct to antidepressant medication yielded a moderate effect (g=-0.50) that trended toward significance. Limitations Use of the arms with the largest clinical effect instead of largest dose may have overestimated the effect of exercise. Conclusions Physical exercise is an effective intervention for depression. It also could be a viable adjunct treatment in combination with antidepressants.",
+      "biblio": {
+        "volume": "202",
+        "issue": null,
+        "firstPage": "67",
+        "lastPage": "86"
+      },
+      "authors": [
+        {
+          "name": "Siri Kvam",
+          "id": "https://openalex.org/A5016408532",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "Helse Førde"
+          ],
+          "hIndex": 2,
+          "worksCount": 3
+        },
+        {
+          "name": "Catrine Lykkedrang Kleppe",
+          "id": "https://openalex.org/A5063983664",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Sørlandet Hospital Arendal",
+            "Sørlandet Sykehus"
+          ],
+          "hIndex": 2,
+          "worksCount": 2
+        },
+        {
+          "name": "Inger Hilde Nordhus",
+          "id": "https://openalex.org/A5113537146",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University of Bergen"
+          ],
+          "hIndex": 52,
+          "worksCount": 233
+        },
+        {
+          "name": "Anders Hovland",
+          "id": "https://openalex.org/A5150876414",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [
+            "University of Bergen"
+          ],
+          "hIndex": 7,
+          "worksCount": 21
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S113871862",
+        "name": "Journal of Affective Disorders",
+        "issnL": "0165-0327",
+        "issns": [
+          "0165-0327",
+          "1573-2517"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Elsevier BV",
+        "country": "US",
+        "hIndex": 344,
+        "twoYrMeanCitedness": 7.17,
+        "worksCount": 23857,
+        "cites": 1195712,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Clinical Psychology — Q1",
+          "Psychiatry and Mental Health — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "closed",
+        "url": null,
+        "pdf": null
+      },
+      "primaryUrl": "https://doi.org/10.1016/j.jad.2016.03.063",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 747,
+        "publisher": "Elsevier BV"
+      },
+      "abstractSource": "Europe PMC"
+    },
+    {
+      "doi": "10.1016/j.jamda.2015.11.003",
+      "note": "",
+      "openalexId": "https://openalex.org/W2199275482",
+      "title": "Associations of Walking Speed, Grip Strength, and Standing Balance With Total and Cause-Specific Mortality in a General Population of Japanese Elders",
+      "year": 2015,
+      "date": "2015-12-21",
+      "type": "article",
+      "cites": 148,
+      "isRetracted": false,
+      "abstract": "OBJECTIVES: Walking speed, grip strength, and standing balance are key components of physical performance in older people. The present study aimed to evaluate (1) associations of these physical performance measures with cause-specific mortality, (2) independent associations of individual physical performance measures with mortality, and (3) the added value of combined use of the 3 physical performance measures in predicting all-cause and cause-specific mortality. DESIGN: Prospective cohort study with a follow-up of 10.5 years. SETTING: Tokyo Metropolitan Institute of Gerontology Longitudinal Interdisciplinary Study on Aging (TMIG-LISA), Japan. PARTICIPANTS: A total of 1085 initially nondisabled older Japanese aged 65 to 89 years. MEASUREMENTS: Usual walking speed, grip strength, and standing balance were measured at baseline survey. RESULTS: During follow-up, 324 deaths occurred (122 of cardiovascular disease, 75 of cancer, 115 of other causes, and 12 of unknown causes). All 3 physical performance measures were significantly associated with all-cause, cardiovascular, and other-cause mortality, but not with cancer mortality, independent of potential confounders. When all 3 physical performance measures were simultaneously entered into the model, each was significantly independently associated with all-cause and cardiovascular mortality. The C statistics for all-cause and cardiovascular mortality were significantly increased by adding grip strength and standing balance to walking speed (P < .01), and the net reclassification improvement for them was estimated at 18.7% and 7.5%, respectively. CONCLUSION: Slow walking speed, weak grip strength, and poor standing balance predicted all-cause, cardiovascular, and other-cause mortality, but not cancer mortality, independent of covariates. Moreover, these 3 components of physical performance were independently associated with all-cause and cardiovascular mortality and their combined use increased prognostic power.",
+      "biblio": {
+        "volume": "17",
+        "issue": "2",
+        "firstPage": "184.e1",
+        "lastPage": "184.e7"
+      },
+      "authors": [
+        {
+          "name": "Yu Nofuji",
+          "id": "https://openalex.org/A5083520324",
+          "position": "first",
+          "corresponding": false,
+          "institutions": [
+            "Japan Association for Development of Community Medicine",
+            "Tokyo Metropolitan Institute of Gerontology"
+          ],
+          "hIndex": 27,
+          "worksCount": 112
+        },
+        {
+          "name": "Shoji Shinkai",
+          "id": "https://openalex.org/A5110290614",
+          "position": "middle",
+          "corresponding": true,
+          "institutions": [
+            "Tokyo Metropolitan Institute of Gerontology"
+          ],
+          "hIndex": 62,
+          "worksCount": 344
+        },
+        {
+          "name": "Yu Taniguchi",
+          "id": "https://openalex.org/A5032985673",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Tokyo Metropolitan Institute of Gerontology"
+          ],
+          "hIndex": 46,
+          "worksCount": 149
+        },
+        {
+          "name": "Hidenori Amano",
+          "id": "https://openalex.org/A5038210842",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Tokyo Metropolitan Institute of Gerontology"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Mariko Nishi",
+          "id": "https://openalex.org/A5080060007",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Tokyo Metropolitan Institute of Gerontology"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Hiroshi Murayama",
+          "id": "https://openalex.org/A5085435519",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Tokyo Metropolitan Institute of Gerontology"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Yoshinori Fujiwara",
+          "id": "https://openalex.org/A5007279320",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "Tokyo Metropolitan Institute of Gerontology"
+          ],
+          "hIndex": null,
+          "worksCount": null
+        },
+        {
+          "name": "Takao K. Suzuki",
+          "id": "https://openalex.org/A5073041790",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [
+            "National Center for Geriatrics and Gerontology"
+          ],
+          "hIndex": 92,
+          "worksCount": 981
+        }
+      ],
+      "venue": {
+        "id": "https://openalex.org/S132839637",
+        "name": "Journal of the American Medical Directors Association",
+        "issnL": "1525-8610",
+        "issns": [
+          "1525-8610",
+          "1538-9375"
+        ],
+        "type": "journal",
+        "isOa": false,
+        "inDoaj": false,
+        "publisher": "Elsevier BV",
+        "country": "US",
+        "hIndex": 187,
+        "twoYrMeanCitedness": 2.5,
+        "worksCount": 9195,
+        "cites": 246216,
+        "quartile": "Q1",
+        "quartileYear": 2025,
+        "quartileSource": "SCImago (SJR)",
+        "quartileCategories": [
+          "Geriatrics and Gerontology — Q1",
+          "Health Policy — Q1",
+          "Medicine (miscellaneous) — Q1",
+          "Nursing (miscellaneous) — Q1"
+        ]
+      },
+      "openAccess": {
+        "status": "hybrid",
+        "url": "https://doi.org/10.1016/j.jamda.2015.11.003",
+        "pdf": "https://www.jamda.com/article/S1525861015007033/pdf"
+      },
+      "primaryUrl": "https://doi.org/10.1016/j.jamda.2015.11.003",
+      "crossref": {
+        "updates": [],
+        "relations": {},
+        "citedBy": 109,
+        "publisher": "Elsevier BV"
+      },
+      "abstractSource": "OpenAlex (реконструкция из abstract_inverted_index)"
+    }
+  ]
+}

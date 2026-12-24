@@ -1,0 +1,35 @@
+---
+import { url } from '../lib/url';
+
+interface Props {
+  title: string;
+  authors?: string;
+  year?: number | string;
+  journal?: string;
+  doi?: string;
+  cites?: number | string;
+  badge?: string;
+  note?: string;
+}
+
+const { title, authors, year, journal, doi, cites, badge, note } = Astro.props;
+const href = doi ? (doi.startsWith('http') ? doi : `https://doi.org/${doi}`) : null;
+---
+
+<div class="source-card">
+  <div class="source-card__title">
+    {href ? <a href={href} target="_blank" rel="noopener">{title}</a> : title}
+  </div>
+  <div class="source-card__meta">
+    {[authors, year, journal].filter(Boolean).join(' · ')}
+  </div>
+  {
+    (cites != null || badge || note) && (
+      <div class="source-card__stats">
+        {cites != null && <span class="badge">цитирований: {cites}</span>}
+        {badge && <span class="badge badge--accent">{badge}</span>}
+        {note && <span class="badge">{note}</span>}
+      </div>
+    )
+  }
+</div>

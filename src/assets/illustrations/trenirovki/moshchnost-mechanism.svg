@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640" role="img" aria-labelledby="t d">
+  <title id="t">Откуда берётся мощность и как её тренировать</title>
+  <desc id="d">Схема мощности: мощность равна силе, умноженной на скорость; максимум достигается на средней нагрузке и скорости, а сила — фундамент мощности. Четыре режима: тяжёлая сила 75–90% 1ПМ — база; баллистика 0–50% 1ПМ — прыжки и броски с максимальным ускорением; тяжелоатлетические упражнения 50–90% 1ПМ — рывок, толчок, подъём на грудь; плиометрика почти без веса — прыжки вверх и спрыгивания. Данные: Cormie 2010 — баллистика против тяжёлой силы у слабых мужчин: присед 1ПМ +31,2% против +4,5%, мощность +17,7% против +17,6%; Ramírez-delaCruz 2022 — плиометрика: прыжок SMD 0,61, толщина мышц 0,59, сухожилия 0,55; el Hadouchi 2022 — у пожилых мощность 0,99, скорость 0,43, активность 0,37. Факты: потеря скорости 10–30% удерживает мощность по подходам (Weakley 2019; Pérez-Castilla 2017); у пожилых функция +0,30 при 20 РКИ и 566 участниках, низкая уверенность (Balachandran 2022), гипертрофия та же (Orssatto 2020).</desc>
+  <defs>
+    <style>
+      .t { font-family: ui-sans-serif, system-ui, 'Segoe UI', Arial, sans-serif; }
+      .title { font-size: 24px; font-weight: 700; fill: #1C1917; letter-spacing: -0.01em; }
+      .sub { font-size: 13.5px; fill: #57534E; }
+      .kick { font-size: 12.5px; font-weight: 700; fill: #C2410C; letter-spacing: 0.08em; }
+      .kickT { font-size: 12.5px; font-weight: 700; fill: #0F766E; letter-spacing: 0.08em; }
+      .h { font-size: 16px; font-weight: 700; fill: #1C1917; }
+      .hb { font-size: 14.5px; font-weight: 700; fill: #1C1917; }
+      .c { font-size: 13px; fill: #57534E; }
+      .s { font-size: 12px; fill: #78716C; }
+      .chip { font-size: 13.5px; font-weight: 700; fill: #C2410C; }
+      .chipT { font-size: 13.5px; font-weight: 700; fill: #0F766E; }
+      .f { font-size: 12.5px; fill: #57534E; }
+      .fb { font-size: 12.5px; font-weight: 700; fill: #C2410C; }
+    </style>
+  </defs>
+
+  <rect width="640" height="640" fill="#FFFFFF"/>
+  <text x="32" y="42" class="t title">Мощность: сила × скорость</text>
+  <text x="32" y="64" class="t sub">Откуда берётся мощность, чем её тренировать и что показывают данные</text>
+
+  <!-- Формула -->
+  <rect x="32" y="82" width="576" height="134" rx="18" fill="#FFF7ED"/>
+  <text x="52" y="106" class="t kick">МОЩНОСТЬ — ЭТО РАБОТА ЗА ЕДИНИЦУ ВРЕМЕНИ</text>
+
+  <rect x="46" y="118" width="264" height="86" rx="12" fill="#FFFFFF"/>
+  <rect x="46" y="118" width="6" height="86" rx="3" fill="#C2410C"/>
+  <text x="64" y="142" class="t h">P = F × V</text>
+  <text x="64" y="164" class="t c">работа за единицу времени</text>
+  <text x="64" y="182" class="t c">максимум — на средней</text>
+  <text x="64" y="199" class="t c">нагрузке и скорости</text>
+
+  <rect x="330" y="118" width="264" height="86" rx="12" fill="#FFFFFF"/>
+  <rect x="330" y="118" width="6" height="86" rx="3" fill="#0F766E"/>
+  <text x="348" y="142" class="t h">Не просто сила</text>
+  <text x="348" y="164" class="t c">сила — фундамент, но без</text>
+  <text x="348" y="182" class="t c">скорости мощность</text>
+  <text x="348" y="199" class="t c">не растёт</text>
+
+  <!-- Режимы -->
+  <rect x="32" y="226" width="576" height="146" rx="18" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="52" y="250" class="t kickT">ЧЕМ ТРЕНИРУЮТ МОЩНОСТЬ</text>
+
+  <rect x="46" y="262" width="128" height="100" rx="12" fill="#FFFFFF"/>
+  <rect x="46" y="262" width="6" height="100" rx="3" fill="#C2410C"/>
+  <text x="62" y="286" class="t hb">Тяжёлая сила</text>
+  <text x="62" y="310" class="t chip">75–90% 1ПМ</text>
+  <text x="62" y="332" class="t s">фундамент</text>
+  <text x="62" y="348" class="t s">мощности</text>
+
+  <rect x="186" y="262" width="128" height="100" rx="12" fill="#FFFFFF"/>
+  <rect x="186" y="262" width="6" height="100" rx="3" fill="#0F766E"/>
+  <text x="202" y="286" class="t hb">Баллистика</text>
+  <text x="202" y="310" class="t chipT">0–50% 1ПМ</text>
+  <text x="202" y="332" class="t s">прыжки, броски</text>
+  <text x="202" y="348" class="t s">взрывной темп</text>
+
+  <rect x="326" y="262" width="128" height="100" rx="12" fill="#FFFFFF"/>
+  <rect x="326" y="262" width="6" height="100" rx="3" fill="#C2410C"/>
+  <text x="342" y="286" class="t hb">Штанга</text>
+  <text x="342" y="310" class="t chip">50–90% 1ПМ</text>
+  <text x="342" y="332" class="t s">рывок, толчок,</text>
+  <text x="342" y="348" class="t s">подъём на грудь</text>
+
+  <rect x="466" y="262" width="128" height="100" rx="12" fill="#FFFFFF"/>
+  <rect x="466" y="262" width="6" height="100" rx="3" fill="#0F766E"/>
+  <text x="482" y="286" class="t hb">Плиометрика</text>
+  <text x="482" y="310" class="t chipT">почти без веса</text>
+  <text x="482" y="332" class="t s">прыжки вверх,</text>
+  <text x="482" y="348" class="t s">спрыгивания</text>
+
+  <!-- Данные -->
+  <rect x="32" y="382" width="576" height="146" rx="18" fill="#F0FDFA"/>
+  <text x="52" y="406" class="t kickT">ЧТО ПОКАЗАЛИ ДАННЫЕ</text>
+
+  <rect x="46" y="418" width="177" height="98" rx="12" fill="#FFFFFF"/>
+  <rect x="46" y="418" width="6" height="98" rx="3" fill="#C2410C"/>
+  <text x="62" y="442" class="t hb">Баллистика vs сила</text>
+  <text x="62" y="466" class="t chip">Присед: +31,2%</text>
+  <text x="62" y="486" class="t s">vs +4,5% — тяжёлая</text>
+  <text x="62" y="503" class="t s">мощность 17,7 vs 17,6%</text>
+
+  <rect x="231" y="418" width="177" height="98" rx="12" fill="#FFFFFF"/>
+  <rect x="231" y="418" width="6" height="98" rx="3" fill="#0F766E"/>
+  <text x="247" y="442" class="t hb">Плиометрика</text>
+  <text x="247" y="466" class="t chipT">Прыжок: SMD 0,61</text>
+  <text x="247" y="486" class="t s">сухожилия 0,55</text>
+  <text x="247" y="503" class="t s">толщина мышц 0,59</text>
+
+  <rect x="416" y="418" width="177" height="98" rx="12" fill="#FFFFFF"/>
+  <rect x="416" y="418" width="6" height="98" rx="3" fill="#C2410C"/>
+  <text x="432" y="442" class="t hb">Пожилые: мощность</text>
+  <text x="432" y="466" class="t chip">Мощность 0,99</text>
+  <text x="432" y="486" class="t s">скорость 0,43</text>
+  <text x="432" y="503" class="t s">активность 0,37</text>
+
+  <!-- Факты -->
+  <rect x="32" y="538" width="280" height="60" rx="14" fill="#FFF7ED"/>
+  <text x="46" y="557" class="t chip">Потеря скорости 10–30%</text>
+  <text x="46" y="574" class="t f">мощность держится по подходам</text>
+  <text x="46" y="590" class="t s">Weakley 2019 · Pérez-Castilla 2017</text>
+
+  <rect x="328" y="538" width="280" height="60" rx="14" fill="#F0FDFA"/>
+  <text x="342" y="557" class="t chipT">Пожилые: функция +0,30</text>
+  <text x="342" y="574" class="t f">мощность растёт, гипертрофия та же</text>
+  <text x="342" y="590" class="t s">Balachandran 2022 · Orssatto 2020</text>
+
+  <!-- Сноска -->
+  <line x1="32" y1="610" x2="608" y2="610" stroke="#E7E5E4" stroke-width="1.5"/>
+  <text x="32" y="630" class="t f"><tspan class="fb">Главное:</tspan> сила — фундамент, скорость — вектор, а нагрузка — регулятор.</text>
+</svg>

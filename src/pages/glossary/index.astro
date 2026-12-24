@@ -1,0 +1,45 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { url } from '../../lib/url';
+import { plural } from '../../lib/plural';
+
+const terms = (await getCollection('glossary')).sort((a, b) => a.data.term.localeCompare(b.data.term, 'ru'));
+
+const groups = new Map<string, typeof terms>();
+for (const t of terms) {
+  const k = t.data.term[0].toLocaleUpperCase('ru');
+  const list = groups.get(k) ?? [];
+  list.push(t);
+  groups.set(k, list);
+}
+---
+
+<Base title="Словарь" description="Словарь терминов портала: краткое определение, подробное объяснение и ссылки на лэндинги.">
+  <main id="main" class="shell">
+    <header class="article-head" style="border-bottom:0;padding-bottom:0.5rem">
+      <div class="kicker">Портал</div>
+      <h1 style="font-size:var(--step-3)">Словарь терминов</h1>
+      <p class="lead">
+        {terms.length} {plural(terms.length, 'термин', 'термина', 'терминов')}. Определения, на которые ссылаются подсказки
+        в лэндингах. Одно слово — одно место, где оно объяснено.
+      </p>
+    </header>
+
+    {
+      [...groups.entries()].map(([letter, list]) => (
+        <>
+          <div class="glossary-letter" id={`letter-${letter}`}>{letter}</div>
+          <div class="glossary-list">
+            {list.map((t) => (
+              <a class="glossary-item" href={url(`/glossary/${t.id}/`)}>
+                <strong>{t.data.term}</strong>
+                <span>{t.data.short}</span>
+              </a>
+            ))}
+          </div>
+        </>
+      ))
+    }
+  </main>
+</Base>

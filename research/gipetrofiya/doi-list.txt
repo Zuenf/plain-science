@@ -1,0 +1,27 @@
+# Кандидаты для «Нарастить мышцы» (gipetrofiya)
+10.1249/mss.0000000000003897 | ACSM 2026 overview of reviews
+10.1080/02640414.2016.1210197 | Schoenfeld 2016 weekly volume meta-regression
+10.1249/mss.0000000000001764 | Schoenfeld 2018 volume RCT (trained men)
+10.1080/02640414.2018.1555906 | Schoenfeld 2019 frequency meta-analysis
+10.1007/s40279-025-02344-w | Pelland 2025 volume & frequency meta-regressions
+10.1007/s40279-022-01784-y | 2022 proximity-to-failure hypertrophy meta-analysis
+10.1007/s40279-024-02069-2 | Robinson 2024 proximity-to-failure dose-response
+10.1139/apnm-2021-0515 | 2022 volume-matched loads meta-analysis
+10.1007/s40279-021-01636-1 | 2022 periodization volume-equated meta-analysis
+10.1007/s40279-022-01688-x | 2022 concurrent aerobic + strength muscle fiber hypertrophy meta-analysis
+10.1186/s40798-024-00706-8 | 2024 chronic static stretching hypertrophy meta-analysis
+10.1007/s40279-023-01898-x | 2023 stretch-mediated hypertrophy narrative review
+10.1007/s40279-021-01465-2 | 2021 movement tempo review
+10.1007/s40279-021-01449-2 | 2021 equating resistance-training volume review
+10.1519/jsc.0000000000002776 | 2018 total number of sets as volume quantification
+10.1007/s40279-024-02123-z | 2024 resistance training volume in older adults
+10.1519/jsc.0000000000003601 | 2020 RT volume in postmenopausal women RCT
+10.1249/mss.0000000000003271 | 2023 free-weight vs machine training
+10.1519/jsc.0000000000004258 | 2022 varying resistance exercises systematic review
+10.1080/02640414.2024.2321021 | 2024 failure vs RIR hypertrophy RCT
+10.1002/jcsm.13043 | 2022 myonuclear permanence muscle memory meta-analysis
+10.1007/s40279-021-01490-1 | 2021 No Time to Lift? time-efficient training review
+10.1152/japplphysiol.00613.2016 | 2017 protein synthesis review
+10.1016/j.jesf.2017.06.003 | 2017 low-load bench press vs push-up
+10.1519/jsc.0000000000003668 | Volume load rather than rest interval influences hypertrophy
+10.1073/pnas.0913935107 | 2010 myonuclei acquired by overload precede hypertrophy

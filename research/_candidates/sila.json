@@ -1,0 +1,4929 @@
+{
+  "slug": "sila",
+  "title": "Стать сильнее",
+  "queries": [
+    "strength training intensity load",
+    "resistance training frequency strength",
+    "periodization strength",
+    "velocity based training strength",
+    "autoregulation resistance training RPE",
+    "training to failure strength",
+    "eccentric training strength",
+    "one repetition maximum reliability",
+    "neural adaptations strength training",
+    "maximal strength determinants"
+  ],
+  "total": 233,
+  "picked": [
+    {
+      "id": "https://openalex.org/W2785296726",
+      "doi": "10.1007/s40279-018-0862-z",
+      "title": "The Importance of Muscular Strength: Training Considerations",
+      "year": 2018,
+      "cites": 1453,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Timothy J. Suchomel",
+        "Sophia Nimphius",
+        "Christopher R. Bellon",
+        "Michael Henry Stone"
+      ],
+      "score": 741,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3042851186",
+      "doi": "10.1186/s40798-020-00260-z",
+      "title": "Test–Retest Reliability of the One-Repetition Maximum (1RM) Strength Assessment: a Systematic Review",
+      "year": 2020,
+      "cites": 630,
+      "type": "review",
+      "venue": "Sports Medicine - Open",
+      "authors": [
+        "Jozo Grgić",
+        "Bruno Lazinica",
+        "Brad Jon Schoenfeld",
+        "Željko Pedišić"
+      ],
+      "score": 494,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2001289296",
+      "doi": "10.1055/s-0030-1248333",
+      "title": "Movement Velocity as a Measure of Loading Intensity in Resistance Training",
+      "year": 2010,
+      "cites": 1079,
+      "type": "article",
+      "venue": "International Journal of Sports Medicine",
+      "authors": [
+        "Juan José González‐Badillo",
+        "Luis Sánchez‐Medina"
+      ],
+      "score": 370,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2792557164",
+      "doi": "10.1007/s40279-018-0872-x",
+      "title": "Effect of Resistance Training Frequency on Gains in Muscular Strength: A Systematic Review and Meta-Analysis",
+      "year": 2018,
+      "cites": 527,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Jozo Grgić",
+        "Brad Jon Schoenfeld",
+        "Timothy B. Davies",
+        "Bruno Lazinica",
+        "James W. Krieger",
+        "Željko Pedišić"
+      ],
+      "score": 363,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2137219769",
+      "doi": "10.1136/bjsm.2008.051417",
+      "title": "The effects of eccentric versus concentric resistance training on muscle strength and mass in healthy adults: a systematic review with meta-analysis",
+      "year": 2008,
+      "cites": 822,
+      "type": "review",
+      "venue": "British Journal of Sports Medicine",
+      "authors": [
+        "Marc Roig",
+        "Kelly Kathleen O’Brien",
+        "G Kirk",
+        "R. Murray",
+        "Pat McKinnon",
+        "Babak Shadgan"
+      ],
+      "score": 351,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2914790474",
+      "doi": "10.1113/jp277250",
+      "title": "The increase in muscle force after 4 weeks of strength training is mediated by adaptations in motor unit recruitment and rate coding",
+      "year": 2019,
+      "cites": 578,
+      "type": "article",
+      "venue": "The Journal of Physiology",
+      "authors": [
+        "Alessandro Del Vecchio",
+        "Andrea Casolo",
+        "Francesco Negro",
+        "Matteo Scorcelletti",
+        "Ilenia Bazzucchi",
+        "Roger M. Enoka"
+      ],
+      "score": 314,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3123014039",
+      "doi": "10.1016/j.jshs.2021.01.007",
+      "title": "Effects of resistance training performed to repetition failure or non-failure on muscular strength and hypertrophy: A systematic review and meta-analysis",
+      "year": 2021,
+      "cites": 313,
+      "type": "review",
+      "venue": "Journal of Sport and Health Science",
+      "authors": [
+        "Jozo Grgić",
+        "Brad Jon Schoenfeld",
+        "John P. Orazem",
+        "Filip Sabol"
+      ],
+      "score": 264,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2079177677",
+      "doi": "10.1249/mss.0b013e3181d2013a",
+      "title": "Adaptations in Athletic Performance after Ballistic Power versus Strength Training",
+      "year": 2010,
+      "cites": 641,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Prue Cormie",
+        "Michael R. McGuigan",
+        "Robert Usher Newton"
+      ],
+      "score": 220,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2772172985",
+      "doi": "10.1007/s40279-017-0835-7",
+      "title": "Effects of Strength Training on the Physiological Determinants of Middle- and Long-Distance Running Performance: A Systematic Review",
+      "year": 2017,
+      "cites": 309,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Richard C. Blagrove",
+        "Glyn Howatson",
+        "Philip R. Hayes"
+      ],
+      "score": 201,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3166899896",
+      "doi": "10.1007/s40279-021-01488-9",
+      "title": "Training for Muscular Strength: Methods for Monitoring and Adjusting Training Intensity",
+      "year": 2021,
+      "cites": 243,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Timothy J. Suchomel",
+        "Sophia Nimphius",
+        "Christopher R. Bellon",
+        "William Guy Hornsby",
+        "Michael Henry Stone"
+      ],
+      "score": 152,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2152402882",
+      "doi": "10.1113/jp270570",
+      "title": "Post‐exercise cold water immersion attenuates acute anabolic signalling and long‐term adaptations in muscle to strength training",
+      "year": 2015,
+      "cites": 323,
+      "type": "article",
+      "venue": "The Journal of Physiology",
+      "authors": [
+        "Llion Arwyn Roberts",
+        "Truls Raastad",
+        "James F. Markworth",
+        "Vandré Casagrande Figueiredo",
+        "Ingrid Marie Egner",
+        "Anthony J. Shield"
+      ],
+      "score": 139,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2114147977",
+      "doi": "10.1186/cc10081",
+      "title": "Inspiratory muscle strength training improves weaning outcome in failure to wean patients: a randomized trial",
+      "year": 2011,
+      "cites": 345,
+      "type": "article",
+      "venue": "Critical Care",
+      "authors": [
+        "A. Daniel Martin",
+        "Barbara K. Smith",
+        "Paul Wesley Davenport",
+        "Eloise M. Harman",
+        "Ricardo J. Gonzalez‐Rothi",
+        "Maher A. Baz"
+      ],
+      "score": 136,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2196644812",
+      "doi": "10.1007/s40279-015-0451-3",
+      "title": "Effect of Training Leading to Repetition Failure on Muscular Strength: A Systematic Review and Meta-Analysis",
+      "year": 2015,
+      "cites": 229,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Timothy B. Davies",
+        "Rhonda Orr",
+        "Mark Halaki",
+        "Daniel A. Hackett"
+      ],
+      "score": 133,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3003203428",
+      "doi": "10.1007/s40279-020-01258-z",
+      "title": "Determining the Sites of Neural Adaptations to Resistance Training: A Systematic Review and Meta-analysis",
+      "year": 2020,
+      "cites": 169,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Ummatul Siddique",
+        "Simin Rahman",
+        "Ashlyn K. Frazer",
+        "Alan J. Pearce",
+        "Glyn Howatson",
+        "Dawson J. Kidgell"
+      ],
+      "score": 133,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2102643047",
+      "doi": "10.1111/sms.12536",
+      "title": "Effects of resistance training with moderate vs heavy loads on muscle mass and strength in the elderly: A meta‐analysis",
+      "year": 2015,
+      "cites": 303,
+      "type": "article",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Robert Csapo",
+        "Luis M. Alegre"
+      ],
+      "score": 131,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2795197952",
+      "doi": "10.1007/s40279-018-0907-3",
+      "title": "Change of Direction Speed: Toward a Strength Training Approach with Accentuated Eccentric Muscle Actions",
+      "year": 2018,
+      "cites": 254,
+      "type": "article",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Hélmi Chaabène",
+        "Olaf Prieske",
+        "Yassine Negra",
+        "Urs Granacher"
+      ],
+      "score": 130,
+      "queries": [
+        "eccentric training strength"
+      ]
+    }
+  ],
+  "all": [
+    {
+      "id": "https://openalex.org/W2785296726",
+      "doi": "10.1007/s40279-018-0862-z",
+      "title": "The Importance of Muscular Strength: Training Considerations",
+      "year": 2018,
+      "cites": 1453,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Timothy J. Suchomel",
+        "Sophia Nimphius",
+        "Christopher R. Bellon",
+        "Michael Henry Stone"
+      ],
+      "score": 741,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3042851186",
+      "doi": "10.1186/s40798-020-00260-z",
+      "title": "Test–Retest Reliability of the One-Repetition Maximum (1RM) Strength Assessment: a Systematic Review",
+      "year": 2020,
+      "cites": 630,
+      "type": "review",
+      "venue": "Sports Medicine - Open",
+      "authors": [
+        "Jozo Grgić",
+        "Bruno Lazinica",
+        "Brad Jon Schoenfeld",
+        "Željko Pedišić"
+      ],
+      "score": 494,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2001289296",
+      "doi": "10.1055/s-0030-1248333",
+      "title": "Movement Velocity as a Measure of Loading Intensity in Resistance Training",
+      "year": 2010,
+      "cites": 1079,
+      "type": "article",
+      "venue": "International Journal of Sports Medicine",
+      "authors": [
+        "Juan José González‐Badillo",
+        "Luis Sánchez‐Medina"
+      ],
+      "score": 370,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2792557164",
+      "doi": "10.1007/s40279-018-0872-x",
+      "title": "Effect of Resistance Training Frequency on Gains in Muscular Strength: A Systematic Review and Meta-Analysis",
+      "year": 2018,
+      "cites": 527,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Jozo Grgić",
+        "Brad Jon Schoenfeld",
+        "Timothy B. Davies",
+        "Bruno Lazinica",
+        "James W. Krieger",
+        "Željko Pedišić"
+      ],
+      "score": 363,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2137219769",
+      "doi": "10.1136/bjsm.2008.051417",
+      "title": "The effects of eccentric versus concentric resistance training on muscle strength and mass in healthy adults: a systematic review with meta-analysis",
+      "year": 2008,
+      "cites": 822,
+      "type": "review",
+      "venue": "British Journal of Sports Medicine",
+      "authors": [
+        "Marc Roig",
+        "Kelly Kathleen O’Brien",
+        "G Kirk",
+        "R. Murray",
+        "Pat McKinnon",
+        "Babak Shadgan"
+      ],
+      "score": 351,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2914790474",
+      "doi": "10.1113/jp277250",
+      "title": "The increase in muscle force after 4 weeks of strength training is mediated by adaptations in motor unit recruitment and rate coding",
+      "year": 2019,
+      "cites": 578,
+      "type": "article",
+      "venue": "The Journal of Physiology",
+      "authors": [
+        "Alessandro Del Vecchio",
+        "Andrea Casolo",
+        "Francesco Negro",
+        "Matteo Scorcelletti",
+        "Ilenia Bazzucchi",
+        "Roger M. Enoka"
+      ],
+      "score": 314,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3123014039",
+      "doi": "10.1016/j.jshs.2021.01.007",
+      "title": "Effects of resistance training performed to repetition failure or non-failure on muscular strength and hypertrophy: A systematic review and meta-analysis",
+      "year": 2021,
+      "cites": 313,
+      "type": "review",
+      "venue": "Journal of Sport and Health Science",
+      "authors": [
+        "Jozo Grgić",
+        "Brad Jon Schoenfeld",
+        "John P. Orazem",
+        "Filip Sabol"
+      ],
+      "score": 264,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2079177677",
+      "doi": "10.1249/mss.0b013e3181d2013a",
+      "title": "Adaptations in Athletic Performance after Ballistic Power versus Strength Training",
+      "year": 2010,
+      "cites": 641,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Prue Cormie",
+        "Michael R. McGuigan",
+        "Robert Usher Newton"
+      ],
+      "score": 220,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2772172985",
+      "doi": "10.1007/s40279-017-0835-7",
+      "title": "Effects of Strength Training on the Physiological Determinants of Middle- and Long-Distance Running Performance: A Systematic Review",
+      "year": 2017,
+      "cites": 309,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Richard C. Blagrove",
+        "Glyn Howatson",
+        "Philip R. Hayes"
+      ],
+      "score": 201,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3166899896",
+      "doi": "10.1007/s40279-021-01488-9",
+      "title": "Training for Muscular Strength: Methods for Monitoring and Adjusting Training Intensity",
+      "year": 2021,
+      "cites": 243,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Timothy J. Suchomel",
+        "Sophia Nimphius",
+        "Christopher R. Bellon",
+        "William Guy Hornsby",
+        "Michael Henry Stone"
+      ],
+      "score": 152,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2152402882",
+      "doi": "10.1113/jp270570",
+      "title": "Post‐exercise cold water immersion attenuates acute anabolic signalling and long‐term adaptations in muscle to strength training",
+      "year": 2015,
+      "cites": 323,
+      "type": "article",
+      "venue": "The Journal of Physiology",
+      "authors": [
+        "Llion Arwyn Roberts",
+        "Truls Raastad",
+        "James F. Markworth",
+        "Vandré Casagrande Figueiredo",
+        "Ingrid Marie Egner",
+        "Anthony J. Shield"
+      ],
+      "score": 139,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2114147977",
+      "doi": "10.1186/cc10081",
+      "title": "Inspiratory muscle strength training improves weaning outcome in failure to wean patients: a randomized trial",
+      "year": 2011,
+      "cites": 345,
+      "type": "article",
+      "venue": "Critical Care",
+      "authors": [
+        "A. Daniel Martin",
+        "Barbara K. Smith",
+        "Paul Wesley Davenport",
+        "Eloise M. Harman",
+        "Ricardo J. Gonzalez‐Rothi",
+        "Maher A. Baz"
+      ],
+      "score": 136,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2196644812",
+      "doi": "10.1007/s40279-015-0451-3",
+      "title": "Effect of Training Leading to Repetition Failure on Muscular Strength: A Systematic Review and Meta-Analysis",
+      "year": 2015,
+      "cites": 229,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Timothy B. Davies",
+        "Rhonda Orr",
+        "Mark Halaki",
+        "Daniel A. Hackett"
+      ],
+      "score": 133,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3003203428",
+      "doi": "10.1007/s40279-020-01258-z",
+      "title": "Determining the Sites of Neural Adaptations to Resistance Training: A Systematic Review and Meta-analysis",
+      "year": 2020,
+      "cites": 169,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Ummatul Siddique",
+        "Simin Rahman",
+        "Ashlyn K. Frazer",
+        "Alan J. Pearce",
+        "Glyn Howatson",
+        "Dawson J. Kidgell"
+      ],
+      "score": 133,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2102643047",
+      "doi": "10.1111/sms.12536",
+      "title": "Effects of resistance training with moderate vs heavy loads on muscle mass and strength in the elderly: A meta‐analysis",
+      "year": 2015,
+      "cites": 303,
+      "type": "article",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Robert Csapo",
+        "Luis M. Alegre"
+      ],
+      "score": 131,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2795197952",
+      "doi": "10.1007/s40279-018-0907-3",
+      "title": "Change of Direction Speed: Toward a Strength Training Approach with Accentuated Eccentric Muscle Actions",
+      "year": 2018,
+      "cites": 254,
+      "type": "article",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Hélmi Chaabène",
+        "Olaf Prieske",
+        "Yassine Negra",
+        "Urs Granacher"
+      ],
+      "score": 130,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2789693423",
+      "doi": "10.1080/17461391.2018.1450898",
+      "title": "Effects of different intensities of resistance training with equated volume load on muscle strength and hypertrophy",
+      "year": 2018,
+      "cites": 251,
+      "type": "article",
+      "venue": "European Journal of Sport Science",
+      "authors": [
+        "Thiago Lasevicius",
+        "Carlos Ugrinowitsch",
+        "Brad Jon Schoenfeld",
+        "Hamilton Roschel",
+        "Lucas Duarte Tavares",
+        "Eduardo O. De Souza"
+      ],
+      "score": 128,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2620166903",
+      "doi": "10.3389/fphys.2017.00331",
+      "title": "Greater Neural Adaptations following High- vs. Low-Load Resistance Training",
+      "year": 2017,
+      "cites": 267,
+      "type": "article",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Nathaniel D.M. Jenkins",
+        "Amelia A. Miramonti",
+        "Ethan C. Hill",
+        "Cory M. Smith",
+        "Kristen Cecilia Cochrane-Snyman",
+        "Terry J. Housh"
+      ],
+      "score": 128,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1977738377",
+      "doi": "10.1249/mss.0b013e3181cf818d",
+      "title": "Influence of Strength on Magnitude and Mechanisms of Adaptation to Power Training",
+      "year": 2010,
+      "cites": 334,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Prue Cormie",
+        "Michael R. McGuigan",
+        "Robert Usher Newton"
+      ],
+      "score": 114,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2063808936",
+      "doi": "10.1007/s00421-009-1204-5",
+      "title": "The effects of low-intensity resistance training with vascular restriction on leg muscle strength in older men",
+      "year": 2009,
+      "cites": 339,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Murat Hakan Karabulut",
+        "Takashi Abe",
+        "Yoshiaki Sato",
+        "Michael George Bemben"
+      ],
+      "score": 112,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2070214804",
+      "doi": "10.1519/jsc.0b013e3181a4e7f0",
+      "title": "Lower Limb Maximal Dynamic Strength and Agility Determinants in Elite Basketball Players",
+      "year": 2009,
+      "cites": 340,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Anis Chaouachi",
+        "Matt Brughelli",
+        "Karim Chamari",
+        "Greg Levin",
+        "Nidhal Ben Abdelkrim",
+        "Louis Laurencelle"
+      ],
+      "score": 112,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3163737201",
+      "doi": "10.3390/ijerph18105257",
+      "title": "Effects of Velocity-Based Training on Strength and Power in Elite Athletes—A Systematic Review",
+      "year": 2021,
+      "cites": 127,
+      "type": "review",
+      "venue": "International Journal of Environmental Research and Public Health",
+      "authors": [
+        "Michał Włodarczyk",
+        "Przemysław Adamus",
+        "Jacek Zieliński",
+        "Adam Kantanista"
+      ],
+      "score": 107,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2031288433",
+      "doi": "10.1519/jsc.0b013e3181aa36a2",
+      "title": "Effect of Preseason Concurrent Muscular Strength and High-Intensity Interval Training in Professional Soccer Players",
+      "year": 2010,
+      "cites": 295,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Pui-Lam Wong",
+        "Anis Chaouachi",
+        "Karim Chamari",
+        "Alexandre Dellal",
+        "Ulrik Wisløff"
+      ],
+      "score": 101,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4410955948",
+      "doi": "10.1038/s41598-025-03070-z",
+      "title": "Effects of strength training on neuromuscular adaptations in the development of maximal strength: a systematic review and meta-analysis",
+      "year": 2025,
+      "cites": 82,
+      "type": "review",
+      "venue": "Scientific Reports",
+      "authors": [
+        "Wenchao Rong",
+        "Kim Geok Soh",
+        "Shamsulariffin Samsudin",
+        "Yue Zhao",
+        "Hucheng Ma",
+        "Xinrui Zhang"
+      ],
+      "score": 99,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3128472674",
+      "doi": "10.1519/jsc.0000000000003936",
+      "title": "Effects of Resistance Training Performed to Failure or Not to Failure on Muscle Strength, Hypertrophy, and Power Output: A Systematic Review With Meta-Analysis",
+      "year": 2021,
+      "cites": 116,
+      "type": "review",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Alexandra Ferreira Vieira",
+        "Daniel Umpierre",
+        "Juliana Lopes Teodoro",
+        "Salime Chedid Lisboa",
+        "Bruno Manfredini Baroni",
+        "Míkel Izquierdo"
+      ],
+      "score": 98,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4400386601",
+      "doi": "10.1007/s40279-024-02069-2",
+      "title": "Exploring the Dose–Response Relationship Between Estimated Resistance Training Proximity to Failure, Strength Gain, and Muscle Hypertrophy: A Series of Meta-Regressions",
+      "year": 2024,
+      "cites": 113,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Zac P. Robinson",
+        "Joshua C. Pelland",
+        "Jacob F. Remmert",
+        "Martin C. Refalo",
+        "Ivan Jukić",
+        "James Steele"
+      ],
+      "score": 91,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2059006142",
+      "doi": "10.1371/journal.pone.0052843",
+      "title": "Effects of Blood Flow Restricted Low-Intensity Concentric or Eccentric Training on Muscle Size and Strength",
+      "year": 2012,
+      "cites": 242,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Tomohiro Yasuda",
+        "Jeremy P. Loenneke",
+        "Robert S. Thiebaud",
+        "Takashi Abe"
+      ],
+      "score": 90,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2121206484",
+      "doi": "10.1007/s00421-009-1292-2",
+      "title": "Effects of strength training with eccentric overload on muscle adaptation in male athletes",
+      "year": 2009,
+      "cites": 269,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Birgit Friedmann‐Bette",
+        "Timm Bauer",
+        "Ralf Kinscherf",
+        "Silke Vorwald",
+        "Konstanze Klute",
+        "Dirk Bischoff"
+      ],
+      "score": 88,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2030282666",
+      "doi": "10.1007/s00421-008-0980-7",
+      "title": "Effects of eccentric strength training on biceps femoris muscle architecture and knee joint range of movement",
+      "year": 2009,
+      "cites": 256,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Tara Potier",
+        "Caroline M. Alexander",
+        "Olivier Seynnes"
+      ],
+      "score": 84,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2339797433",
+      "doi": "10.3389/fphys.2016.00149",
+      "title": "Greater Strength Gains after Training with Accentuated Eccentric than Traditional Isoinertial Loads in Already Strength-Trained Men",
+      "year": 2016,
+      "cites": 183,
+      "type": "article",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Simon Walker",
+        "Anthony J. Blazevich",
+        "Guy Gregory Haff",
+        "James J. Tufano",
+        "Robert Usher Newton",
+        "Keijo Häkkinen"
+      ],
+      "score": 83,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2013396542",
+      "doi": "10.1249/mss.0b013e3181c67eec",
+      "title": "Concurrent Endurance and Strength Training Not to Failure Optimizes Performance Gains",
+      "year": 2010,
+      "cites": 236,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Mikel Izquierdo-Gabarren",
+        "Rafael González de Txabarri Expósito",
+        "Jesús G. Pallarés",
+        "Luis Sánchez‐Medina",
+        "Eduardo Villarreal",
+        "Míkel Izquierdo"
+      ],
+      "score": 81,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2032718429",
+      "doi": "10.1007/s00421-013-2781-x",
+      "title": "Maximal and explosive strength training elicit distinct neuromuscular adaptations, specific to the training stimulus",
+      "year": 2013,
+      "cites": 206,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Neale Anthony Tillin",
+        "Jonathan P. Folland"
+      ],
+      "score": 80,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2143349681",
+      "doi": "10.1111/j.1748-1716.2011.02271.x",
+      "title": "Neural adaptations to strength training: Moving beyond transcranial magnetic stimulation and reflex studies",
+      "year": 2011,
+      "cites": 222,
+      "type": "review",
+      "venue": "Acta Physiologica",
+      "authors": [
+        "Timothy J. Carroll",
+        "Victor Selvarajah Selvanayagam",
+        "Stephan P. Riek",
+        "John G. Semmler"
+      ],
+      "score": 79,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2143539577",
+      "doi": "10.1007/s00421-011-2012-2",
+      "title": "Neural adaptations to electrical stimulation strength training",
+      "year": 2011,
+      "cites": 212,
+      "type": "review",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Tibor Hortobágyi",
+        "Nicola Angelo Maffiuletti"
+      ],
+      "score": 76,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3014070888",
+      "doi": "10.4085/1062-6050-194-19",
+      "title": "The Effects of Eccentric Training on Biceps Femoris Architecture and Strength: A Systematic Review With Meta-Analysis",
+      "year": 2020,
+      "cites": 95,
+      "type": "review",
+      "venue": "Journal of Athletic Training",
+      "authors": [
+        "Rémy Gerard",
+        "Léo Gojon",
+        "Philippe Declève",
+        "Joachim VAN CANT"
+      ],
+      "score": 75,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2317277880",
+      "doi": "10.1152/japplphysiol.00091.2016",
+      "title": "Training-specific functional, neural, and hypertrophic adaptations to explosive- vs. sustained-contraction strength training",
+      "year": 2016,
+      "cites": 164,
+      "type": "article",
+      "venue": "Journal of Applied Physiology",
+      "authors": [
+        "Thomas Grant Balshaw",
+        "Garry J. Massey",
+        "Tom Maden‐Wilkinson",
+        "Neale Anthony Tillin",
+        "Jonathan P. Folland"
+      ],
+      "score": 75,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2589162984",
+      "doi": "10.1007/s00421-017-3560-x",
+      "title": "Changes in agonist neural drive, hypertrophy and pre-training strength all contribute to the individual strength gains after resistance training",
+      "year": 2017,
+      "cites": 156,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Thomas Grant Balshaw",
+        "Garry J. Massey",
+        "Tom Maden‐Wilkinson",
+        "Antonio J. Morales‐Artacho",
+        "Alexandra McKeown",
+        "Clare L. Appleby"
+      ],
+      "score": 75,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2740933582",
+      "doi": "10.1007/s00421-017-3688-8",
+      "title": "Acute and chronic neuromuscular adaptations to local vibration training",
+      "year": 2017,
+      "cites": 157,
+      "type": "review",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Robin Souron",
+        "Thibault Besson",
+        "Guillaume Y. Millet",
+        "Thomas Lapole"
+      ],
+      "score": 75,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2131102872",
+      "doi": "10.1055/s-2007-989405",
+      "title": "Effects of Strength Training and Vascular Occlusion",
+      "year": 2008,
+      "cites": 234,
+      "type": "article",
+      "venue": "International Journal of Sports Medicine",
+      "authors": [
+        "Gilberto Candido Laurentino",
+        "Carlos Ugrinowitsch",
+        "André Yui Aihara",
+        "Artur da Rocha Corrêa Fernandes",
+        "Allen C. Parcell",
+        "Mark Donald Ricard"
+      ],
+      "score": 74,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2962766163",
+      "doi": "10.1080/02640414.2019.1626071",
+      "title": "Reliability and validity of different methods of estimating the one-repetition maximum during the free-weight prone bench pull exercise",
+      "year": 2019,
+      "cites": 137,
+      "type": "article",
+      "venue": "Journal of Sports Sciences",
+      "authors": [
+        "Amador García‐Ramos",
+        "Paola Barboza-González",
+        "David Ulloa-Díaz",
+        "Ángela Rodríguez Perea",
+        "Darío Martínez García",
+        "Francisco Guede-Rojas"
+      ],
+      "score": 74,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W405855613",
+      "doi": "10.1016/j.neuroscience.2015.05.057",
+      "title": "Increased cross-education of muscle strength and reduced corticospinal inhibition following eccentric strength training",
+      "year": 2015,
+      "cites": 169,
+      "type": "article",
+      "venue": "Neuroscience",
+      "authors": [
+        "Dawson J. Kidgell",
+        "Ashlyn K. Frazer",
+        "Timo Rantalainen",
+        "Ilona Ruotsalainen",
+        "Juha P. Ahtiainen",
+        "Janne Avela"
+      ],
+      "score": 73,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2132102242",
+      "doi": "10.1111/j.1600-0838.2008.00788.x",
+      "title": "Ischemic strength training: a low‐load alternative to heavy resistance exercise?",
+      "year": 2008,
+      "cites": 227,
+      "type": "review",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Mathias Wernbom",
+        "Jesper Augustsson",
+        "Truls Raastad"
+      ],
+      "score": 72,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2783600495",
+      "doi": "10.1519/jsc.0000000000002414",
+      "title": "Training Volume, Not Frequency, Indicative of Maximal Strength Adaptations to Resistance Training",
+      "year": 2018,
+      "cites": 138,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Ryan J. Colquhoun",
+        "Chris Gai",
+        "Danielle Aguilar",
+        "Daniel Bove",
+        "Jeff Dolan",
+        "Andres Vargas"
+      ],
+      "score": 70,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2567498439",
+      "doi": "10.1002/mus.25537",
+      "title": "Heavier and lighter load resistance training to momentary failure produce similar increases in strength with differing degrees of discomfort",
+      "year": 2017,
+      "cites": 144,
+      "type": "article",
+      "venue": "Muscle & Nerve",
+      "authors": [
+        "James Peter Fisher",
+        "James Steele"
+      ],
+      "score": 69,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4382198050",
+      "doi": "10.1519/jsc.0000000000004543",
+      "title": "Long-Term Neurophysiological Adaptations to Strength Training: A Systematic Review With Cross-Sectional Studies",
+      "year": 2023,
+      "cites": 70,
+      "type": "review",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Paulo Santos",
+        "João Rocha Vaz",
+        "Joana M. Correia",
+        "Tiago Neto",
+        "Pedro Pezarat‐Correia"
+      ],
+      "score": 69,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3152781475",
+      "doi": "10.1007/s40279-021-01460-7",
+      "title": "Effects of Variations in Resistance Training Frequency on Strength Development in Well-Trained Populations and Implications for In-Season Athlete Training: A Systematic Review and Meta-analysis",
+      "year": 2021,
+      "cites": 80,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Matthew Cuthbert",
+        "G. Gregory Haff",
+        "Shawn M. Arent",
+        "Nicholas Joel Ripley",
+        "John J. McMahon",
+        "Martin Evans"
+      ],
+      "score": 68,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2034987234",
+      "doi": "10.1519/jsc.0b013e3181d67c4b",
+      "title": "Influence of Previous Experience on Resistance Training on Reliability of One-Repetition Maximum Test",
+      "year": 2010,
+      "cites": 197,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Raphael Mendes Ritti‐Dias",
+        "Ademar Avelar",
+        "Emanuel Péricles Salvador",
+        "Edílson Serpeloni Cyrino"
+      ],
+      "score": 67,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2013006641",
+      "doi": "10.1007/s00421-009-1307-z",
+      "title": "Effect of heavy strength training on thigh muscle cross-sectional area, performance determinants, and performance in well-trained cyclists",
+      "year": 2009,
+      "cites": 204,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Bent Ronny Rønnestad",
+        "Ernst Albin Hansen",
+        "Truls Raastad"
+      ],
+      "score": 67,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3081645607",
+      "doi": "10.1123/ijspp.2019-0999",
+      "title": "Superior Changes in Jump, Sprint, and Change-of-Direction Performance but Not Maximal Strength Following 6 Weeks of Velocity-Based Training Compared With 1-Repetition-Maximum Percentage-Based Training",
+      "year": 2020,
+      "cites": 114,
+      "type": "article",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Harry G. Banyard",
+        "James J. Tufano",
+        "Jonathon J. S. Weakley",
+        "Sam Shi Xuan Wu",
+        "Ivan Jukić",
+        "Kazunori Nosaka"
+      ],
+      "score": 66,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2517205263",
+      "doi": "10.1519/jsc.0000000000001605",
+      "title": "Isometric Midthigh Pull Reliability and Relationship to Deadlift One Repetition Maximum",
+      "year": 2016,
+      "cites": 145,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "John K. De Witt",
+        "Kirk L. English",
+        "J. Brent Crowell",
+        "Kent L. Kalogera",
+        "Mark E. Guilliams",
+        "Bruce Nieschwitz"
+      ],
+      "score": 66,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2586947305",
+      "doi": "10.1519/jsc.0000000000001787",
+      "title": "Effect of Resistance Training to Muscle Failure vs. Volitional Interruption at High- and Low-Intensities on Muscle Mass and Strength",
+      "year": 2017,
+      "cites": 134,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Sanmy Rocha Nóbrega",
+        "Carlos Ugrinowitsch",
+        "Lucas Pintanel",
+        "Cintia Aparecida de Oliveira Barcelos",
+        "Cleiton Augusto Libardi"
+      ],
+      "score": 64,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1966066009",
+      "doi": "10.1519/jsc.0b013e3182717318",
+      "title": "Familiarization and Reliability of One Repetition Maximum Strength Testing in Older Women",
+      "year": 2012,
+      "cites": 171,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Matheus Amarante do Nascimento",
+        "Renata Selvatici Borges Januário",
+        "Aline Mendes Gerage",
+        "Jerry Lawrence Mayhew",
+        "Fábio Luiz Cheche Pina",
+        "Edílson Serpeloni Cyrino"
+      ],
+      "score": 64,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2008236912",
+      "doi": "10.1002/mus.21297",
+      "title": "Behavior of fascicles and the myotendinous junction of human medial gastrocnemius following eccentric strength training",
+      "year": 2009,
+      "cites": 193,
+      "type": "article",
+      "venue": "Muscle & Nerve",
+      "authors": [
+        "Julien Duclay",
+        "Alain Martin",
+        "Alice Duclay",
+        "Gilles Cometti",
+        "Michel Pousson"
+      ],
+      "score": 63,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2595700581",
+      "doi": "10.1111/sms.12877",
+      "title": "Changes in muscle architecture of biceps femoris induced by eccentric strength training with nordic hamstring exercise",
+      "year": 2017,
+      "cites": 132,
+      "type": "article",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Diego Alonso-Fernández",
+        "Pedro Docampo-Blanco",
+        "J. Martinez‐Fernandez"
+      ],
+      "score": 63,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3212981979",
+      "doi": "10.1371/journal.pone.0259790",
+      "title": "Effects of velocity based training vs. traditional 1RM percentage-based training on improving strength, jump, linear sprint and change of direction speed performance: A Systematic review with meta-analysis",
+      "year": 2021,
+      "cites": 74,
+      "type": "review",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Kaifang Liao",
+        "Xinxin Wang",
+        "Mengyuan Han",
+        "Lin-Long Li",
+        "George P. Nassis",
+        "Yongming Li"
+      ],
+      "score": 62,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2768553692",
+      "doi": "10.1519/jsc.0000000000002369",
+      "title": "Validity and Reliability of the Load-Velocity Relationship to Predict the One-Repetition Maximum in Deadlift",
+      "year": 2017,
+      "cites": 129,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Ludwig Ruf",
+        "Clément Chéry",
+        "Kristie-Lee Taylor"
+      ],
+      "score": 62,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2022204551",
+      "doi": "10.1016/j.exger.2010.03.008",
+      "title": "Preservation of eccentric strength in older adults: Evidence, mechanisms and implications for training and rehabilitation",
+      "year": 2010,
+      "cites": 179,
+      "type": "review",
+      "venue": "Experimental Gerontology",
+      "authors": [
+        "Marc Roig",
+        "Donna L. MacIntyre",
+        "Janice Jennifer Eng",
+        "Marco Vincenzo Narici",
+        "Constantinos N. Maganaris",
+        "Wendy Darlene Reid"
+      ],
+      "score": 61,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2169360809",
+      "doi": "10.1111/j.1469-445x.2012.01065.x",
+      "title": "Short-term training for explosive strength causes neural and mechanical adaptations",
+      "year": 2012,
+      "cites": 163,
+      "type": "article",
+      "venue": "Experimental Physiology",
+      "authors": [
+        "Neale Anthony Tillin",
+        "Matthew T.G. Pain",
+        "Jonathan P. Folland"
+      ],
+      "score": 61,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2091681809",
+      "doi": "10.1519/jsc.0000000000000366",
+      "title": "A Comparison of Traditional and Block Periodized Strength Training Programs in Trained Athletes",
+      "year": 2014,
+      "cites": 147,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Sandro Bartolomei",
+        "Jay R. Hoffman",
+        "Franco Merni",
+        "Jeffrey R. Stout"
+      ],
+      "score": 60,
+      "queries": [
+        "periodization strength",
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2404560999",
+      "doi": "10.1007/s11357-016-9921-2",
+      "title": "Effects of age and sex on neuromuscular-mechanical determinants of muscle strength",
+      "year": 2016,
+      "cites": 130,
+      "type": "article",
+      "venue": "AGE",
+      "authors": [
+        "Rui Wu",
+        "Eamonn Delahunt",
+        "Massimiliano Ditroilo",
+        "Madeleine M. Lowery",
+        "Giuseppe DE VITO"
+      ],
+      "score": 59,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4416976998",
+      "doi": "10.1007/s40279-025-02344-w",
+      "title": "The Resistance Training Dose Response: Meta-Regressions Exploring the Effects of Weekly Volume and Frequency on Muscle Hypertrophy and Strength Gains",
+      "year": 2025,
+      "cites": 65,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Joshua C. Pelland",
+        "Jacob F. Remmert",
+        "Zac P. Robinson",
+        "Seth R. Hinson",
+        "Michael Christopher Zourdos"
+      ],
+      "score": 58,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4292470353",
+      "doi": "10.3389/fphys.2022.926972",
+      "title": "The effectiveness of traditional vs. velocity-based strength training on explosive and maximal strength performance: A network meta-analysis",
+      "year": 2022,
+      "cites": 64,
+      "type": "review",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Steffen Held",
+        "Kevin Speer",
+        "Ludwig Rappelt",
+        "Pamela Vanessa Wicker",
+        "Lars Donath"
+      ],
+      "score": 58,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2099617805",
+      "doi": "10.1111/sms.12186",
+      "title": "Muscle conduction velocity, strength, neural activity, and morphological changes after eccentric and concentric training",
+      "year": 2014,
+      "cites": 141,
+      "type": "article",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Eduardo Lusa Cadore",
+        "Miriam González‐Izal",
+        "Jesús G. Pallarés",
+        "Javier Rodríguez-Falces",
+        "K. Häkkinen",
+        "William J. Kraemer"
+      ],
+      "score": 58,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2086020533",
+      "doi": "10.1519/jsc.0b013e31823b06ff",
+      "title": "Associations of Maximal Strength and Muscular Endurance Test Scores with Cardiorespiratory Fitness and Body Composition",
+      "year": 2011,
+      "cites": 158,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Jani P. Vaara",
+        "Heikki Kyröläinen",
+        "Jaakko Niemi",
+        "Olli Ohrankämmen",
+        "Arja Helena Häkkinen",
+        "Sheila S. Gagnon"
+      ],
+      "score": 56,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2045115520",
+      "doi": "10.1007/s00421-009-1190-7",
+      "title": "Neural adaptations underlying cross-education after unilateral strength training",
+      "year": 2009,
+      "cites": 160,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Marius Steiro Fimland",
+        "Jan Helgerud",
+        "Gerd Marie Solstad",
+        "Vegard Moe Iversen",
+        "Gunnar Leivseth",
+        "Jan Hoff"
+      ],
+      "score": 53,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1952575627",
+      "doi": "10.1002/2015wr017820",
+      "title": "One hundred years of return period: Strengths and limitations",
+      "year": 2015,
+      "cites": 113,
+      "type": "article",
+      "venue": "Water Resources Research",
+      "authors": [
+        "Elena Volpi",
+        "Aldo Fiori",
+        "Salvatore Grimaldi",
+        "Federico Lombardo",
+        "Demetris Koutsoyiannis"
+      ],
+      "score": 49,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2128607733",
+      "doi": "10.1007/s00421-010-1519-2",
+      "title": "Enhanced neural drive after maximal strength training in multiple sclerosis patients",
+      "year": 2010,
+      "cites": 143,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Marius Steiro Fimland",
+        "Jan Helgerud",
+        "Markus Grüber",
+        "Gunnar Leivseth",
+        "Jan Hoff"
+      ],
+      "score": 49,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2293977182",
+      "doi": "10.1371/journal.pone.0150799",
+      "title": "Effects of Heavy Strength Training on Running Performance and Determinants of Running Performance in Female Endurance Athletes",
+      "year": 2016,
+      "cites": 105,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Olav Vikmoen",
+        "Truls Raastad",
+        "Olivier Seynnes",
+        "Kristoffer Bergstrøm",
+        "Stian Ellefsen",
+        "Bent Ronny Rønnestad"
+      ],
+      "score": 48,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4313556441",
+      "doi": "10.1136/bjsports-2022-106069",
+      "title": "Investigating the autoregulation of applied blood flow restriction training pressures in healthy, physically active adults: an intervention study evaluating acute training responses and safety",
+      "year": 2023,
+      "cites": 64,
+      "type": "article",
+      "venue": "British Journal of Sports Medicine",
+      "authors": [
+        "Ewoud Jacobs",
+        "Nicholas D. Rolnick",
+        "Evi Wezenbeek",
+        "Lenka Stroobant",
+        "Robbe Capelleman",
+        "Nele Arnout"
+      ],
+      "score": 47,
+      "queries": [
+        "autoregulation resistance training RPE"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2744537855",
+      "doi": "10.1123/ijspp.2017-0302",
+      "title": "Prediction of the Maximum Number of Repetitions and Repetitions in Reserve From Barbell Velocity",
+      "year": 2017,
+      "cites": 97,
+      "type": "article",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Amador García‐Ramos",
+        "Alejandro Torrejón",
+        "Belén Feriche",
+        "Antonio J. Morales‐Artacho",
+        "Alejandro Pérez‐Castilla",
+        "Paulino Padial"
+      ],
+      "score": 47,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2595771494",
+      "doi": "10.1519/jsc.0000000000001901",
+      "title": "Efficacy of the Repetitions in Reserve-Based Rating of Perceived Exertion for the Bench Press in Experienced and Novice Benchers",
+      "year": 2017,
+      "cites": 95,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Michael J. Ormsbee",
+        "Joseph P. Carzoli",
+        "Alex Klemp",
+        "Brittany R. Allman",
+        "Michael Christopher Zourdos",
+        "Jeong‐Su Kim"
+      ],
+      "score": 46,
+      "queries": [
+        "autoregulation resistance training RPE"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2901605369",
+      "doi": "10.3390/jfmk3040055",
+      "title": "The Role of Velocity Based Training in the Strength Periodization for Modern Athletes",
+      "year": 2018,
+      "cites": 89,
+      "type": "article",
+      "venue": "Journal of Functional Morphology and Kinesiology",
+      "authors": [
+        "Aristide Guerriero",
+        "Carlo Varalda",
+        "Maria Francesca Piacentini"
+      ],
+      "score": 45,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3043934454",
+      "doi": "10.5114/biolsport.2020.96317",
+      "title": "Effect of resistance training to muscle failure vs non-failure on strength, hypertrophy and muscle architecture in trained individuals",
+      "year": 2020,
+      "cites": 78,
+      "type": "article",
+      "venue": "Biology of Sport",
+      "authors": [
+        "Natalia Santanielo",
+        "Sanmy Rocha Nóbrega",
+        "Maíra C. Scarpelli",
+        "Ieda Fernanda Alvarez",
+        "Gabriele B. Otoboni",
+        "Lucas Pintanel"
+      ],
+      "score": 45,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2024005832",
+      "doi": "10.1016/j.jsams.2015.01.011",
+      "title": "Plyometric training improves voluntary activation and strength during isometric, concentric and eccentric contractions",
+      "year": 2015,
+      "cites": 105,
+      "type": "article",
+      "venue": "Journal of science and medicine in sport",
+      "authors": [
+        "Martin Behrens",
+        "Anett Mau‐Moeller",
+        "Karoline Mueller",
+        "Sandra Heise",
+        "Martin Gube",
+        "Nico Beuster"
+      ],
+      "score": 45,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3006236116",
+      "doi": "10.3390/ijerph17041163",
+      "title": "Comparison of the Effect of Different Resistance Training Frequencies on Phase Angle and Handgrip Strength in Obese Women: A Randomized Controlled Trial",
+      "year": 2020,
+      "cites": 69,
+      "type": "article",
+      "venue": "International Journal of Environmental Research and Public Health",
+      "authors": [
+        "Stefania Toselli",
+        "Georgian Bădicu",
+        "Laura Bragonzoni",
+        "Federico Spiga",
+        "Paolo Mazzuca",
+        "Francesco Campa"
+      ],
+      "score": 44,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4226112769",
+      "doi": "10.1519/jsc.0000000000003530",
+      "title": "Autoregulation in Resistance Training: A Comparison of Subjective Versus Objective Methods",
+      "year": 2020,
+      "cites": 75,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Kevin Shattock",
+        "Jason Cameron Tee"
+      ],
+      "score": 44,
+      "queries": [
+        "autoregulation resistance training RPE"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3101426434",
+      "doi": "10.2478/hukin-2020-0011",
+      "title": "Methods for Regulating and Monitoring Resistance Training",
+      "year": 2020,
+      "cites": 76,
+      "type": "article",
+      "venue": "Journal of Human Kinetics",
+      "authors": [
+        "Eric R. Helms",
+        "Kedric Kwan",
+        "Colby A. Sousa",
+        "John Barry Cronin",
+        "Adam G. Storey",
+        "Michael Christopher Zourdos"
+      ],
+      "score": 44,
+      "queries": [
+        "autoregulation resistance training RPE"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2050325704",
+      "doi": "10.1519/jsc.0b013e318220db2c",
+      "title": "Reliability of the One-Repetition-Maximum Power Clean Test in Adolescent Athletes",
+      "year": 2012,
+      "cites": 117,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Avery D. Faigenbaum",
+        "James E. McFarland",
+        "Robert E Herman",
+        "Fernando Naclerio",
+        "Nicholas A. Ratamess",
+        "Jie Kang"
+      ],
+      "score": 44,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1825847965",
+      "doi": "10.1007/s11357-015-9841-6",
+      "title": "Effect of resistance training with different frequencies and detraining on muscular strength and oxidative stress biomarkers in older women",
+      "year": 2015,
+      "cites": 99,
+      "type": "article",
+      "venue": "AGE",
+      "authors": [
+        "Camila S. Padilha",
+        "Alex Silva Ribeiro",
+        "Steven J. Fleck",
+        "Matheus Amarante do Nascimento",
+        "Fábio Luiz Cheche Pina",
+        "Alessandra Miyuki Okino"
+      ],
+      "score": 43,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2895230608",
+      "doi": "10.1519/jsc.0000000000002864",
+      "title": "Individual Muscle Hypertrophy and Strength Responses to High vs. Low Resistance Training Frequencies",
+      "year": 2018,
+      "cites": 82,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Felipe Damas",
+        "Cintia Aparecida de Oliveira Barcelos",
+        "Sanmy Rocha Nóbrega",
+        "Carlos Ugrinowitsch",
+        "Manoel E. Lixandrão",
+        "Lucas Marcelino Eder dos Santos"
+      ],
+      "score": 42,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4224444003",
+      "doi": "10.3389/fphys.2022.873370",
+      "title": "The Effects of Eccentric Strength Training on Flexibility and Strength in Healthy Samples and Laboratory Settings: A Systematic Review",
+      "year": 2022,
+      "cites": 46,
+      "type": "review",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Sebastian Vetter",
+        "Axel Schleichardt",
+        "Hans-Peter Köhler",
+        "Maren Witt"
+      ],
+      "score": 42,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3128252209",
+      "doi": "10.1123/ijspp.2020-0451",
+      "title": "Improved Strength and Recovery After Velocity-Based Training: A Randomized Controlled Trial",
+      "year": 2021,
+      "cites": 60,
+      "type": "article",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Steffen Held",
+        "Anne Hecksteden",
+        "Tim Meyer",
+        "Lars Donath"
+      ],
+      "score": 41,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2739065121",
+      "doi": "10.4081/ejtm.2017.6339",
+      "title": "Strength training with repetitions to failure does not provide additional strength and muscle hypertrophy gains in young women",
+      "year": 2017,
+      "cites": 86,
+      "type": "article",
+      "venue": "European Journal of Translational Myology",
+      "authors": [
+        "Saulo Santos Martorelli",
+        "Eduardo Lusa Cadore",
+        "Míkel Izquierdo",
+        "Rodrigo Souza Celes",
+        "André Santos Martorelli",
+        "Vitor Alonso Cleto"
+      ],
+      "score": 41,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2128801044",
+      "doi": "10.1016/j.nut.2010.12.012",
+      "title": "Handgrip strength and its dialysis determinants in hemodialysis patients",
+      "year": 2011,
+      "cites": 114,
+      "type": "article",
+      "venue": "Nutrition",
+      "authors": [
+        "Viviane de Oliveira Leal",
+        "Milena Barcza Stockler‐Pinto",
+        "Najla Elias Farage",
+        "Luciana Nicolau Aranha",
+        "Denis P. Fouque",
+        "Luiz Antônio dos Anjos"
+      ],
+      "score": 41,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2313812799",
+      "doi": "10.1519/jsc.0000000000001310",
+      "title": "Influence of Age, Maturity, and Body Size on the Spatiotemporal Determinants of Maximal Sprint Speed in Boys",
+      "year": 2015,
+      "cites": 96,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Robert W. Meyers",
+        "Jon L. Oliver",
+        "Michael G. Hughes",
+        "Rhodri S. Lloyd",
+        "John Barry Cronin"
+      ],
+      "score": 41,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2081484799",
+      "doi": "10.1519/jsc.0b013e318278f0db",
+      "title": "Effects of Different Resistance Training Frequencies on the Muscle Strength and Functional Performance of Active Women Older Than 60 Years",
+      "year": 2012,
+      "cites": 107,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Paulo de Tarso Veras Farinatti",
+        "Amandio Aristides Rihan Geraldes",
+        "Martim Bottaro",
+        "Maria Verônica I.C. Lima",
+        "Rodrigo Barbosa de Albuquerque",
+        "Steve Fleck"
+      ],
+      "score": 40,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4205472924",
+      "doi": "10.3390/sports10010007",
+      "title": "Changes in Body Composition and Strength after 12 Weeks of High-Intensity Functional Training with Two Different Loads in Physically Active Men and Women: A Randomized Controlled Study",
+      "year": 2022,
+      "cites": 53,
+      "type": "article",
+      "venue": "Sports",
+      "authors": [
+        "Daniel Kapsis",
+        "Αθανάσιος Τσούκος",
+        "Maria P. Psarraki",
+        "Helen T. Douda",
+        "Ilias Smilios",
+        "Gregory C. Bogdanis"
+      ],
+      "score": 39,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2792732380",
+      "doi": "10.1519/jsc.0000000000002559",
+      "title": "High-Frequency Resistance Training Is Not More Effective Than Low-Frequency Resistance Training in Increasing Muscle Mass and Strength in Well-Trained Men",
+      "year": 2018,
+      "cites": 76,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Gederson Kardec Gomes",
+        "Cristiane M. C. Franco",
+        "Paulo Ricardo Prado Nunes",
+        "Fábio Lera Orsatti"
+      ],
+      "score": 39,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2772036543",
+      "doi": "10.1080/17461391.2017.1415377",
+      "title": "Neural mechanisms of strength increase after one‐week motor imagery training",
+      "year": 2017,
+      "cites": 82,
+      "type": "article",
+      "venue": "European Journal of Sport Science",
+      "authors": [
+        "Sidney Grosprêtre",
+        "Thomas Jacquet",
+        "Florent Lebon",
+        "Charalambos Papaxanthis",
+        "Alain Martin"
+      ],
+      "score": 39,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1868663739",
+      "doi": "10.1016/j.jbi.2015.09.020",
+      "title": "Recognizing the intensity of strength training exercises with wearable sensors",
+      "year": 2015,
+      "cites": 87,
+      "type": "article",
+      "venue": "Journal of Biomedical Informatics",
+      "authors": [
+        "Igor Pernek",
+        "Gregorij Kurillo",
+        "Gregor Štiglic",
+        "Ruzena K. Bajcsy"
+      ],
+      "score": 38,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2138345432",
+      "doi": "10.1152/japplphysiol.00064.2011",
+      "title": "Early neural responses to strength training",
+      "year": 2011,
+      "cites": 105,
+      "type": "article",
+      "venue": "Journal of Applied Physiology",
+      "authors": [
+        "Victor Selvarajah Selvanayagam",
+        "Stephan P. Riek",
+        "Timothy J. Carroll"
+      ],
+      "score": 38,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2266727081",
+      "doi": "10.1519/jsc.0000000000000954",
+      "title": "Influence of Load Intensity on Postexercise Hypotension and Heart Rate Variability after a Strength Training Session",
+      "year": 2015,
+      "cites": 86,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Tiago Costa de Figueiredo",
+        "Jeffrey Michael Willardson",
+        "Humberto Lameira Miranda",
+        "Cláudio Melibeu Bentes",
+        "Víctor Machado Reis",
+        "Roberto Fares Simão Junior"
+      ],
+      "score": 37,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2763191423",
+      "doi": "10.1519/jsc.0000000000002278",
+      "title": "Effects of Low-Load, Higher-Repetition vs. High-Load, Lower-Repetition Resistance Training Not Performed to Failure on Muscle Strength, Mass, and Echo Intensity in Healthy Young Men: A Time-Course Study",
+      "year": 2017,
+      "cites": 76,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Tome Ikezoe",
+        "Takuya Kobayashi",
+        "Masatoshi Nakamura",
+        "Noriaki Ichihashi"
+      ],
+      "score": 37,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2325231286",
+      "doi": "10.1519/jsc.0000000000001250",
+      "title": "Effects of Menstrual Phase–Dependent Resistance Training Frequency on Muscular Hypertrophy and Strength",
+      "year": 2015,
+      "cites": 86,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Mikako Sakamaki‐Sunaga",
+        "Seok‐Ki Min",
+        "Kayoko Kamemoto",
+        "Takanobu Okamoto"
+      ],
+      "score": 37,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2928883592",
+      "doi": "10.1519/jsc.0000000000003086",
+      "title": "Comparison of the Effects of Eccentric, Concentric, and Eccentric-Concentric Isotonic Resistance Training at Two Velocities on Strength and Muscle Hypertrophy",
+      "year": 2019,
+      "cites": 68,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Gürcan Ünlü",
+        "Can Çevikol",
+        "Tuba Melekoğlu"
+      ],
+      "score": 37,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2049433787",
+      "doi": "10.1055/s-0034-1385883",
+      "title": "Neuromuscular Adaptations to Different Modes of Combined Strength and Endurance Training",
+      "year": 2014,
+      "cites": 91,
+      "type": "article",
+      "venue": "International Journal of Sports Medicine",
+      "authors": [
+        "Daniela Eklund",
+        "Timothy S. Pulverenti",
+        "Scott Bankers",
+        "Janne Avela",
+        "Robert Usher Newton",
+        "Moritz Schumann"
+      ],
+      "score": 37,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2822152651",
+      "doi": "10.1007/s00421-018-3937-5",
+      "title": "Determining the potential sites of neural adaptation to cross-education: implications for the cross-education of muscle strength",
+      "year": 2018,
+      "cites": 73,
+      "type": "review",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Ashlyn K. Frazer",
+        "Alan J. Pearce",
+        "Glyn Howatson",
+        "Kevin Thomas",
+        "Stuart Goodall",
+        "Dawson J. Kidgell"
+      ],
+      "score": 37,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1971813451",
+      "doi": "10.1519/jsc.0b013e318239c38e",
+      "title": "Muscle Activation Strategies During Strength Training With Heavy Loading vs. Repetitions to Failure",
+      "year": 2011,
+      "cites": 100,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Emil Sundstrup",
+        "Markus Due Jakobsen",
+        "Christoffer H. Andersen",
+        "Mette Kreutzfeldt Zebis",
+        "Ole Steen Mortensen",
+        "Lars Louis Andersen"
+      ],
+      "score": 36,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2897339724",
+      "doi": "10.1152/jn.00609.2018",
+      "title": "Maximal strength training: the impact of eccentric overload",
+      "year": 2018,
+      "cites": 71,
+      "type": "article",
+      "venue": "Journal of Neurophysiology",
+      "authors": [
+        "Tiril Hoksnes Tøien",
+        "Håvard Pedersen Haglo",
+        "Runar Unhjem",
+        "Jan Hoff",
+        "Eivind Wang"
+      ],
+      "score": 36,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1999432263",
+      "doi": "10.1159/000323267",
+      "title": "Different Molecular and Structural Adaptations with Eccentric and Conventional Strength Training in Elderly Men and Women",
+      "year": 2011,
+      "cites": 98,
+      "type": "article",
+      "venue": "Gerontology",
+      "authors": [
+        "Matthias Mueller",
+        "Fabio Andreas Breil",
+        "Glenn J. Lurman",
+        "Stephan Klossner",
+        "Martin Flück",
+        "Rudolf Billeter-Clark"
+      ],
+      "score": 35,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4220988225",
+      "doi": "10.1519/jsc.0000000000003609",
+      "title": "Velocity Performance Feedback During the Free-Weight Bench Press Testing Procedure: An Effective Strategy to Increase the Reliability and One Repetition Maximum Accuracy Prediction",
+      "year": 2020,
+      "cites": 61,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Ainara Jiménez-Alonso",
+        "Amador García‐Ramos",
+        "Mar Cepero",
+        "Sergio Miras‐Moreno",
+        "Francisco Javier Rojas",
+        "Alejandro Pérez‐Castilla"
+      ],
+      "score": 35,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4413884328",
+      "doi": "10.3390/sports13090298",
+      "title": "Computational Analysis of Neuromuscular Adaptations to Strength and Plyometric Training: An Integrated Modeling Study",
+      "year": 2025,
+      "cites": 39,
+      "type": "article",
+      "venue": "Sports",
+      "authors": [
+        "Dan Cristian Mănescu"
+      ],
+      "score": 35,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3212526423",
+      "doi": "10.1152/japplphysiol.00218.2021",
+      "title": "Lack of increased rate of force development after strength training is explained by specific neural, not muscular, motor unit adaptations",
+      "year": 2021,
+      "cites": 54,
+      "type": "article",
+      "venue": "Journal of Applied Physiology",
+      "authors": [
+        "Alessandro Del Vecchio",
+        "Andrea Casolo",
+        "Jakob Lund Dideriksen",
+        "Per Aagaard",
+        "Francesco Felici",
+        "Deborah Falla"
+      ],
+      "score": 34,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2999104613",
+      "doi": "10.1055/a-1073-7809",
+      "title": "Influence of a Field Hamstring Eccentric Training on Muscle Strength and Flexibility",
+      "year": 2020,
+      "cites": 57,
+      "type": "article",
+      "venue": "International Journal of Sports Medicine",
+      "authors": [
+        "François H. Delvaux",
+        "Cédric Schwartz",
+        "Thibault Decréquy",
+        "Thibault Devalckeneer",
+        "Julien Paulus",
+        "Stephen Bornheim"
+      ],
+      "score": 33,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2902015546",
+      "doi": "10.3390/sports6040163",
+      "title": "Similar Strength and Power Adaptations between Two Different Velocity-Based Training Regimens in Collegiate Female Volleyball Players",
+      "year": 2018,
+      "cites": 62,
+      "type": "article",
+      "venue": "Sports",
+      "authors": [
+        "Jacob T. Rauch",
+        "Irineu Loturco",
+        "Nicholas Cheesman",
+        "Justin Thiel",
+        "Michael R. Alvarez",
+        "Nicholas Miller"
+      ],
+      "score": 32,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1984790371",
+      "doi": "10.1111/j.1469-8749.2009.03409.x",
+      "title": "Neuromuscular adaptations to eccentric strength training in children and adolescents with cerebral palsy",
+      "year": 2010,
+      "cites": 93,
+      "type": "article",
+      "venue": "Developmental Medicine & Child Neurology",
+      "authors": [
+        "Siobhan L. Reid",
+        "Peter W. Hamer",
+        "Jacqueline A. Alderson",
+        "David G. Lloyd"
+      ],
+      "score": 32,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2159064497",
+      "doi": "10.1007/s11357-015-9838-1",
+      "title": "Effects of eccentric-focused and conventional resistance training on strength and functional capacity of older adults",
+      "year": 2015,
+      "cites": 75,
+      "type": "article",
+      "venue": "AGE",
+      "authors": [
+        "Caroline Pietá Dias",
+        "Rafael Toscan",
+        "Mainara de Camargo",
+        "Evelyn Possobom Pereira",
+        "Nathália Griebler",
+        "Bruno Manfredini Baroni"
+      ],
+      "score": 32,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3038279886",
+      "doi": "10.1371/journal.pone.0235377",
+      "title": "Low-intensity blood flow restriction calf muscle training leads to similar functional and structural adaptations than conventional low-load strength training: A randomized controlled trial",
+      "year": 2020,
+      "cites": 48,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Simon Gavanda",
+        "Eduard Isenmann",
+        "Yvonne Schlöder",
+        "Roland Roth",
+        "Jürgen Freiwald",
+        "Thorsten Schiffer"
+      ],
+      "score": 31,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2754757685",
+      "doi": "10.3390/sports5030070",
+      "title": "Comparison of Different Minimal Velocity Thresholds to Establish Deadlift One Repetition Maximum",
+      "year": 2017,
+      "cites": 64,
+      "type": "article",
+      "venue": "Sports",
+      "authors": [
+        "Jason P. Lake",
+        "David Naworynsky",
+        "Freddie Duncan",
+        "Matt Jackson"
+      ],
+      "score": 31,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4300824544",
+      "doi": "10.7752/jpes.2022.07203",
+      "title": "Grip strength performance as a determinant of body composition, muscular strength and cardiovascular endurance",
+      "year": 2022,
+      "cites": 46,
+      "type": "article",
+      "venue": "Journal of Physical Education and Sport",
+      "authors": [
+        "Kuldeep Nara",
+        "Parveen Kumar",
+        "Rohit Rathee",
+        "Sanjeev Kumar",
+        "Ravinder Pal Ahlawat",
+        "Jaiparkash Sharma"
+      ],
+      "score": 31,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1540478578",
+      "doi": "10.1111/j.1600-0838.2011.01317.x",
+      "title": "Effects of eccentric training on hand strength in subjects with lateral epicondylalgia: a randomized‐controlled trial",
+      "year": 2011,
+      "cites": 75,
+      "type": "article",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "J. Söderberg",
+        "Wilhelmus Johannes Andreas Grooten",
+        "Björn Olov Äng"
+      ],
+      "score": 29,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4220783967",
+      "doi": "10.1055/a-1790-8546",
+      "title": "Comparison of Velocity and Percentage-based Training on Maximal Strength: Meta-analysis",
+      "year": 2022,
+      "cites": 31,
+      "type": "review",
+      "venue": "International Journal of Sports Medicine",
+      "authors": [
+        "Mingyang Zhang",
+        "Qiang Tan",
+        "Sun Jian",
+        "Shicong Ding",
+        "Qun Yang",
+        "Zhiyong Zhang"
+      ],
+      "score": 28,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3028519785",
+      "doi": "10.1016/j.apunsm.2020.03.002",
+      "title": "Effects of strength training based on velocity versus traditional training on muscle mass, neuromuscular activation, and indicators of maximal power and strength in girls soccer players",
+      "year": 2020,
+      "cites": 49,
+      "type": "article",
+      "venue": "Apunts Sports Medicine",
+      "authors": [
+        "Jairo Alejandro Fernández Ortega",
+        "Yennys González de los Reyes",
+        "Felipe Ricardo Garavito Peña"
+      ],
+      "score": 28,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2952125684",
+      "doi": "10.3389/fphys.2019.00839",
+      "title": "Complexity: A Novel Load Progression Strategy in Strength Training",
+      "year": 2019,
+      "cites": 49,
+      "type": "article",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Cauê Vazquez La Scala Teixeira",
+        "Alexandre Lopes Evangelista",
+        "Paulo Eduardo Pereira",
+        "Marzo Edir Da Silva‐Grigoletto",
+        "Danilo Sales Bocalini",
+        "David George Behm"
+      ],
+      "score": 27,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2969250853",
+      "doi": "10.1055/a-0977-5478",
+      "title": "Eccentric-concentric Ratio: A Key Factor for Defining Strength Training in Soccer",
+      "year": 2019,
+      "cites": 50,
+      "type": "article",
+      "venue": "International Journal of Sports Medicine",
+      "authors": [
+        "Francisco Javier Nuñez",
+        "Moisés de Hoyo Lora",
+        "Alejandro Muñoz‐López",
+        "Borja Sañudo",
+        "Carlos Otero‐Esquina",
+        "Hugo Sanchez"
+      ],
+      "score": 27,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2082871867",
+      "doi": "10.1007/s00421-009-1096-4",
+      "title": "Functional maximal strength training induces neural transfer to single-joint tasks",
+      "year": 2009,
+      "cites": 81,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Marius Steiro Fimland",
+        "Jan Helgerud",
+        "Markus Grüber",
+        "Gunnar Leivseth",
+        "Jan Hoff"
+      ],
+      "score": 27,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1595797484",
+      "doi": "10.1111/sms.12292",
+      "title": "Task‐specific neural adaptations to isoinertial resistance training",
+      "year": 2014,
+      "cites": 64,
+      "type": "article",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Matthew W. Buckthorpe",
+        "Robert M. Erskine",
+        "G. Fletcher",
+        "Jonathan P. Folland"
+      ],
+      "score": 26,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2945846843",
+      "doi": "10.1152/japplphysiol.00139.2019",
+      "title": "The relative strength of common synaptic input to motor neurons is not a determinant of the maximal rate of force development in humans",
+      "year": 2019,
+      "cites": 47,
+      "type": "article",
+      "venue": "Journal of Applied Physiology",
+      "authors": [
+        "Alessandro Del Vecchio",
+        "Deborah Falla",
+        "Francesco Felici",
+        "Dario Farina"
+      ],
+      "score": 26,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2147381849",
+      "doi": "10.1016/j.jdiacomp.2014.11.002",
+      "title": "Linear and undulating periodized strength plus aerobic training promote similar benefits and lead to improvement of insulin resistance on obese adolescents",
+      "year": 2014,
+      "cites": 62,
+      "type": "article",
+      "venue": "Journal of Diabetes and its Complications",
+      "authors": [
+        "Daniela Sayuri Inoue",
+        "Marco Túlio de Mello",
+        "Denis Foschini",
+        "Fábio Santos Lira",
+        "Aline de Piano",
+        "Raquel Munhoz da Silveira Campos"
+      ],
+      "score": 25,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3087169740",
+      "doi": "10.1080/02640414.2020.1822595",
+      "title": "A meta-regression of the effects of resistance training frequency on muscular strength and hypertrophy in adults over 60 years of age",
+      "year": 2020,
+      "cites": 42,
+      "type": "review",
+      "venue": "Journal of Sports Sciences",
+      "authors": [
+        "Zsuzsanna Kneffel",
+        "Zsolt Murlasits",
+        "Jacob P. Reed",
+        "James W. Krieger"
+      ],
+      "score": 24,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2790052840",
+      "doi": "10.1519/jsc.0000000000002482",
+      "title": "Different Patterns in Muscular Strength and Hypertrophy Adaptations in Untrained Individuals Undergoing Nonperiodized and Periodized Strength Regimens",
+      "year": 2018,
+      "cites": 47,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Eduardo O. De Souza",
+        "Valmor Alberto Augusto Tricoli",
+        "Jacob T. Rauch",
+        "Michael R. Alvarez",
+        "Gilberto Candido Laurentino",
+        "André Yui Aihara"
+      ],
+      "score": 24,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1966306592",
+      "doi": "10.1519/jsc.0b013e3181c69ef6",
+      "title": "A Comparison of Traditional and Weekly Undulating Periodized Strength Training Programs With Total Volume and Intensity Equated",
+      "year": 2010,
+      "cites": 69,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Jytte M Apel",
+        "Ryan M Lacey",
+        "Robert T. Kell"
+      ],
+      "score": 24,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4229375070",
+      "doi": "10.1177/17479541221099641",
+      "title": "“Is it a slow day or a go day?”: The perceptions and applications of velocity-based training within elite strength and conditioning",
+      "year": 2022,
+      "cites": 36,
+      "type": "article",
+      "venue": "International Journal of Sports Science & Coaching",
+      "authors": [
+        "Steve W. Thompson",
+        "Peter Olusoga",
+        "David Rogerson",
+        "Alan D. Ruddock",
+        "Andrew Barnes"
+      ],
+      "score": 24,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4214941429",
+      "doi": "10.7717/peerj.13013",
+      "title": "Reliability and validity of the multi-point method and the 2-point method’s variations of estimating the one-repetition maximum for deadlift and back squat exercises",
+      "year": 2022,
+      "cites": 36,
+      "type": "article",
+      "venue": "PeerJ",
+      "authors": [
+        "Onat Çetin",
+        "Zeki Akyıldız",
+        "Barbaros Demirtaş",
+        "Yılmaz Sungur",
+        "Filipe Manuel Clemente",
+        "Florin Cazan"
+      ],
+      "score": 24,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3117272000",
+      "doi": "10.1519/jsc.0000000000003934",
+      "title": "Effects of Four Different Velocity-Based Training Programming Models on Strength Gains and Physical Performance",
+      "year": 2020,
+      "cites": 40,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Javier Riscart-López",
+        "Gonçalo Rendeiro-Pinho",
+        "Pedro V. Mil-Homens",
+        "Rodrigo Soares-daCosta",
+        "Irineu Loturco",
+        "Fernando Pareja‐Blanco"
+      ],
+      "score": 23,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4376867766",
+      "doi": "10.1055/a-2095-8254",
+      "title": "The Effect of Various Training Variables on Developing Muscle Strength in Velocity-based Training: A Systematic Review and Meta-analysis",
+      "year": 2023,
+      "cites": 23,
+      "type": "review",
+      "venue": "International Journal of Sports Medicine",
+      "authors": [
+        "Xing Zhang",
+        "Hansen Li",
+        "Siyuan Feng",
+        "Songpeng Su"
+      ],
+      "score": 23,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2006584189",
+      "doi": "10.1519/jsc.0000000000000456",
+      "title": "Multiarticular Isokinetic High-Load Eccentric Training Induces Large Increases in Eccentric and Concentric Strength and Jumping Performance",
+      "year": 2014,
+      "cites": 55,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Christos G. Papadopoulos",
+        "Konstantinos Theodosiou",
+        "Gregory C. Bogdanis",
+        "Evangelia Gkantiraga",
+        "Ioannis Gissis",
+        "Michalis Sambanis"
+      ],
+      "score": 23,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2002881206",
+      "doi": "10.1016/j.numecd.2013.04.010",
+      "title": "Correlates of muscle strength in diabetes: The study on the assessment of determinants of muscle and bone strength abnormalities in diabetes (SAMBA)",
+      "year": 2013,
+      "cites": 59,
+      "type": "article",
+      "venue": "Nutrition Metabolism and Cardiovascular Diseases",
+      "authors": [
+        "Stefano Balducci",
+        "Massimo Sacchetti",
+        "Giorgio Orlando",
+        "Laura Salvi",
+        "Luca Pugliese",
+        "Gerardo Salerno"
+      ],
+      "score": 23,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2996093232",
+      "doi": "10.1016/j.bone.2019.115192",
+      "title": "Regional changes in indices of bone strength of upper and lower limbs in response to high-intensity impact loading or high-intensity resistance training",
+      "year": 2019,
+      "cites": 40,
+      "type": "article",
+      "venue": "Bone",
+      "authors": [
+        "Conor Lambert",
+        "Belinda Ruth Beck",
+        "Amy T. Harding",
+        "Steven L. Watson",
+        "Benjamin K. Weeks"
+      ],
+      "score": 22,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4401855216",
+      "doi": "10.1519/jsc.0000000000004827",
+      "title": "Effects of Different Resistance Training Frequencies on Body Composition, Muscular Strength, Muscle Quality, and Metabolic Biomarkers in Sarcopenic Older Women",
+      "year": 2024,
+      "cites": 27,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Vanessa Ribeiro dos Santos",
+        "Melissa Antunes",
+        "Leandro dos Santos",
+        "Matheus Amarante do Nascimento",
+        "Fábio Luiz Cheche Pina",
+        "Nelson Hilário Carneiro"
+      ],
+      "score": 22,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4372333878",
+      "doi": "10.14814/phy2.15679",
+      "title": "The effects of resistance training to near failure on strength, hypertrophy, and motor unit adaptations in previously trained adults",
+      "year": 2023,
+      "cites": 30,
+      "type": "article",
+      "venue": "Physiological Reports",
+      "authors": [
+        "Bradley A. Ruple",
+        "Daniel L. Plotkin",
+        "Morgan A. Smith",
+        "Joshua S. Godwin",
+        "Casey L. Sexton",
+        "Mason C. McIntosh"
+      ],
+      "score": 22,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2922731192",
+      "doi": "10.1519/jsc.0000000000003130",
+      "title": "Effects of Different Weekly Sets-Equated Resistance Training Frequencies on Muscular Strength, Muscle Mass, and Body Fat in Older Women",
+      "year": 2019,
+      "cites": 38,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Fábio Luiz Cheche Pina",
+        "João Pedro Nunes",
+        "Brad Jon Schoenfeld",
+        "Matheus Amarante do Nascimento",
+        "Aline Mendes Gerage",
+        "Renata Selvatici Borges Januário"
+      ],
+      "score": 21,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1674895716",
+      "doi": "10.1080/00140139.2015.1075605",
+      "title": "Determinants and magnitudes of manual force strengths and joint moments during two-handed standing maximal horizontal pushing and pulling",
+      "year": 2015,
+      "cites": 49,
+      "type": "article",
+      "venue": "Ergonomics",
+      "authors": [
+        "Amy Y. Chow",
+        "Clark R. Dickerson"
+      ],
+      "score": 21,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2069043884",
+      "doi": "10.1111/j.1600-0838.2008.00845.x",
+      "title": "Biomechanical determinants of maximal stair climbing capacity in healthy elderly women",
+      "year": 2009,
+      "cites": 65,
+      "type": "article",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Anders Holsgaard‐Larsen",
+        "Henrik Sørensen",
+        "Lis Puggaard",
+        "Per Aagaard"
+      ],
+      "score": 21,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1498428794",
+      "doi": "10.1002/mus.24271",
+      "title": "Load‐controlled moderate and high‐intensity resistance training programs provoke similar strength gains in young women",
+      "year": 2014,
+      "cites": 48,
+      "type": "article",
+      "venue": "Muscle & Nerve",
+      "authors": [
+        "Luis M. Alegre",
+        "Xavier Aguado Jódar",
+        "Diego Rojas‐Martín",
+        "María Martín‐García",
+        "Ignacio Ara",
+        "Robert Csapo"
+      ],
+      "score": 20,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2549777739",
+      "doi": "10.1519/ssc.0000000000000262",
+      "title": "Eccentric Strength Training: A Review of the Available Technology",
+      "year": 2016,
+      "cites": 43,
+      "type": "article",
+      "venue": "Strength and conditioning journal",
+      "authors": [
+        "Farhan Tinwala",
+        "John Barry Cronin",
+        "Enrico Haemmerle",
+        "Angus Ross"
+      ],
+      "score": 20,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3183966601",
+      "doi": "10.1139/apnm-2020-0746",
+      "title": "Effect of whole-body resistance training at different load intensities on circulating inflammatory biomarkers, body fat, muscular strength, and physical performance in postmenopausal women",
+      "year": 2021,
+      "cites": 30,
+      "type": "article",
+      "venue": "Applied Physiology, Nutrition, and Metabolism",
+      "authors": [
+        "Marcelo A. S. Carneiro",
+        "Gersiel Nascimento de Oliveira Júnior",
+        "Jairo F.R. de Sousa",
+        "Cláudio Lera Orsatti",
+        "Eddie Fernando Cândido Murta",
+        "Márcia Antoniazi Michelin"
+      ],
+      "score": 19,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2809056775",
+      "doi": "10.7717/peerj.5020",
+      "title": "Effects of equal-volume resistance training with different training frequencies in muscle size and strength in trained men",
+      "year": 2018,
+      "cites": 37,
+      "type": "article",
+      "venue": "PeerJ",
+      "authors": [
+        "Paulo Gentil",
+        "James Peter Fisher",
+        "James Steele",
+        "Mário Hebling Campos",
+        "Marcelo Henrique Silva",
+        "Antonio Paoli"
+      ],
+      "score": 19,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4396620204",
+      "doi": "10.1016/j.heliyon.2024.e30644",
+      "title": "Optimizing strength training protocols in young females: A comparative study of velocity-based and percentage-based training programs",
+      "year": 2024,
+      "cites": 24,
+      "type": "article",
+      "venue": "Heliyon",
+      "authors": [
+        "Carlo Rossi",
+        "Isidora Vasiljevic",
+        "Marko Manojlović",
+        "Tatjana Trivić",
+        "Marijana Ranisavljev",
+        "Valdemar Štajer"
+      ],
+      "score": 19,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2012823023",
+      "doi": "10.1519/jsc.0000000000000528",
+      "title": "Effects of Eccentric Strength Training on Different Maximal Strength and Speed-Strength Parameters of the Lower Extremity",
+      "year": 2014,
+      "cites": 44,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Klaus Josef Wirth",
+        "Michael Keiner",
+        "Elena Szilvas",
+        "Hagen Hartmann",
+        "André Sander"
+      ],
+      "score": 18,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2932714844",
+      "doi": "10.70252/qsom3270",
+      "title": "Similar Effects of 24 Weeks of Resistance Training Performed with Different Frequencies on Muscle Strength, Muscle Mass, and Muscle Quality in Older Women",
+      "year": 2019,
+      "cites": 32,
+      "type": "article",
+      "venue": "International journal of exercise science",
+      "authors": [
+        "Fábio Luiz Cheche Pina",
+        "João Pedro Nunes",
+        "Matheus Amarante do Nascimento",
+        "Alex Silva Ribeiro",
+        "Jerry Lawrence Mayhew",
+        "Edílson Serpeloni Cyrino"
+      ],
+      "score": 17,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3042304682",
+      "doi": "10.3390/jfmk5030051",
+      "title": "Effects of Different Resistance Training Frequencies on Body Composition, Cardiometabolic Risk Factors, and Handgrip Strength in Overweight and Obese Women: A Randomized Controlled Trial",
+      "year": 2020,
+      "cites": 26,
+      "type": "article",
+      "venue": "Journal of Functional Morphology and Kinesiology",
+      "authors": [
+        "Francesco Campa",
+        "Pasqualino Maietta Latessa",
+        "Gianpiero Greco",
+        "Mario Mauro",
+        "Paolo Mazzuca",
+        "Federico Spiga"
+      ],
+      "score": 17,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3133908243",
+      "doi": "10.7717/peerj.10909",
+      "title": "Resistance training with different repetition duration to failure: effect on hypertrophy, strength and muscle activation",
+      "year": 2021,
+      "cites": 27,
+      "type": "article",
+      "venue": "PeerJ",
+      "authors": [
+        "Lucas Túlio de Lacerda",
+        "Rodrigo Otávio Marra-Lopes",
+        "Marcel Bahia Lanza",
+        "Rodrigo César Ribeiro Diniz",
+        "Fernando Vítor Lima",
+        "Hugo César Martins-Costa"
+      ],
+      "score": 17,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2069827517",
+      "doi": "10.1016/j.resp.2014.02.014",
+      "title": "Determinants of inspiratory muscle strength in healthy humans",
+      "year": 2014,
+      "cites": 41,
+      "type": "article",
+      "venue": "Respiratory Physiology & Neurobiology",
+      "authors": [
+        "Peter I. Brown",
+        "Michael A. Johnson",
+        "Graham R. Sharpe"
+      ],
+      "score": 17,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3163104758",
+      "doi": "10.1139/apnm-2021-0088",
+      "title": "Effects of resistance training at different intensities of load on cross-education of muscle strength",
+      "year": 2021,
+      "cites": 26,
+      "type": "article",
+      "venue": "Applied Physiology, Nutrition, and Metabolism",
+      "authors": [
+        "Danyelle Cristina Silva Pelet",
+        "Fábio Lera Orsatti"
+      ],
+      "score": 16,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4311366657",
+      "doi": "10.3390/sports10120207",
+      "title": "The Addition of High-Load Resistance Exercises to a High-Intensity Functional Training Program Elicits Further Improvements in Body Composition and Strength: A Randomized Trial",
+      "year": 2022,
+      "cites": 21,
+      "type": "article",
+      "venue": "Sports",
+      "authors": [
+        "Georgios Posnakidis",
+        "George Aphamis",
+        "Christoforos D. Giannaki",
+        "Vassilis Mougios",
+        "Gregory C. Bogdanis"
+      ],
+      "score": 16,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2005088497",
+      "doi": "10.1519/jsc.0b013e31820f505f",
+      "title": "Short-Term Effects of Resistance Training Frequency on Body Composition and Strength in Middle-Aged Women",
+      "year": 2011,
+      "cites": 44,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Melissa J. Benton",
+        "Mark Joseph Kasper",
+        "Scot Raab",
+        "Green T. Waggener",
+        "Pamela Diane Swan"
+      ],
+      "score": 16,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2890216966",
+      "doi": "10.1123/ijspp.2018-0254",
+      "title": "Effects of Concentric and Eccentric Strength Training on Fatigue Induced by Concentric and Eccentric Exercises",
+      "year": 2018,
+      "cites": 32,
+      "type": "article",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Eduardo Lusa Cadore",
+        "Miriam González‐Izal",
+        "Rafael Grazioli",
+        "Igor Setuain",
+        "Ronei Silveira Pinto",
+        "Míkel Izquierdo"
+      ],
+      "score": 16,
+      "queries": [
+        "eccentric training strength",
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2132619301",
+      "doi": "10.3233/ies-140534",
+      "title": "Reliability of one-repetition maximum test in untrained young adult men and women",
+      "year": 2014,
+      "cites": 40,
+      "type": "article",
+      "venue": "Isokinetics and Exercise Science",
+      "authors": [
+        "Alex Silva Ribeiro",
+        "Matheus Amarante do Nascimento",
+        "Emanuel Péricles Salvador",
+        "André Luiz Demantova Gurjão",
+        "Ademar Avelar",
+        "Raphael Mendes Ritti‐Dias"
+      ],
+      "score": 16,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2971383689",
+      "doi": "10.3389/fonc.2019.00918",
+      "title": "Reliability and Agreement of the 10-Repetition Maximum Test in Breast Cancer Survivors",
+      "year": 2019,
+      "cites": 29,
+      "type": "article",
+      "venue": "Frontiers in Oncology",
+      "authors": [
+        "Wanderson Divino Nilo dos Santos",
+        "Gabriel Dutra de Jesus Siqueira",
+        "Wagner Rodrigues Martins",
+        "Amilton Vieira",
+        "Raquel Machado Schincaglia",
+        "Paulo Gentil"
+      ],
+      "score": 16,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2076074786",
+      "doi": "10.1519/jsc.0b013e318212de69",
+      "title": "What Has Transcranial Magnetic Stimulation Taught Us About Neural Adaptations To Strength Training? A Brief Review",
+      "year": 2011,
+      "cites": 44,
+      "type": "review",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Dawson J. Kidgell",
+        "Alan J. Pearce"
+      ],
+      "score": 16,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2771491776",
+      "doi": "10.1007/s40520-017-0873-x",
+      "title": "Functional capacity improves in-line with neuromuscular performance after 12 weeks of non-linear periodization strength training in the elderly",
+      "year": 2017,
+      "cites": 32,
+      "type": "article",
+      "venue": "Aging Clinical and Experimental Research",
+      "authors": [
+        "Bruno Monteiro de Moura",
+        "Raphael Luiz Sakugawa",
+        "Lucas B. R. Orssatto",
+        "Luis Antonio Pereira de Lima",
+        "Ronei Silveira Pinto",
+        "Simon Walker"
+      ],
+      "score": 15,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2548974248",
+      "doi": "10.70252/ncec8246",
+      "title": "The effects of eccentric, velocity-based training on strength and power in collegiate athletes",
+      "year": 2016,
+      "cites": 32,
+      "type": "article",
+      "venue": "International journal of exercise science",
+      "authors": [
+        "Samantha M Dolezal",
+        "Tamra L. Llewellyn",
+        "Derek L Frese"
+      ],
+      "score": 15,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4382067360",
+      "doi": "10.3390/sports11070125",
+      "title": "Velocity-Based Strength Training: The Validity and Personal Monitoring of Barbell Velocity with the Apple Watch",
+      "year": 2023,
+      "cites": 20,
+      "type": "article",
+      "venue": "Sports",
+      "authors": [
+        "Basil B. Achermann",
+        "Katja Oberhofer",
+        "Stephen John Ferguson",
+        "Silvio Lorenzetti"
+      ],
+      "score": 15,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2941237404",
+      "doi": "10.1519/jsc.0000000000003145",
+      "title": "Influence of High- and Low-Frequency Resistance Training on Lean Body Mass and Muscle Strength Gains in Untrained Men",
+      "year": 2019,
+      "cites": 24,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Cristiane M. C. Franco",
+        "Marcelo A. S. Carneiro",
+        "Jairo F.R. de Sousa",
+        "Gederson Kardec Gomes",
+        "Fábio Lera Orsatti"
+      ],
+      "score": 13,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3082826891",
+      "doi": "10.1519/jsc.0000000000003799",
+      "title": "Comparison of 2 Weekly Frequencies of Resistance Training on Muscular Strength, Body Composition, and Metabolic Biomarkers in Resistance-Trained Older Women: Effects of Detraining and Retraining",
+      "year": 2020,
+      "cites": 22,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Matheus Amarante do Nascimento",
+        "João Pedro Nunes",
+        "Fábio Luiz Cheche Pina",
+        "Alex Silva Ribeiro",
+        "Nelson Hilário Carneiro",
+        "Danielle Venturini"
+      ],
+      "score": 13,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2789577909",
+      "doi": "10.1016/j.jocd.2018.03.003",
+      "title": "Muscular Maximal Strength Indices and Bone Variables in a Group of Elderly Women",
+      "year": 2018,
+      "cites": 26,
+      "type": "article",
+      "venue": "Journal of Clinical Densitometry",
+      "authors": [
+        "Riad Nasr",
+        "Nathalie Rassy",
+        "Éric Watelain",
+        "Joseph Matta",
+        "Fabienne Frenn",
+        "Maroun Rizkallah"
+      ],
+      "score": 13,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4283319766",
+      "doi": "10.1038/s41598-022-13241-x",
+      "title": "Evolution of determinant factors of maximal sprinting and repeated sprint ability in women soccer players",
+      "year": 2022,
+      "cites": 19,
+      "type": "article",
+      "venue": "Scientific Reports",
+      "authors": [
+        "Francisco Tomás González-Férnandez",
+        "Olalla García-Taibo",
+        "Moisés Vila",
+        "Hadi Nobarı",
+        "Filipe Manuel Clemente"
+      ],
+      "score": 13,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2010291732",
+      "doi": "10.1519/jsc.0b013e31816a861f",
+      "title": "Running-Specific, Periodized Strength Training Attenuates Loss of Stride Length During Intense Endurance Running",
+      "year": 2008,
+      "cites": 37,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Jonathan Esteve-Lanao",
+        "Matthew R. Rhea",
+        "Steven J. Fleck",
+        "Alejandro Lucía"
+      ],
+      "score": 12,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4410862418",
+      "doi": "10.1519/ssc.0000000000000917",
+      "title": "Evidence for Periodizing Strength and/or Endurance Training According to Menstrual Cycle Phases to Optimize Female Athlete Performance Is Lacking",
+      "year": 2025,
+      "cites": 14,
+      "type": "article",
+      "venue": "Strength and conditioning journal",
+      "authors": [
+        "Ritva S. Taipale",
+        "Keijo Häkkinen"
+      ],
+      "score": 12,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1994839645",
+      "doi": "10.1519/jsc.0b013e3182752d4a",
+      "title": "Effect of Training Status on Reliability of One Repetition Maximum Testing in Women",
+      "year": 2012,
+      "cites": 33,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Melissa J. Benton",
+        "Scot Raab",
+        "Green T. Waggener"
+      ],
+      "score": 12,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4384155899",
+      "doi": "10.1371/journal.pone.0288649",
+      "title": "Validity and reliability of upper body push and pull tests to determine one-repetition maximum",
+      "year": 2023,
+      "cites": 16,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Eirik Sigvaldsen",
+        "Irineu Loturco",
+        "Fredrik Larsen",
+        "Jo Christiansen Bruusgaard",
+        "John Magne Kalhovde",
+        "Thomas A. Haugen"
+      ],
+      "score": 12,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4390005691",
+      "doi": "10.3390/sports12010002",
+      "title": "High-Intensity Interval Training Combined with High-Load Strength Training Improves Aerobic Fitness, Match Goals and Match Result during the In-Season Period in Under-19 Soccer Players",
+      "year": 2023,
+      "cites": 15,
+      "type": "article",
+      "venue": "Sports",
+      "authors": [
+        "Pierros Thomakos",
+        "Konstantinos Spyrou",
+        "Αθανάσιος Τσούκος",
+        "Christos Katsikas",
+        "Gregory C. Bogdanis"
+      ],
+      "score": 11,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3203886233",
+      "doi": "10.2478/ijcss-2021-0007",
+      "title": "Validation of Velocity Measuring Devices in Velocity Based Strength Training",
+      "year": 2021,
+      "cites": 18,
+      "type": "article",
+      "venue": "Int. J. Comput. Sci. Sport",
+      "authors": [
+        "Thorben Menrad",
+        "Jürgen Edelmann‐Nusser"
+      ],
+      "score": 11,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2323240268",
+      "doi": "10.1007/s00421-016-3367-1",
+      "title": "Neural adaptations to submaximal isokinetic eccentric strength training",
+      "year": 2016,
+      "cites": 22,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Simon Barrué-Belou",
+        "David Amarantini",
+        "Philippe Marque",
+        "Julien Duclay"
+      ],
+      "score": 10,
+      "queries": [
+        "eccentric training strength",
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3033674527",
+      "doi": "10.1080/02713683.2020.1780265",
+      "title": "Determinant Factors of Intraocular Pressure Responses to a Maximal Isometric Handgrip Test: Hand Dominance, Handgrip Strength and Sex",
+      "year": 2020,
+      "cites": 17,
+      "type": "article",
+      "venue": "Current Eye Research",
+      "authors": [
+        "Alejandro Pérez‐Castilla",
+        "Amador García‐Ramos",
+        "Beatríz Redondo",
+        "Andrés B. Fernández Revelles",
+        "Raimundo Jiménez",
+        "Jesús Vera"
+      ],
+      "score": 10,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1914478684",
+      "doi": "10.1002/mus.24075",
+      "title": "Variability and distribution of muscle strength and its determinants in humans",
+      "year": 2014,
+      "cites": 24,
+      "type": "article",
+      "venue": "Muscle & Nerve",
+      "authors": [
+        "Georgina Kate Stebbings",
+        "Christopher Ian Morse",
+        "Alun G. Williams",
+        "Stephen H. Day"
+      ],
+      "score": 10,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2998813666",
+      "doi": "10.1519/jsc.0000000000003284",
+      "title": "Validity and Reliability of a Standardized Protocol for Assessing the One Repetition Maximum Performance During Overhead Pressing Exercises",
+      "year": 2020,
+      "cites": 15,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Marcos A. Soriano",
+        "Amador García‐Ramos",
+        "Antonio Torres-González",
+        "Joaquín Castillo-Palencia",
+        "Víctor Ayuso",
+        "Pedro Jesus Marin"
+      ],
+      "score": 9,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3207609830",
+      "doi": "10.1519/jsc.0000000000004143",
+      "title": "One Repetition Maximum Test-Retest Reliability and Safety Using Keiser Pneumatic Resistance Training Machines With Older Women",
+      "year": 2021,
+      "cites": 14,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Manuel A. Infante",
+        "Giovanna M. Harrell",
+        "Keri L. Strand",
+        "Rosalia L. Parrino",
+        "Joseph F. Signorile"
+      ],
+      "score": 9,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4220789172",
+      "doi": "10.1519/jsc.0000000000003545",
+      "title": "Determinants of Climbing Performance: When Finger Flexor Strength and Endurance Count",
+      "year": 2020,
+      "cites": 15,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Giuseppe Marcolin",
+        "Sara Faggian",
+        "Massimiliano Muschietti",
+        "Luca Matteraglia",
+        "Antonio Paoli"
+      ],
+      "score": 9,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4405735802",
+      "doi": "10.1080/02640414.2024.2445430",
+      "title": "Support leg joint kinetic determinants of maximal speed sprint performance",
+      "year": 2024,
+      "cites": 10,
+      "type": "article",
+      "venue": "Journal of Sports Sciences",
+      "authors": [
+        "Ryu Nagahara",
+        "Munenori Murata"
+      ],
+      "score": 8,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4223639362",
+      "doi": "10.1016/j.exger.2022.111807",
+      "title": "Heterogeneity in resistance training-induced muscle strength responses is associated with training frequency and insulin resistance in postmenopausal women",
+      "year": 2022,
+      "cites": 11,
+      "type": "article",
+      "venue": "Experimental Gerontology",
+      "authors": [
+        "Fábio Lera Orsatti",
+        "Paulo Ricardo Prado Nunes",
+        "Marcelo A. S. Carneiro",
+        "Cláudio Lera Orsatti",
+        "Markus Vinícius Campus Souza"
+      ],
+      "score": 7,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2017328545",
+      "doi": "10.1519/jsc.0b013e3181b2ba55",
+      "title": "Strength and Power Determinants of Grinding Performance in America's Cup Sailors",
+      "year": 2009,
+      "cites": 22,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Simon N. Pearson",
+        "Patria Anne Hume",
+        "John Barry Cronin",
+        "David Slyfield"
+      ],
+      "score": 7,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2752118503",
+      "doi": "10.1519/jsc.0000000000002202",
+      "title": "Resistance Training Status and Effectiveness of Low-Frequency Resistance Training on Upper-Body Strength and Power in Highly Trained Soccer Players",
+      "year": 2017,
+      "cites": 12,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Maxime Hertzog",
+        "Michael Clemens Rumpf",
+        "Karim Hader"
+      ],
+      "score": 6,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4392926249",
+      "doi": "10.1002/ejsc.12055",
+      "title": "High‐frequency resistance training improves maximal lower‐limb strength more than low frequency",
+      "year": 2024,
+      "cites": 8,
+      "type": "article",
+      "venue": "European Journal of Sport Science",
+      "authors": [
+        "Helene Pedersen",
+        "Vegard Moe Iversen",
+        "Pål Frøyen Vereide",
+        "Nicolay Stien",
+        "Atle Hole Sæterbakken",
+        "Marius Steiro Fimland"
+      ],
+      "score": 6,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4400878421",
+      "doi": "10.3390/sports12070198",
+      "title": "Effect of Different Reduced Training Frequencies after 12 Weeks of Concurrent Resistance and Aerobic Training on Muscle Strength and Morphology",
+      "year": 2024,
+      "cites": 7,
+      "type": "article",
+      "venue": "Sports",
+      "authors": [
+        "Thomas Mpampoulis",
+        "Angeliki-Nikoletta E. Stasinaki",
+        "Spyridon K. Methenitis",
+        "Nikolaos D. Zaras",
+        "Gregory C. Bogdanis",
+        "Gerasimos D. Terzis"
+      ],
+      "score": 6,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4401070578",
+      "doi": "10.1519/jsc.0000000000004874",
+      "title": "Velocity-Based Training Affects Function, Strength, and Power in Persons with Parkinson's Disease",
+      "year": 2024,
+      "cites": 7,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Caleb Calaway",
+        "Kylie J. Martinez",
+        "Ana Raquel Calzada Bichili",
+        "Joseph Caplan",
+        "William Milgrim",
+        "James Bryan Mann"
+      ],
+      "score": 6,
+      "queries": [
+        "velocity based training strength",
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1963968877",
+      "doi": "10.1155/2012/928736",
+      "title": "Reliability in One-Repetition Maximum Performance in People with Parkinson's Disease",
+      "year": 2011,
+      "cites": 18,
+      "type": "article",
+      "venue": "Parkinson's Disease",
+      "authors": [
+        "Thomas A. Buckley",
+        "Chris J. Hass"
+      ],
+      "score": 6,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4410967207",
+      "doi": "10.3390/sports13060175",
+      "title": "From Monitoring to Prediction: Velocity-Based Strength Training in Female Floorball Athletes",
+      "year": 2025,
+      "cites": 6,
+      "type": "article",
+      "venue": "Sports",
+      "authors": [
+        "Basil B. Achermann",
+        "Naire Regazzi",
+        "Rahel Heynen",
+        "Dennis Lüdin",
+        "Julia Suter",
+        "Anna Drewek"
+      ],
+      "score": 5,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4410370366",
+      "doi": "10.1139/apnm-2024-0546",
+      "title": "Reliability of the two-point method applied in field conditions and its validity in estimating the one-repetition maximum using the load–velocity relationship of the free-weight back squat",
+      "year": 2025,
+      "cites": 6,
+      "type": "article",
+      "venue": "Applied Physiology, Nutrition, and Metabolism",
+      "authors": [
+        "Afonso Fitas",
+        "Pedro Pezarat‐Correia",
+        "Gonçalo V. Mendonça"
+      ],
+      "score": 5,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4206199951",
+      "doi": "10.1371/journal.pone.0262507",
+      "title": "Determinants of whole-body maximal aerobic performance in young male and female athletes: The roles of lower extremity muscle size, strength and power",
+      "year": 2022,
+      "cites": 7,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Takaki Yamagishi",
+        "Akira Saito",
+        "Yasuo Kawakami"
+      ],
+      "score": 5,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7141047790",
+      "doi": "10.47778/ejsse.132",
+      "title": "Comparison of Velocity-Based and Traditional Strength Training Methods on Physiological and Motoric Parameters",
+      "year": 2026,
+      "cites": 4,
+      "type": "article",
+      "venue": "Avrasya Spor Bilimleri ve Eğitim Dergisi",
+      "authors": [
+        "Engin Güneş Atabaş",
+        "Ayşegül Yapıcı",
+        "Gülin Fındıkoğlu",
+        "Utku Alemdaroğlu"
+      ],
+      "score": 4,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1983392775",
+      "doi": "10.1590/s1980-65742011000400015",
+      "title": "The reliability of the one maximum repetition in sedentary, active and strength-trained subjects",
+      "year": 2011,
+      "cites": 10,
+      "type": "article",
+      "venue": "Motriz: Revista de Educação Física",
+      "authors": [
+        "Carlos Leandro Tiggemann",
+        "Matheus Giacobbo Guedes",
+        "Roberta Bgeginski",
+        "Ronei Silveira Pinto",
+        "Luiz Fernando Martins Kruel"
+      ],
+      "score": 4,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3215033717",
+      "doi": "10.26582/k.53.2.4",
+      "title": "Concurrent Validity and Reliability of the Load-Velocity Relationship to Predict the One-Repetition Maximum during Three Weightlifting Derivatives",
+      "year": 2021,
+      "cites": 7,
+      "type": "article",
+      "venue": "Kinesiology",
+      "authors": [
+        "Ricardo Paes de Barros Berton",
+        "Marcos A. Soriano",
+        "Demostenys David da Silva",
+        "Marcel Lopes dos Santos",
+        "Gustavo Soares Teixeira",
+        "Fernando Carvalheiro Reiser"
+      ],
+      "score": 4,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2899214292",
+      "doi": "10.1371/journal.pone.0206784",
+      "title": "Frequency of resistance training does not affect inhibitory control or improve strength in well-trained young adults",
+      "year": 2018,
+      "cites": 6,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Leonardo de Sousa Fortes",
+        "Manoel da Cunha Costa",
+        "Maria Elisa Caputo Ferreira",
+        "José Roberto Andrade do Nascimento Júnior",
+        "Lenamar Fiorese",
+        "Dalton Roberto Alves Araújo de Lima-Júnior"
+      ],
+      "score": 3,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4403256051",
+      "doi": "10.32782/spectrum/2024-2-4",
+      "title": "BIOMECHANICAL ANALYSIS: EXPLORING GENDER-SPECIFIC DIFFERENCES IN VELOCITY-BASED STRENGTH TRAINING",
+      "year": 2024,
+      "cites": 4,
+      "type": "article",
+      "venue": "Sport Science Spectrum",
+      "authors": [
+        "Вікторія Нагорна",
+        "Artur Mytko",
+        "Olha Borysova",
+        "Liubov Zhyhailova",
+        "Basil B. Achermann",
+        "Silvio Lorenzetti"
+      ],
+      "score": 3,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7131117880",
+      "doi": "10.3389/fphys.2026.1772708",
+      "title": "Autoregulation during blood flow restricted exercise offers no additional benefit on thigh muscle hypertrophy and strength adaptations in trained participants: a randomized within-subject 8-week trial",
+      "year": 2026,
+      "cites": 3,
+      "type": "article",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Neslihan Akçay",
+        "Nicholas D. Rolnick",
+        "Kadir Keskin",
+        "Okan Kamiş",
+        "Nevin Köremezli Keskin",
+        "Onur Başdemirci"
+      ],
+      "score": 3,
+      "queries": [
+        "autoregulation resistance training RPE"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4309779376",
+      "doi": "10.7717/peerj.14370",
+      "title": "Reliability of kettlebell swing one and five repetition maximum",
+      "year": 2022,
+      "cites": 5,
+      "type": "article",
+      "venue": "PeerJ",
+      "authors": [
+        "James A. Ross",
+        "Justin Keogh",
+        "Christian H. Lorenzen"
+      ],
+      "score": 3,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4410121522",
+      "doi": "10.3390/jfmk10020160",
+      "title": "Intra-Session Reliability and Predictive Value of Maximum Voluntary Isometric Contraction for Estimating One-Repetition Maximum in Older Women: A Randomised Split-Sample Study",
+      "year": 2025,
+      "cites": 3,
+      "type": "article",
+      "venue": "Journal of Functional Morphology and Kinesiology",
+      "authors": [
+        "José Aldo Hernández-Murúa",
+        "Ena Monserrat Romero-Pérez",
+        "Jorge Luis Guajardo-Cruztitla",
+        "Blas Sinahi Madrigal Olivares",
+        "Ángel Gallego-Selles",
+        "Diego González-Martín"
+      ],
+      "score": 3,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4303411442",
+      "doi": "10.23736/s0022-4707.22.14189-7",
+      "title": "Comparison of external load indicators between official matches and sport-specific training in semi-professional soccer players: focus on intensity and strength",
+      "year": 2022,
+      "cites": 3,
+      "type": "article",
+      "venue": "The Journal of Sports Medicine and Physical Fitness",
+      "authors": [
+        "Guglielmo Pillitteri",
+        "Valerio Giustino",
+        "Giuseppe Messina",
+        "Marco Petrucci",
+        "Alessio Rossi",
+        "Marianna Bellafiore"
+      ],
+      "score": 2,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2332855805",
+      "doi": "10.5432/jjpehss.a540114",
+      "title": "Effect of resistance training at a frequency of once a week on muscular strength in college students",
+      "year": 2009,
+      "cites": 6,
+      "type": "article",
+      "venue": "Taiikugaku kenkyu (Japan Journal of Physical Education Health and Sport Sciences)",
+      "authors": [
+        "Naoyuki Hayashi",
+        "Tadayoshi Miyamoto"
+      ],
+      "score": 2,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4403505736",
+      "doi": "10.70252/ahhg1569",
+      "title": "Muscle architecture and strength changes induced by different resistance training frequencies and detraining",
+      "year": 2022,
+      "cites": 3,
+      "type": "article",
+      "venue": "International journal of exercise science",
+      "authors": [
+        "Volpi Braz, Tiago",
+        "Brigatto, Felipe",
+        "Danilo Rodrigues Batista",
+        "Wellington Gonçalves Dias",
+        "Luan Oenning Col",
+        "Guilherme Borsetti Businari"
+      ],
+      "score": 2,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3026201252",
+      "doi": "10.5960/dzsm.2020.423",
+      "title": "The Hatfield-system vs. weekly undulating periodized strength training",
+      "year": 2020,
+      "cites": 4,
+      "type": "article",
+      "venue": "German Journal of Sports Medicine",
+      "authors": [
+        "Markus Antretter",
+        "Doris Posch",
+        "Martin Burtscher"
+      ],
+      "score": 2,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4298710295",
+      "doi": "10.14426/ahmr.v4i3.852",
+      "title": "Understanding Relationships and Remittance Flow During the Migration Period: Strength of Social Ties as a Factor Determining Remittance Behaviour",
+      "year": 2018,
+      "cites": 3,
+      "type": "article",
+      "venue": "AFRICAN HUMAN MOBILITY REVIEW",
+      "authors": [
+        "R Mukwembi Thebeth",
+        "Pranitha Maharaj"
+      ],
+      "score": 2,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4392393765",
+      "doi": "10.56028/aehssr.9.1.92.2024",
+      "title": "The Impact of Velocity-Based Strength Training on Lower Extremity Explosiveness in Butterfly Swimmers",
+      "year": 2024,
+      "cites": 3,
+      "type": "article",
+      "venue": "Advances in Education Humanities and Social Science Research",
+      "authors": [
+        "Yutong Liu",
+        "Xitang Zhao",
+        "Haiyan Wu"
+      ],
+      "score": 2,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7117876562",
+      "doi": "10.26603/001c.147897",
+      "title": "Perceived Exertion, Neuromuscular Activation, and Training Volume in Older Adults: Validating RPE-1 in Moderate-Velocity Elastic Band Resistance Training",
+      "year": 2026,
+      "cites": 2,
+      "type": "article",
+      "venue": "International Journal of Sports Physical Therapy",
+      "authors": [
+        "Juan C. Colado",
+        "Javier Gené‐Morales",
+        "Iván Chulvi‐Medrano",
+        "Carlos Babiloni-López",
+        "Juan Antônio Moreno Murcia",
+        "Ángel Saez-Berlanga"
+      ],
+      "score": 2,
+      "queries": [
+        "autoregulation resistance training RPE"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3112651437",
+      "doi": "10.3390/app10248831",
+      "title": "Supramaximal Eccentric Training for Alpine Ski Racing—Strength Training with the Lifter",
+      "year": 2020,
+      "cites": 3,
+      "type": "article",
+      "venue": "Applied Sciences",
+      "authors": [
+        "Carson Patterson",
+        "Christian Raschner"
+      ],
+      "score": 2,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2935307338",
+      "doi": "10.20407/fmj.4.4_93",
+      "title": "Reliability of one repetition maximum measurement for leg extension using an improved leg extension machine",
+      "year": 2018,
+      "cites": 3,
+      "type": "article",
+      "venue": "Institutional Repositories DataBase (IRDB)",
+      "authors": [
+        "Yoshikiyo Kanada",
+        "Hiroaki Sakurai",
+        "Yoshito Sugiura",
+        "Tomoaki Arai",
+        "Soichiro Koyama",
+        "Shigeo Tanabe"
+      ],
+      "score": 2,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2331031044",
+      "doi": "10.1589/rika.27.291",
+      "title": "Evaluating the Usefulness of Power Spectrum Entropy of Acceleration Time-series in Setting the Load for High-intensity Strength Training for the Frail Elderly",
+      "year": 2012,
+      "cites": 4,
+      "type": "article",
+      "venue": "Rigakuryoho Kagaku",
+      "authors": [
+        "Motonaga Kojima",
+        "Shuichi P. Obuchi"
+      ],
+      "score": 1,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2619421863",
+      "doi": "10.24985/kjss.2012.23.3.675",
+      "title": "A Comparison of Linear and Non-linear Periodization Strength Training on Body Composition, Maximal Strength and Power in Kabaddi Players",
+      "year": 2012,
+      "cites": 2,
+      "type": "article",
+      "venue": "Korean Journal of Sport Science",
+      "authors": [
+        "라효상",
+        "Jea-Ki Cho",
+        "Sung‐Jin Yoon",
+        "윤영학"
+      ],
+      "score": 1,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4400425489",
+      "doi": "10.33438/ijdshs.1461018",
+      "title": "The Effect of Velocity-Based Contraction Strength Training on Performance in Female 400m Athletes",
+      "year": 2024,
+      "cites": 1,
+      "type": "article",
+      "venue": "International Journal of Disabilities Sports & Health Sciences",
+      "authors": [
+        "Krit Srirungrangchai",
+        "Natthawee Sriket",
+        "Mantira Phongampai"
+      ],
+      "score": 1,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2920745403",
+      "doi": "10.13140/rg.2.2.10406.57922",
+      "title": "The Effects of a Six Week Velocity Based Resistance Training Intervention on Maximal Strength in Trained Males",
+      "year": 2018,
+      "cites": 1,
+      "type": "article",
+      "venue": "Lincoln Repository (University of Lincoln)",
+      "authors": [
+        "Harry F. Dorrell",
+        "Smith, Mark F",
+        "Thomas Gee"
+      ],
+      "score": 1,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7160145734",
+      "doi": "10.3390/sports14050181",
+      "title": "Combining Multisensory Cueing and Velocity-Based Training to Enhance Shot Put Performance in an F12 Para-Athlete: A Case Report",
+      "year": 2026,
+      "cites": 1,
+      "type": "article",
+      "venue": "Sports",
+      "authors": [
+        "Lawrence W. Judge",
+        "Exal García-Carrillo"
+      ],
+      "score": 1,
+      "queries": [
+        "autoregulation resistance training RPE"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4410406837",
+      "doi": "10.1016/j.scispo.2025.02.002",
+      "title": "Impact of menstruation on strength gains: A 12-week study",
+      "year": 2025,
+      "cites": 1,
+      "type": "article",
+      "venue": "Science & Sports",
+      "authors": [
+        "I. Holland-Coulton",
+        "Jamie Tallent",
+        "Phil D. B. Price",
+        "Emily J. Cushion"
+      ],
+      "score": 1,
+      "queries": [
+        "autoregulation resistance training RPE"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2316289638",
+      "doi": "10.1249/01.mss.0000401698.59746.1d",
+      "title": "Muscle Activation Strategies During Strength Training With Heavy Loading Versus Repetitions To Failure",
+      "year": 2011,
+      "cites": 3,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Emil Sundstrup",
+        "Markus Due Jakobsen",
+        "Christoffer H. Andersen",
+        "Mette Kreutzfeldt Zebis",
+        "Lars Louis Andersen"
+      ],
+      "score": 1,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4402011075",
+      "doi": "10.1177/19417381241273295",
+      "title": "Systematic Evaluation of Isometric Maximal Muscle Strength in an Orthopaedic Cohort",
+      "year": 2024,
+      "cites": 1,
+      "type": "article",
+      "venue": "Sports Health: A Multidisciplinary Approach",
+      "authors": [
+        "Robert Ossendorff",
+        "Lisa-Marie Lauter",
+        "Sebastian Gottfried Walter",
+        "Marco Sowa",
+        "Gordon Haeder",
+        "Gian Max Salzmann"
+      ],
+      "score": 1,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7204498888",
+      "doi": "10.65149/eajss.2026.v6i6.a001",
+      "title": "Application of heart rate monitoring for assessing the intensity of training loads in speed–strength sports: a case study of combat sports",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Eurasian Journal of Sport Science",
+      "authors": [
+        "Viktor Shiyn",
+        "Fikrat Kerimov",
+        "Olga Goncharova"
+      ],
+      "score": 0,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7250332589",
+      "doi": "10.64483/2024126211035",
+      "title": "Dose and Intensity in Blood Flow Restriction Resistance Training for Musculoskeletal Rehabilitation: Occlusion Pressure, External Load, Volume and Frequency as Determinants of Strength and Function.",
+      "year": 2024,
+      "cites": 0,
+      "type": "article",
+      "venue": "Saudi Journal of Medicine and Public Health",
+      "authors": [
+        "Essa Mohammed Hussain Hakami",
+        "Khaled Ali Alghamdi",
+        "Naif Mohammed Alenezi",
+        "Saeeda Saleh Mabkhot Alsaiari",
+        "Abdullah Miqad Almutairi",
+        "Norah Abdurouf Abdullah Turki"
+      ],
+      "score": 0,
+      "queries": [
+        "strength training intensity load"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2493965162",
+      "doi": "10.1249/01.mss.0000486429.41955.81",
+      "title": "Effect Of Training Frequency On Muscle Mass, Strength And Power Performance During Reduced Resistance Training",
+      "year": 2016,
+      "cites": 1,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Lucas Duarte Tavares",
+        "Eduardo O. De Souza",
+        "Carlos Ugrinowitsch",
+        "Gilberto Candido Laurentino",
+        "Hamilton Roschel",
+        "Valmor Alberto Augusto Tricoli"
+      ],
+      "score": 0,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2045364741",
+      "doi": "10.1249/01.mss.0000355672.17102.a8",
+      "title": "Effects Of Different Intensities And Frequencies Of Resistance Training On Muscle Mass, Strength, And Sarcopenia Classification In Older Men And Women",
+      "year": 2009,
+      "cites": 0,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Michael George Bemben",
+        "Debra A. Bemben"
+      ],
+      "score": 0,
+      "queries": [
+        "resistance training frequency strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2333370734",
+      "doi": "10.1249/01.mss.0000402341.11254.31",
+      "title": "Influence of Periodized Strength Training on Females With and Without Low Back Pain",
+      "year": 2011,
+      "cites": 0,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Robert T. Kell",
+        "John M. Barden"
+      ],
+      "score": 0,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2063290556",
+      "doi": "10.1249/01.mss.0000386090.24873.90",
+      "title": "Influence of Periodized Strength Training on Females With and Without Chronic Non-Specific Low Back Pain",
+      "year": 2010,
+      "cites": 0,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Robert T. Kell"
+      ],
+      "score": 0,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4295921026",
+      "doi": "10.15857/ksep.2022.00346",
+      "title": "Effects of Blood Flow Restriction Non-Linear Periodization Strength Training on Muscle Strength and Function in Elite Athletes",
+      "year": 2022,
+      "cites": 0,
+      "type": "article",
+      "venue": "Exercise Science",
+      "authors": [
+        "Jung-Ran Song",
+        "Sang-Hyun Lee",
+        "Dong‐Ho Park"
+      ],
+      "score": 0,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7170519840",
+      "doi": "10.1519/jsc.0000000000005617",
+      "title": "A Comparison of Traditional and Autoregulated Periodized Strength Training in Resistance-Trained Men: A Randomized, Crossover Study",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Matthew J. Barnes",
+        "Jeremy Fraser",
+        "Hayden Pritchard",
+        "Darryl James Cochrane"
+      ],
+      "score": 0,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2965243127",
+      "doi": "10.18376/jesp/2019/v15/i1/111318",
+      "title": "A Comparison of Linear and Daily Undulating Periodized Strength Training Programes for Quadriceps Strength in Normal Young Male Population",
+      "year": 2019,
+      "cites": 0,
+      "type": "article",
+      "venue": "Journal of Exercise Science and Physiotherapy",
+      "authors": [
+        "Kulbir Singh Rana",
+        "Anuradha Lehri"
+      ],
+      "score": 0,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7213562262",
+      "doi": "10.1249/01.mss.0001259860.03193.23",
+      "title": "Effects Of 12-week Periodized Strength Training On Maximal Strength And Steroid Hormone Metabolism In Elite U18 Male Soccer Players",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Qirong Wang",
+        "Jun Chen",
+        "Bingyi Bai",
+        "Jing Shao",
+        "Ziyu Gao"
+      ],
+      "score": 0,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7214678513",
+      "doi": "10.3390/jfmk11040389",
+      "title": "Trunk Rotation Isokinetic Strength Changes During a 15-Week Periodized Strength Training Program in Three Chinese Elite Paralympic and Deaflympic Throwers",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Journal of Functional Morphology and Kinesiology",
+      "authors": [
+        "Muzu Hou",
+        "Haifeng Ma"
+      ],
+      "score": 0,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2473679329",
+      "doi": "10.1249/01.mss.0000487413.00098.33",
+      "title": "Effects of Periodized Strength Training Regimens on Functional and Morphological Adaptations of Skeletal Muscle: 2878 Board #1 June 3, 1",
+      "year": 2016,
+      "cites": 0,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Eduardo O. De Souza",
+        "Jacob M. Wilson",
+        "Valmor Alberto Augusto Tricoli",
+        "Gilberto Candido Laurentino",
+        "Hamilton Roschel",
+        "Ryan P. Lowery"
+      ],
+      "score": 0,
+      "queries": [
+        "periodization strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7160724251",
+      "doi": "10.70767/jmec.v3i3.1010",
+      "title": "Velocity-Based Strength Training: An Integrative Analysis of Methodological Evolution, Training Advantages, and Limiting Factors",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Journal of Modern Education and Culture",
+      "authors": [
+        "Maolin Du",
+        "Hongbo Li"
+      ],
+      "score": 0,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7212385211",
+      "doi": "10.1186/s13102-026-02067-z",
+      "title": "Does baseline strength influence adaptations to velocity loss threshold-based resistance training?",
+      "year": 2026,
+      "cites": 0,
+      "type": "review",
+      "venue": "BMC Sports Science, Medicine and Rehabilitation",
+      "authors": [
+        "Junjie Tao",
+        "Tianyuan He",
+        "Xinjun Chen",
+        "Lin Xie",
+        "Jiaxin He",
+        "Kelin Huo"
+      ],
+      "score": 0,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7236812847",
+      "doi": "10.1371/journal.pone.0363133",
+      "title": "Effects of velocity-based strength training versus percentage-based strength training on technical error rates in collegiate lion dance athletes: A randomized controlled trial",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Mu Yuan Yang"
+      ],
+      "score": 0,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7202261489",
+      "doi": "10.58962/hsr.1394",
+      "title": "Velocity-based functional strength training on neuromuscular performance in kabaddi players: a randomized controlled trial",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Health, sport, rehabilitation",
+      "authors": [
+        "Suba Murugan",
+        "N. C. Jesus Rajkumar",
+        "Jun Mizushima",
+        "Priyanka Rana",
+        "A. S.",
+        "Neena Thekkan"
+      ],
+      "score": 0,
+      "queries": [
+        "velocity based training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7216447628",
+      "doi": "10.1186/s13102-026-02131-8",
+      "title": "Effects of velocity-based and traditional resistance training on physical performance, anaerobic capacity, and perceptual responses in trained male football players",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "BMC Sports Science, Medicine and Rehabilitation",
+      "authors": [
+        "Ahmet Mor",
+        "Hakkı Mor",
+        "Gürkan Selim Çelgin",
+        "Zehra Kargın",
+        "Erkal Arslanoğlu",
+        "Fatih KARAKAŞ"
+      ],
+      "score": 0,
+      "queries": [
+        "autoregulation resistance training RPE"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7225103066",
+      "doi": "10.7752/jpes.2026.03040",
+      "title": "Effects of a structured training program on maximal strength levels in amateur powerlifters",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Journal of Physical Education and Sport",
+      "authors": [
+        "Giuseppe Giardullo",
+        "Giuseppe Di Lascio",
+        "Manuele Taleb",
+        "Vera Simões",
+        "Susana Carla Alves Franco",
+        "Pompilio Cusano"
+      ],
+      "score": 0,
+      "queries": [
+        "autoregulation resistance training RPE"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4402617395",
+      "doi": "10.24191/ji.v19i2.26492",
+      "title": "Resistance training voluntary to failure effects to muscle thickness and strength in overweight women",
+      "year": 2024,
+      "cites": 0,
+      "type": "article",
+      "venue": "Jurnal Intelek",
+      "authors": [
+        "Puteri Nur Aida Ismail",
+        "Siti Syahirah Aqilah Shafee",
+        "Zulkifli Ismail",
+        "Mohd Irzat Rozaidy Mohamed Roseli",
+        "Kangar Kompleks Sukan Tuanku Syed Putra",
+        "Stuart Gray"
+      ],
+      "score": 0,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4386486078",
+      "doi": "10.24191/ji.v18i2.22338",
+      "title": "The Effects of Resistance Training Voluntary to Failure on Muscle Mass and Strength in Overweight Men",
+      "year": 2023,
+      "cites": 0,
+      "type": "article",
+      "venue": "Jurnal Intelek",
+      "authors": [
+        "Khairulanwar Basil Imran",
+        "Kamaruddin Harris Kamal",
+        "Abu Bakar Al-Hafiz",
+        "Gray Stuart",
+        "Mohd Aznan Ellail Ain",
+        "Masshera Jamaludin"
+      ],
+      "score": 0,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7240071152",
+      "doi": "10.1002/jcsm.70445",
+      "title": "Resistance Training to Failure Improves Strength and Performance in Frail Older Adults Regardless of Intensity",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Journal of Cachexia, Sarcopenia and Muscle",
+      "authors": [
+        "Mohammed Benali",
+        "Esmée J.M. Biersteker",
+        "Jantine van den Helder",
+        "Jos W. R. Twisk",
+        "Michael Tieland",
+        "Josje D. Schoufour"
+      ],
+      "score": 0,
+      "queries": [
+        "training to failure strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2068829420",
+      "doi": "10.5958/j.0973-5674.8.1.026",
+      "title": "Effect of Time of Day and Concentric or Eccentric Strength Training on Muscle Strength",
+      "year": 2014,
+      "cites": 1,
+      "type": "article",
+      "venue": "Indian Journal of Physiotherapy and Occupational Therapy - An International Journal",
+      "authors": [
+        "Deepak K Malhotra",
+        "Richa Narula",
+        "Kalpana Zutshi",
+        "Gagan Kapoor",
+        "Benish Aslam"
+      ],
+      "score": 0,
+      "queries": [
+        "eccentric training strength"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2315782003",
+      "doi": "10.1249/01.mss.0000401841.25612.5d",
+      "title": "Reliability of the One Repetition-Maximum Power Clean Test in Trained Adolescent Athletes",
+      "year": 2011,
+      "cites": 0,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Jie Kang",
+        "James E. McFarland",
+        "Avery D. Faigenbaum",
+        "Fernando Naclerio",
+        "Gregory D. Myer",
+        "Nicholas A. Ratamess"
+      ],
+      "score": 0,
+      "queries": [
+        "one repetition maximum reliability"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7212176222",
+      "doi": "10.66838/j.carcinog.23.1.1182-1188",
+      "title": "From Brain to Muscle: Central and Peripheral Neural Adaptations Underlying Strength Gains Following Resistance Training",
+      "year": 2024,
+      "cites": 0,
+      "type": "article",
+      "venue": "Journal of Carcinogenesis",
+      "authors": [
+        "Basit Ansari Danish Latif",
+        "Muhammad Wahaj ud din Sheikh Rabia Khan",
+        "Rameela Jabbar"
+      ],
+      "score": 0,
+      "queries": [
+        "neural adaptations strength training"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2054816534",
+      "doi": "10.1249/01.mss.0000384297.95899.de",
+      "title": "Maximal Strength Training: The Effects on Intramuscular Economy and its Determinants",
+      "year": 2010,
+      "cites": 1,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Zachary Barrett‐O’Keefe",
+        "Jan Helgerud",
+        "Peter D. Wagner",
+        "Russell S. Richardson"
+      ],
+      "score": 0,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4402663203",
+      "doi": "10.1249/01.mss.0001054284.96059.bd",
+      "title": "Isokinetic Strength Of Knee Extensors And Flexors Are Important Determinants Of The Maximal Running Speed In Elite Soccer Players.",
+      "year": 2024,
+      "cites": 0,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Tomáš Malý",
+        "František Zahálka",
+        "Christian Clarup",
+        "Kirk Phillips",
+        "Mikuláš Hank",
+        "Lucía Malá"
+      ],
+      "score": 0,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2793434662",
+      "doi": "10.15761/pccm.1000137",
+      "title": "Maximal and submaximal oxygen uptake efficiency slope: influence of cardiorespiratory variables and maximal dynamic strength",
+      "year": 2017,
+      "cites": 1,
+      "type": "article",
+      "venue": "Pulmonary and Critical Care Medicine",
+      "authors": [
+        "Leonardo A. Pasqua",
+        "Mayara Vieira Damasceno",
+        "Adriano Eduardo Lima‐Silva",
+        "Romulo Bertuzzia"
+      ],
+      "score": 0,
+      "queries": [
+        "maximal strength determinants"
+      ]
+    }
+  ]
+}

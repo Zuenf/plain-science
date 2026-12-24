@@ -1,0 +1,4100 @@
+{
+  "slug": "aerobnaya",
+  "title": "Не задыхаться",
+  "queries": [
+    "high intensity interval training VO2max",
+    "moderate intensity continuous training VO2max",
+    "polarized training endurance",
+    "zone 2 training mitochondrial",
+    "cardiorespiratory fitness mortality",
+    "exercise intensity domains",
+    "endurance training volume response",
+    "interval training protocol"
+  ],
+  "total": 192,
+  "picked": [
+    {
+      "id": "https://openalex.org/W2139219244",
+      "doi": "10.1001/jama.2009.681",
+      "title": "Cardiorespiratory Fitness as a Quantitative Predictor of All-Cause Mortality and Cardiovascular Events in Healthy Men and Women: A Meta-analysis",
+      "year": 2009,
+      "cites": 3907,
+      "type": "article",
+      "venue": "JAMA",
+      "authors": [
+        "Satoru Kodama",
+        "Kazumi Saito",
+        "Shiro Tanaka",
+        "Miho Maki",
+        "Yoko Yachi",
+        "Mihoko Asumi"
+      ],
+      "score": 1735,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1558792767",
+      "doi": "10.1007/s40279-015-0365-0",
+      "title": "Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials",
+      "year": 2015,
+      "cites": 1304,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Zoran Milanović",
+        "Goran Sporiš",
+        "Matthew Weston"
+      ],
+      "score": 835,
+      "queries": [
+        "high intensity interval training VO2max",
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2897209683",
+      "doi": "10.1001/jamanetworkopen.2018.3605",
+      "title": "Association of Cardiorespiratory Fitness With Long-term Mortality Among Adults Undergoing Exercise Treadmill Testing",
+      "year": 2018,
+      "cites": 635,
+      "type": "article",
+      "venue": "JAMA Network Open",
+      "authors": [
+        "Kyle Timothy Mandsager",
+        "Serge C. Harb",
+        "Paul C Cremer",
+        "Dermot M.J. Phelan",
+        "Steven E. Nissen",
+        "Wael A. Jaber"
+      ],
+      "score": 324,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2913568822",
+      "doi": "10.1016/j.jsams.2019.01.013",
+      "title": "Effects of different protocols of high intensity interval training for VO2max improvements in adults: A meta-analysis of randomised controlled trials",
+      "year": 2019,
+      "cites": 386,
+      "type": "review",
+      "venue": "Journal of science and medicine in sport",
+      "authors": [
+        "Daizong Wen",
+        "Till Utesch",
+        "Jun Wu",
+        "Sam J. Robertson",
+        "John Liu",
+        "Guopeng Hu"
+      ],
+      "score": 312,
+      "queries": [
+        "high intensity interval training VO2max",
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2074556602",
+      "doi": "10.1177/1359786810382057",
+      "title": "Review: Mortality trends in the general population: the importance of cardiorespiratory fitness",
+      "year": 2010,
+      "cites": 862,
+      "type": "review",
+      "venue": "Journal of Psychopharmacology",
+      "authors": [
+        "Duck-chul Lee",
+        "Enrique G. Artero",
+        "Xuemei Sui",
+        "Steven N. Blair"
+      ],
+      "score": 295,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2592320647",
+      "doi": "10.1016/j.pcad.2017.03.001",
+      "title": "Impact of Cardiorespiratory Fitness on All-Cause and Disease-Specific Mortality: Advances Since 2009",
+      "year": 2017,
+      "cites": 520,
+      "type": "review",
+      "venue": "Progress in Cardiovascular Diseases",
+      "authors": [
+        "Matthew P. Harber",
+        "Leonard A. Kaminsky",
+        "Ross A Arena",
+        "Steven N. Blair",
+        "Barry A. Franklin",
+        "Jonathan N. Myers"
+      ],
+      "score": 250,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2888807584",
+      "doi": "10.1249/mss.0000000000001764",
+      "title": "Resistance Training Volume Enhances Muscle Hypertrophy but Not Strength in Trained Men",
+      "year": 2018,
+      "cites": 487,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Brad Jon Schoenfeld",
+        "Bret M. Contreras",
+        "James W. Krieger",
+        "Jozo Grgić",
+        "Kenneth Delcastillo",
+        "Ramon Belliard"
+      ],
+      "score": 248,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2005882808",
+      "doi": "10.1371/journal.pone.0073182",
+      "title": "VO2max Trainability and High Intensity Interval Training in Humans: A Meta-Analysis",
+      "year": 2013,
+      "cites": 450,
+      "type": "review",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Andrew P. Bacon",
+        "Rickey E. Carter",
+        "Eric A. Ogle",
+        "Michael J. Joyner"
+      ],
+      "score": 237,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4289262085",
+      "doi": "10.1016/j.jacc.2022.05.031",
+      "title": "Cardiorespiratory Fitness and Mortality Risk Across the Spectra of Age, Race, and Sex",
+      "year": 2022,
+      "cites": 316,
+      "type": "article",
+      "venue": "Journal of the American College of Cardiology",
+      "authors": [
+        "Peter F Kokkinos",
+        "Charles J. Faselis",
+        "Immanuel Babu Henry Samuel",
+        "Andreas E. Pittaras",
+        "Michael N. Doumas",
+        "Rayelynn Murphy"
+      ],
+      "score": 214,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2076115872",
+      "doi": "10.1007/s40279-014-0162-1",
+      "title": "Interference between Concurrent Resistance and Endurance Exercise: Molecular Bases and the Role of Individual Training Variables",
+      "year": 2014,
+      "cites": 463,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Jackson J. Fyfe",
+        "David John Bishop",
+        "Nigel K. Stepto"
+      ],
+      "score": 190,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2132064695",
+      "doi": "10.1136/bjsm.2009.066209",
+      "title": "Comparisons of leisure-time physical activity and cardiorespiratory fitness as predictors of all-cause mortality in men and women",
+      "year": 2010,
+      "cites": 540,
+      "type": "article",
+      "venue": "British Journal of Sports Medicine",
+      "authors": [
+        "D.-C. Lee",
+        "Xuemei Sui",
+        "Francisco B. Ortega",
+        "Y-S Kim",
+        "Timothy S. Church",
+        "Richard A. Winett"
+      ],
+      "score": 185,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2565846366",
+      "doi": "10.1152/japplphysiol.00942.2016",
+      "title": "Muscle metabolic and neuromuscular determinants of fatigue during cycling in different exercise intensity domains",
+      "year": 2016,
+      "cites": 404,
+      "type": "article",
+      "venue": "Journal of Applied Physiology",
+      "authors": [
+        "Matthew I. Black",
+        "Andrew Mark Jones",
+        "Jamie R. Blackwell",
+        "Stephen J. Bailey",
+        "Lee J. Wylie",
+        "Sinéad T. J. McDonagh"
+      ],
+      "score": 184,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2572947697",
+      "doi": "10.1371/journal.pone.0166299",
+      "title": "High-Intensity Interval Training Elicits Higher Enjoyment than Moderate Intensity Continuous Exercise",
+      "year": 2017,
+      "cites": 379,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Jacob S. Thum",
+        "Gregory Parsons",
+        "Taylor Whittle",
+        "Todd Anthony Astorino"
+      ],
+      "score": 182,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2102068654",
+      "doi": "10.1093/annonc/mdu250",
+      "title": "Cardiorespiratory fitness as predictor of cancer mortality: a systematic review and meta-analysis",
+      "year": 2014,
+      "cites": 325,
+      "type": "review",
+      "venue": "Annals of Oncology",
+      "authors": [
+        "Daniela Schmid",
+        "Michael Fred Leitzmann"
+      ],
+      "score": 180,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2044781772",
+      "doi": "10.1161/circulationaha.114.010775",
+      "title": "Cardiac Remodeling in Response to 1 Year of Intensive Endurance Training",
+      "year": 2014,
+      "cites": 436,
+      "type": "article",
+      "venue": "Circulation",
+      "authors": [
+        "Armin Arbab‐Zadeh",
+        "Merja A. Perhonen",
+        "Erin J. Howden",
+        "Ronald M. Peshock",
+        "Rong Zhang",
+        "Beverly Adams-Huet"
+      ],
+      "score": 179,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2898631899",
+      "doi": "10.1016/j.jacc.2018.08.2166",
+      "title": "Cardiorespiratory Fitness and Mortality in Healthy Men and Women",
+      "year": 2018,
+      "cites": 322,
+      "type": "article",
+      "venue": "Journal of the American College of Cardiology",
+      "authors": [
+        "Mary T. Imboden",
+        "Matthew P. Harber",
+        "Mitchell H. Whaley",
+        "W. Holmes Finch",
+        "Derron L. Bishop",
+        "Leonard A. Kaminsky"
+      ],
+      "score": 164,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    }
+  ],
+  "all": [
+    {
+      "id": "https://openalex.org/W2139219244",
+      "doi": "10.1001/jama.2009.681",
+      "title": "Cardiorespiratory Fitness as a Quantitative Predictor of All-Cause Mortality and Cardiovascular Events in Healthy Men and Women: A Meta-analysis",
+      "year": 2009,
+      "cites": 3907,
+      "type": "article",
+      "venue": "JAMA",
+      "authors": [
+        "Satoru Kodama",
+        "Kazumi Saito",
+        "Shiro Tanaka",
+        "Miho Maki",
+        "Yoko Yachi",
+        "Mihoko Asumi"
+      ],
+      "score": 1735,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1558792767",
+      "doi": "10.1007/s40279-015-0365-0",
+      "title": "Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials",
+      "year": 2015,
+      "cites": 1304,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Zoran Milanović",
+        "Goran Sporiš",
+        "Matthew Weston"
+      ],
+      "score": 835,
+      "queries": [
+        "high intensity interval training VO2max",
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2897209683",
+      "doi": "10.1001/jamanetworkopen.2018.3605",
+      "title": "Association of Cardiorespiratory Fitness With Long-term Mortality Among Adults Undergoing Exercise Treadmill Testing",
+      "year": 2018,
+      "cites": 635,
+      "type": "article",
+      "venue": "JAMA Network Open",
+      "authors": [
+        "Kyle Timothy Mandsager",
+        "Serge C. Harb",
+        "Paul C Cremer",
+        "Dermot M.J. Phelan",
+        "Steven E. Nissen",
+        "Wael A. Jaber"
+      ],
+      "score": 324,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2913568822",
+      "doi": "10.1016/j.jsams.2019.01.013",
+      "title": "Effects of different protocols of high intensity interval training for VO2max improvements in adults: A meta-analysis of randomised controlled trials",
+      "year": 2019,
+      "cites": 386,
+      "type": "review",
+      "venue": "Journal of science and medicine in sport",
+      "authors": [
+        "Daizong Wen",
+        "Till Utesch",
+        "Jun Wu",
+        "Sam J. Robertson",
+        "John Liu",
+        "Guopeng Hu"
+      ],
+      "score": 312,
+      "queries": [
+        "high intensity interval training VO2max",
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2074556602",
+      "doi": "10.1177/1359786810382057",
+      "title": "Review: Mortality trends in the general population: the importance of cardiorespiratory fitness",
+      "year": 2010,
+      "cites": 862,
+      "type": "review",
+      "venue": "Journal of Psychopharmacology",
+      "authors": [
+        "Duck-chul Lee",
+        "Enrique G. Artero",
+        "Xuemei Sui",
+        "Steven N. Blair"
+      ],
+      "score": 295,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2592320647",
+      "doi": "10.1016/j.pcad.2017.03.001",
+      "title": "Impact of Cardiorespiratory Fitness on All-Cause and Disease-Specific Mortality: Advances Since 2009",
+      "year": 2017,
+      "cites": 520,
+      "type": "review",
+      "venue": "Progress in Cardiovascular Diseases",
+      "authors": [
+        "Matthew P. Harber",
+        "Leonard A. Kaminsky",
+        "Ross A Arena",
+        "Steven N. Blair",
+        "Barry A. Franklin",
+        "Jonathan N. Myers"
+      ],
+      "score": 250,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2888807584",
+      "doi": "10.1249/mss.0000000000001764",
+      "title": "Resistance Training Volume Enhances Muscle Hypertrophy but Not Strength in Trained Men",
+      "year": 2018,
+      "cites": 487,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Brad Jon Schoenfeld",
+        "Bret M. Contreras",
+        "James W. Krieger",
+        "Jozo Grgić",
+        "Kenneth Delcastillo",
+        "Ramon Belliard"
+      ],
+      "score": 248,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2005882808",
+      "doi": "10.1371/journal.pone.0073182",
+      "title": "VO2max Trainability and High Intensity Interval Training in Humans: A Meta-Analysis",
+      "year": 2013,
+      "cites": 450,
+      "type": "review",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Andrew P. Bacon",
+        "Rickey E. Carter",
+        "Eric A. Ogle",
+        "Michael J. Joyner"
+      ],
+      "score": 237,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4289262085",
+      "doi": "10.1016/j.jacc.2022.05.031",
+      "title": "Cardiorespiratory Fitness and Mortality Risk Across the Spectra of Age, Race, and Sex",
+      "year": 2022,
+      "cites": 316,
+      "type": "article",
+      "venue": "Journal of the American College of Cardiology",
+      "authors": [
+        "Peter F Kokkinos",
+        "Charles J. Faselis",
+        "Immanuel Babu Henry Samuel",
+        "Andreas E. Pittaras",
+        "Michael N. Doumas",
+        "Rayelynn Murphy"
+      ],
+      "score": 214,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2076115872",
+      "doi": "10.1007/s40279-014-0162-1",
+      "title": "Interference between Concurrent Resistance and Endurance Exercise: Molecular Bases and the Role of Individual Training Variables",
+      "year": 2014,
+      "cites": 463,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Jackson J. Fyfe",
+        "David John Bishop",
+        "Nigel K. Stepto"
+      ],
+      "score": 190,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2132064695",
+      "doi": "10.1136/bjsm.2009.066209",
+      "title": "Comparisons of leisure-time physical activity and cardiorespiratory fitness as predictors of all-cause mortality in men and women",
+      "year": 2010,
+      "cites": 540,
+      "type": "article",
+      "venue": "British Journal of Sports Medicine",
+      "authors": [
+        "D.-C. Lee",
+        "Xuemei Sui",
+        "Francisco B. Ortega",
+        "Y-S Kim",
+        "Timothy S. Church",
+        "Richard A. Winett"
+      ],
+      "score": 185,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2565846366",
+      "doi": "10.1152/japplphysiol.00942.2016",
+      "title": "Muscle metabolic and neuromuscular determinants of fatigue during cycling in different exercise intensity domains",
+      "year": 2016,
+      "cites": 404,
+      "type": "article",
+      "venue": "Journal of Applied Physiology",
+      "authors": [
+        "Matthew I. Black",
+        "Andrew Mark Jones",
+        "Jamie R. Blackwell",
+        "Stephen J. Bailey",
+        "Lee J. Wylie",
+        "Sinéad T. J. McDonagh"
+      ],
+      "score": 184,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2572947697",
+      "doi": "10.1371/journal.pone.0166299",
+      "title": "High-Intensity Interval Training Elicits Higher Enjoyment than Moderate Intensity Continuous Exercise",
+      "year": 2017,
+      "cites": 379,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Jacob S. Thum",
+        "Gregory Parsons",
+        "Taylor Whittle",
+        "Todd Anthony Astorino"
+      ],
+      "score": 182,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2102068654",
+      "doi": "10.1093/annonc/mdu250",
+      "title": "Cardiorespiratory fitness as predictor of cancer mortality: a systematic review and meta-analysis",
+      "year": 2014,
+      "cites": 325,
+      "type": "review",
+      "venue": "Annals of Oncology",
+      "authors": [
+        "Daniela Schmid",
+        "Michael Fred Leitzmann"
+      ],
+      "score": 180,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2044781772",
+      "doi": "10.1161/circulationaha.114.010775",
+      "title": "Cardiac Remodeling in Response to 1 Year of Intensive Endurance Training",
+      "year": 2014,
+      "cites": 436,
+      "type": "article",
+      "venue": "Circulation",
+      "authors": [
+        "Armin Arbab‐Zadeh",
+        "Merja A. Perhonen",
+        "Erin J. Howden",
+        "Ronald M. Peshock",
+        "Rong Zhang",
+        "Beverly Adams-Huet"
+      ],
+      "score": 179,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2898631899",
+      "doi": "10.1016/j.jacc.2018.08.2166",
+      "title": "Cardiorespiratory Fitness and Mortality in Healthy Men and Women",
+      "year": 2018,
+      "cites": 322,
+      "type": "article",
+      "venue": "Journal of the American College of Cardiology",
+      "authors": [
+        "Mary T. Imboden",
+        "Matthew P. Harber",
+        "Mitchell H. Whaley",
+        "W. Holmes Finch",
+        "Derron L. Bishop",
+        "Leonard A. Kaminsky"
+      ],
+      "score": 164,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2117675876",
+      "doi": "10.3389/fphys.2014.00033",
+      "title": "Polarized training has greater impact on key endurance variables than threshold, high intensity, or high volume training",
+      "year": 2014,
+      "cites": 394,
+      "type": "article",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Thomas Leonhard Stöggl",
+        "Billy Sperlich"
+      ],
+      "score": 161,
+      "queries": [
+        "polarized training endurance",
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1881383198",
+      "doi": "10.3389/fphys.2015.00295",
+      "title": "The training intensity distribution among well-trained and elite endurance athletes",
+      "year": 2015,
+      "cites": 374,
+      "type": "review",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Thomas Leonhard Stöggl",
+        "Billy Sperlich"
+      ],
+      "score": 161,
+      "queries": [
+        "polarized training endurance",
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1968581729",
+      "doi": "10.1371/journal.pone.0101796",
+      "title": "The Road to Gold: Training and Peaking Characteristics in the Year Prior to a Gold Medal Endurance Performance",
+      "year": 2014,
+      "cites": 362,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Espen Tønnessen",
+        "Øystein Sylta",
+        "Thomas A. Haugen",
+        "Erlend Hem",
+        "Ida Siobhan Svendsen",
+        "Stephen Seiler"
+      ],
+      "score": 148,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4404302811",
+      "doi": "10.1136/bjsports-2024-108748",
+      "title": "Cardiorespiratory fitness, body mass index and mortality: a systematic review and meta-analysis",
+      "year": 2024,
+      "cites": 117,
+      "type": "review",
+      "venue": "British Journal of Sports Medicine",
+      "authors": [
+        "Nathan R. Weeldreyer",
+        "Jeison C. De Guzman",
+        "Craig A. Paterson",
+        "Jason David Allen",
+        "Glenn A. Gaesser",
+        "Siddhartha S. Angadi"
+      ],
+      "score": 127,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2318856752",
+      "doi": "10.1519/jsc.0b013e318218dd77",
+      "title": "Effect of High-Intensity Interval Training on Cardiovascular Function, V̇o2max, and Muscular Force",
+      "year": 2011,
+      "cites": 339,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Todd Anthony Astorino",
+        "Ryan Phillips Allen",
+        "Daniel W. Roberson",
+        "Matt Jurancich"
+      ],
+      "score": 121,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3010550640",
+      "doi": "10.1007/s11906-020-1030-z",
+      "title": "Effectiveness of High-Intensity Interval Training Versus Moderate-Intensity Continuous Training in Hypertensive Patients: a Systematic Review and Meta-Analysis",
+      "year": 2020,
+      "cites": 139,
+      "type": "review",
+      "venue": "Current Hypertension Reports",
+      "authors": [
+        "Juliana Moraes Leal",
+        "Leony Morgana Galliano",
+        "Fabrício Boscolo Del Vecchio"
+      ],
+      "score": 109,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2097544979",
+      "doi": "10.1113/jphysiol.2011.217125",
+      "title": "A prospective randomised longitudinal MRI study of left ventricular adaptation to endurance and resistance exercise training in humans",
+      "year": 2011,
+      "cites": 276,
+      "type": "article",
+      "venue": "The Journal of Physiology",
+      "authors": [
+        "Angela L. Spence",
+        "Louise H. Naylor",
+        "Howard H. Carter",
+        "Christopher L. Buck",
+        "Lawrence G. Dembo",
+        "Conor P J Murray"
+      ],
+      "score": 108,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2021336635",
+      "doi": "10.1161/circulationaha.110.003236",
+      "title": "Cardiorespiratory Fitness and Classification of Risk of Cardiovascular Disease Mortality",
+      "year": 2011,
+      "cites": 292,
+      "type": "article",
+      "venue": "Circulation",
+      "authors": [
+        "Sachin Kumar Gupta",
+        "Anand K. Rohatgi",
+        "Colby R. Ayers",
+        "Benjamin L. Willis",
+        "William L. Haskell",
+        "Amit V. Khera"
+      ],
+      "score": 104,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4379056931",
+      "doi": "10.1016/j.heliyon.2023.e16663",
+      "title": "VO2max (VO2peak) in elite athletes under high-intensity interval training: A meta-analysis",
+      "year": 2023,
+      "cites": 103,
+      "type": "review",
+      "venue": "Heliyon",
+      "authors": [
+        "Xianghua Ma",
+        "Zhen‐Bo Cao",
+        "Zheng Zhu",
+        "Xiangru Chen",
+        "Donglin Wen",
+        "Ziwei Cao"
+      ],
+      "score": 102,
+      "queries": [
+        "high intensity interval training VO2max",
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2333035579",
+      "doi": "10.1097/sla.0b013e31828dbac2",
+      "title": "Cardiorespiratory Fitness Predicts Mortality and Hospital Length of Stay After Major Elective Surgery in Older People",
+      "year": 2013,
+      "cites": 260,
+      "type": "article",
+      "venue": "Annals of Surgery",
+      "authors": [
+        "Chris P. Snowden",
+        "James M. Prentis",
+        "B. Jacques",
+        "Helen Anderson",
+        "Derek Manas",
+        "Dave E. Jones"
+      ],
+      "score": 102,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2150726992",
+      "doi": "10.1111/j.1600-0838.2010.01197.x",
+      "title": "Effects of strength training on endurance capacity in top‐level endurance athletes",
+      "year": 2010,
+      "cites": 283,
+      "type": "review",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Per Aagaard",
+        "Jesper Løvind Andersen"
+      ],
+      "score": 97,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2888385735",
+      "doi": "10.1016/j.jacc.2018.06.045",
+      "title": "Midlife Cardiorespiratory Fitness and the Long-Term Risk of Mortality: 46 Years of Follow-Up",
+      "year": 2018,
+      "cites": 180,
+      "type": "article",
+      "venue": "Journal of the American College of Cardiology",
+      "authors": [
+        "Johan S. R. Clausen",
+        "Jacob Louis Marott",
+        "Andreas Holtermann",
+        "Finn Gyntelberg",
+        "Magnus Thorsten Jensen"
+      ],
+      "score": 92,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3143967038",
+      "doi": "10.1080/02640414.2021.1912453",
+      "title": "Interval training versus moderate-intensity continuous training for cardiorespiratory fitness improvements in middle-aged and older adults: a systematic review and meta-analysis",
+      "year": 2021,
+      "cites": 99,
+      "type": "review",
+      "venue": "Journal of Sports Sciences",
+      "authors": [
+        "Eric Tsz‐Chun Poon",
+        "Waris Wongpipit",
+        "Robin S.T. Ho",
+        "Stephen Heung‐Sang Wong"
+      ],
+      "score": 84,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2048356582",
+      "doi": "10.1249/mss.0000000000000219",
+      "title": "A Simple Nonexercise Model of Cardiorespiratory Fitness Predicts Long-Term Mortality",
+      "year": 2014,
+      "cites": 193,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Bjarne Martens Nes",
+        "Lars Johan Vatten",
+        "Javaid Nauman",
+        "Imre Janszky",
+        "Ulrik Wisløff"
+      ],
+      "score": 79,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2171754116",
+      "doi": "10.1152/japplphysiol.00092.2015",
+      "title": "Females have a blunted cardiovascular response to one year of intensive supervised endurance training",
+      "year": 2015,
+      "cites": 173,
+      "type": "article",
+      "venue": "Journal of Applied Physiology",
+      "authors": [
+        "Erin J. Howden",
+        "Merja A. Perhonen",
+        "Ronald M. Peshock",
+        "Rong Zhang",
+        "Armin Arbab‐Zadeh",
+        "Beverley A. Adams-Huet"
+      ],
+      "score": 75,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4321457659",
+      "doi": "10.3390/ijerph20053782",
+      "title": "Does Lactate-Guided Threshold Interval Training within a High-Volume Low-Intensity Approach Represent the “Next Step” in the Evolution of Distance Running Training?",
+      "year": 2023,
+      "cites": 100,
+      "type": "review",
+      "venue": "International Journal of Environmental Research and Public Health",
+      "authors": [
+        "Arturo Casado",
+        "Carl Foster",
+        "Marius Bakken",
+        "Leif Inge Tjelta"
+      ],
+      "score": 74,
+      "queries": [
+        "zone 2 training mitochondrial"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2339618050",
+      "doi": "10.1123/ijsnem.2015-0078",
+      "title": "High-Intensity Interval Training and Isocaloric Moderate-Intensity Continuous Training Result in Similar Improvements in Body Composition and Fitness in Obese Individuals",
+      "year": 2015,
+      "cites": 169,
+      "type": "article",
+      "venue": "International Journal of Sport Nutrition and Exercise Metabolism",
+      "authors": [
+        "Cátia Martins",
+        "Irina Kazakova",
+        "Marit Ludviksen",
+        "Ingar Mehus",
+        "Ulrik Wisløff",
+        "Bård Eirik Kulseng"
+      ],
+      "score": 73,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3207107145",
+      "doi": "10.1016/j.rehab.2021.101586",
+      "title": "Effect of high-intensity interval training protocols on VO2max and HbA1c level in people with type 2 diabetes: A systematic review and meta-analysis",
+      "year": 2021,
+      "cites": 85,
+      "type": "review",
+      "venue": "Annals of Physical and Rehabilitation Medicine",
+      "authors": [
+        "Mariana Brondani de Mello",
+        "Natiele Camponogara Righi",
+        "Felipe Barreto Schuch",
+        "Luís Ulisses Signori",
+        "Antônio Marcos Vargas da Silva"
+      ],
+      "score": 72,
+      "queries": [
+        "high intensity interval training VO2max",
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W969371002",
+      "doi": "10.1016/j.jshs.2015.07.005",
+      "title": "Hypoxic training methods for improving endurance exercise performance",
+      "year": 2015,
+      "cites": 166,
+      "type": "review",
+      "venue": "Journal of Sport and Health Science",
+      "authors": [
+        "Jacob A. Sinex",
+        "Robert F. Chapman"
+      ],
+      "score": 72,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2138068780",
+      "doi": "10.1152/japplphysiol.00652.2012",
+      "title": "Six weeks of a polarized training-intensity distribution leads to greater physiological and performance adaptations than a threshold model in trained cyclists",
+      "year": 2012,
+      "cites": 185,
+      "type": "article",
+      "venue": "Journal of Applied Physiology",
+      "authors": [
+        "Craig M. Neal",
+        "Angus M. Hunter",
+        "Lorraine Brennan",
+        "Aifric M O’Sullivan",
+        "David Lee Hamilton",
+        "Giuseppe DE VITO"
+      ],
+      "score": 69,
+      "queries": [
+        "polarized training endurance",
+        "zone 2 training mitochondrial"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2794824984",
+      "doi": "10.1007/s10654-018-0384-x",
+      "title": "The combination of cardiorespiratory fitness and muscle strength, and mortality risk",
+      "year": 2018,
+      "cites": 136,
+      "type": "article",
+      "venue": "European Journal of Epidemiology",
+      "authors": [
+        "Youngwon Kim",
+        "Tom White",
+        "Katrien Wijndaele",
+        "Kate L. Westgate",
+        "Stephen J. Sharp",
+        "Jørn Wulff Helge"
+      ],
+      "score": 69,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3165784472",
+      "doi": "10.1113/ep089565",
+      "title": "Biological and methodological factors affecting response variability to endurance training and the influence of exercise intensity prescription",
+      "year": 2021,
+      "cites": 108,
+      "type": "review",
+      "venue": "Experimental Physiology",
+      "authors": [
+        "Samuel Meyler",
+        "Lindsay M. Bottoms",
+        "Daniel Muniz‐Pumares"
+      ],
+      "score": 68,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2033242011",
+      "doi": "10.1371/journal.pone.0098119",
+      "title": "Fibre-Specific Responses to Endurance and Low Volume High Intensity Interval Training: Striking Similarities in Acute and Chronic Adaptation",
+      "year": 2014,
+      "cites": 163,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Trisha D. Scribbans",
+        "Brittany A. Edgett",
+        "Kira Vorobej",
+        "Andrew S Mitchell",
+        "Sophie Joanisse",
+        "Jennifer B. L. Matusiak"
+      ],
+      "score": 67,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3010808703",
+      "doi": "10.1093/ehjqcco/qcaa015",
+      "title": "Association of post-diagnosis cardiorespiratory fitness with cause-specific mortality in cancer",
+      "year": 2020,
+      "cites": 110,
+      "type": "article",
+      "venue": "European Heart Journal - Quality of Care and Clinical Outcomes",
+      "authors": [
+        "John D. Groarke",
+        "David Payne",
+        "Brian Lee Claggett",
+        "Mandeep R. Mehra",
+        "Jingyi Gong",
+        "Jesse Pittard Caron"
+      ],
+      "score": 64,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2097694070",
+      "doi": "10.1123/ijspp.2012-0350",
+      "title": "Does Polarized Training Improve Performance in Recreational Runners?",
+      "year": 2014,
+      "cites": 154,
+      "type": "article",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Iker Muñoz‐Pérez",
+        "Stephen Seiler",
+        "Javier Bautista",
+        "Javier España",
+        "Eneko Larumbe‐Zabala",
+        "Jonathan Esteve-Lanao"
+      ],
+      "score": 63,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2806257935",
+      "doi": "10.1519/jsc.0000000000002618",
+      "title": "Polarized vs. Threshold Training Intensity Distribution on Endurance Sport Performance: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "year": 2018,
+      "cites": 82,
+      "type": "review",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Michael A. Rosenblat",
+        "Andrew Scott Perrotta",
+        "Bill Vicenzino"
+      ],
+      "score": 62,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4391972783",
+      "doi": "10.1249/mss.0000000000003406",
+      "title": "Heavy-, Severe-, and Extreme-, but Not Moderate-Intensity Exercise Increase V̇o2max and Thresholds after 6 wk of Training",
+      "year": 2024,
+      "cites": 71,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Erin Calaine Inglis",
+        "Danilo Iannetta",
+        "Letizia Rasica",
+        "Mary Z. Mackie",
+        "Daniel A. Keir",
+        "Martin J. MacInnis"
+      ],
+      "score": 57,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3213367177",
+      "doi": "10.1111/sms.14101",
+      "title": "Effects of 16 weeks of pyramidal and polarized training intensity distributions in well‐trained endurance runners",
+      "year": 2021,
+      "cites": 91,
+      "type": "article",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Luca Filipas",
+        "Matteo Bonato",
+        "Gabriele Gallo",
+        "Roberto Codella"
+      ],
+      "score": 57,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2054693756",
+      "doi": "10.1089/ham.2008.1092",
+      "title": "Endurance Training at Altitude",
+      "year": 2009,
+      "cites": 167,
+      "type": "review",
+      "venue": "High Altitude Medicine & Biology",
+      "authors": [
+        "Philo U. Saunders",
+        "David B. Pyne",
+        "Christopher J. Gore"
+      ],
+      "score": 55,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2069618315",
+      "doi": "10.1249/mss.0b013e31818edac7",
+      "title": "A Prospective Study of Cardiorespiratory Fitness and Breast Cancer Mortality",
+      "year": 2009,
+      "cites": 160,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "J. Brent Peel",
+        "Xuemei Sui",
+        "Swann Arp Adams",
+        "James R. Hébert",
+        "James W. Hardin",
+        "Steven N. Blair"
+      ],
+      "score": 53,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3091526522",
+      "doi": "10.17509/jko-upi.v12i1.24008",
+      "title": "Pengaruh Metode Latihan High-Intensity Interval Training (Tabata) terhadap Peningkatan Vo2Max Pelari Jarak Jauh",
+      "year": 2020,
+      "cites": 86,
+      "type": "article",
+      "venue": "Jurnal Kepelatihan Olahraga",
+      "authors": [
+        "Herlan Herlan",
+        "Komarudin Komarudin"
+      ],
+      "score": 50,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4312180360",
+      "doi": "10.1097/md.0000000000032246",
+      "title": "Effects of high-intensity interval training versus moderate-intensity continuous training on blood pressure in patients with hypertension: A meta-analysis",
+      "year": 2022,
+      "cites": 55,
+      "type": "review",
+      "venue": "Medicine",
+      "authors": [
+        "Lei Li",
+        "Xuan Liu",
+        "Fei Shen",
+        "Naxin Xu",
+        "Yun Li",
+        "Kun Xu"
+      ],
+      "score": 50,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4211102970",
+      "doi": "10.1249/mss.0000000000002871",
+      "title": "Polarized Training Is Optimal for Endurance Athletes",
+      "year": 2022,
+      "cites": 74,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Carl Foster",
+        "Arturo Casado",
+        "Jonathan Esteve-Lanao",
+        "Thomas A. Haugen",
+        "Stephen Seiler"
+      ],
+      "score": 50,
+      "queries": [
+        "polarized training endurance",
+        "zone 2 training mitochondrial",
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2904822252",
+      "doi": "10.7705/biomedica.4451",
+      "title": "Effects of high-intensity interval training compared to moderate-intensity continuous training on maximal oxygen consumption and blood pressure in healthy men: A randomized controlled trial",
+      "year": 2019,
+      "cites": 80,
+      "type": "article",
+      "venue": "Biomédica",
+      "authors": [
+        "Víctor Hugo Arboleda Serna",
+        "Yuri Feito",
+        "Fredy Alonso Patiño Villada",
+        "Astrid Viviana Vargas-Romero",
+        "Elkin Fernando Arango Vélez"
+      ],
+      "score": 48,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4211067202",
+      "doi": "10.1249/mss.0000000000002869",
+      "title": "Polarized Training Is Not Optimal for Endurance Athletes",
+      "year": 2022,
+      "cites": 71,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Mark Burnley",
+        "Shawn E. Bearden",
+        "Andrew Mark Jones"
+      ],
+      "score": 48,
+      "queries": [
+        "polarized training endurance",
+        "zone 2 training mitochondrial",
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2951390760",
+      "doi": "10.3389/fphys.2019.00707",
+      "title": "The Polarization-Index: A Simple Calculation to Distinguish Polarized From Non-polarized Training Intensity Distributions",
+      "year": 2019,
+      "cites": 89,
+      "type": "article",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Gunnar Treff",
+        "Kay Winkert",
+        "Mahdi Sareban",
+        "Jürgen Michael Steinacker",
+        "Billy Sperlich"
+      ],
+      "score": 48,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2051216282",
+      "doi": "10.1007/s00421-011-2112-z",
+      "title": "High volume of endurance training impairs adaptations to 12 weeks of strength training in well-trained endurance athletes",
+      "year": 2011,
+      "cites": 131,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Bent Ronny Rønnestad",
+        "Ernst Albin Hansen",
+        "Truls Raastad"
+      ],
+      "score": 47,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3147400760",
+      "doi": "10.1007/s00421-021-04676-7",
+      "title": "Individual cardiovascular responsiveness to work-matched exercise within the moderate- and severe-intensity domains",
+      "year": 2021,
+      "cites": 73,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Felipe Mattioni Maturana",
+        "Philipp Schellhorn",
+        "Gunnar Erz",
+        "Christof Burgstahler",
+        "Manuel Widmann",
+        "Barbara Munz"
+      ],
+      "score": 46,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4324129580",
+      "doi": "10.1007/s40279-023-01815-2",
+      "title": "Effects of High-Intensity Interval Training Protocols on Blood Lactate Levels and Cognition in Healthy Adults: Systematic Review and Meta-Regression",
+      "year": 2023,
+      "cites": 44,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Nithin Jacob",
+        "Isis So",
+        "Bhanu Sharma",
+        "Susan Marzolini",
+        "Maria Carmela Tartaglia",
+        "Paul I. Oh"
+      ],
+      "score": 44,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2588225475",
+      "doi": "10.1111/sms.12854",
+      "title": "Endurance capacity and neuromuscular fatigue following high‐ vs moderate‐intensity endurance training: A randomized trial",
+      "year": 2017,
+      "cites": 82,
+      "type": "article",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Thomas J. O’Leary",
+        "Johnny Collett",
+        "Ken Howells",
+        "Martyn G. Morris"
+      ],
+      "score": 43,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3011383130",
+      "doi": "10.3390/ijerph17051805",
+      "title": "High-Intensity Interval Circuit Training Versus Moderate-Intensity Continuous Training on Cardiorespiratory Fitness in Middle-Aged and Older Women: A Randomized Controlled Trial",
+      "year": 2020,
+      "cites": 65,
+      "type": "article",
+      "venue": "International Journal of Environmental Research and Public Health",
+      "authors": [
+        "Ismael Ballesta García",
+        "Ignacio Martínez González-Moro",
+        "Domingo Jesús Ramos‐Campo",
+        "María Carrasco Poyatos"
+      ],
+      "score": 42,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4388189845",
+      "doi": "10.3389/fspor.2023.1258585",
+      "title": "The proportional distribution of training by elite endurance athletes at different intensities during different phases of the season",
+      "year": 2023,
+      "cites": 56,
+      "type": "review",
+      "venue": "Frontiers in Sports and Active Living",
+      "authors": [
+        "Billy Sperlich",
+        "Manuel Matzka",
+        "Hans‐Christer Holmberg"
+      ],
+      "score": 41,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2974624332",
+      "doi": "10.1007/s40279-019-01185-8",
+      "title": "Effects of Dietary Supplements on Adaptations to Endurance Training",
+      "year": 2019,
+      "cites": 73,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Jeffrey A. Rothschild",
+        "David John Bishop"
+      ],
+      "score": 40,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2559746513",
+      "doi": "10.1139/apnm-2016-0479",
+      "title": "Modified sprint interval training protocols. Part II. Psychological responses",
+      "year": 2016,
+      "cites": 89,
+      "type": "article",
+      "venue": "Applied Physiology, Nutrition, and Metabolism",
+      "authors": [
+        "Logan K. Townsend",
+        "Hashim Islam",
+        "Emily Dunn",
+        "Mark A. Eys",
+        "Jennifer Robertson‐Wilson",
+        "Tom J. Hazell"
+      ],
+      "score": 40,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1980234953",
+      "doi": "10.1016/j.schres.2015.01.005",
+      "title": "Effects of endurance training on brain structures in chronic schizophrenia patients and healthy controls",
+      "year": 2015,
+      "cites": 90,
+      "type": "article",
+      "venue": "Schizophrenia Research",
+      "authors": [
+        "Berend Malchow",
+        "Daniel Keeser",
+        "Katriona Keller",
+        "Alkomiet Hasan",
+        "Boris‐Stephan Rauchmann",
+        "Hiroshi Kimura"
+      ],
+      "score": 39,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2084595851",
+      "doi": "10.1249/mss.0b013e31822cf717",
+      "title": "Cardiorespiratory Fitness as a Predictor of Dementia Mortality in Men and Women",
+      "year": 2011,
+      "cites": 106,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Rui Liu",
+        "Xuemei Sui",
+        "James N. Laditka",
+        "Timothy S. Church",
+        "Natalie Colabianchi",
+        "Jim Hussey"
+      ],
+      "score": 38,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2597007249",
+      "doi": "10.1515/hukin-2017-0031",
+      "title": "IL-6, Antioxidant Capacity and Muscle Damage Markers Following High-Intensity Interval Training Protocols",
+      "year": 2017,
+      "cites": 77,
+      "type": "article",
+      "venue": "Journal of Human Kinetics",
+      "authors": [
+        "Lukáš Cipryan"
+      ],
+      "score": 37,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2084911986",
+      "doi": "10.1016/j.ejca.2009.07.013",
+      "title": "Cardiorespiratory fitness, lifestyle factors and cancer risk and mortality in Finnish men",
+      "year": 2009,
+      "cites": 110,
+      "type": "article",
+      "venue": "European Journal of Cancer",
+      "authors": [
+        "Jari Antero Laukkanen",
+        "Eero Pukkala",
+        "Rainer Rauramaa",
+        "Timo Heikki Mäkikallio",
+        "Adetunji T. Toriola",
+        "Sudhir Kurl"
+      ],
+      "score": 36,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3042797961",
+      "doi": "10.1007/s00424-020-02437-7",
+      "title": "Bioenergetics of the VO2 slow component between exercise intensity domains",
+      "year": 2020,
+      "cites": 62,
+      "type": "article",
+      "venue": "Pflügers Archiv - European Journal of Physiology",
+      "authors": [
+        "Alessandro L. Colosio",
+        "Kevin Caen",
+        "Jan Bourgois",
+        "Jan Boone",
+        "Silvia Pogliaghi"
+      ],
+      "score": 36,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4409557240",
+      "doi": "10.3389/fphys.2025.1554222",
+      "title": "Effects of high-intensity interval training and moderate-intensity continuous training on mitochondrial dynamics in human skeletal muscle",
+      "year": 2025,
+      "cites": 38,
+      "type": "article",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Yuqing Li",
+        "Wanjun Zhao",
+        "Qi Yang"
+      ],
+      "score": 34,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4292092907",
+      "doi": "10.1249/mss.0000000000002968",
+      "title": "Individualized Endurance Training Based on Recovery and Training Status in Recreational Runners",
+      "year": 2022,
+      "cites": 49,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Olli‐Pekka Nuuttila",
+        "Ari T. Nummela",
+        "Elisa Korhonen",
+        "Keijo Häkkinen",
+        "Heikki Kyröläinen"
+      ],
+      "score": 33,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4255235374",
+      "doi": "10.1139/apnm-2016-0478",
+      "title": "Modified sprint interval training protocols. Part I. Physiological responses",
+      "year": 2016,
+      "cites": 72,
+      "type": "article",
+      "venue": "Applied Physiology, Nutrition, and Metabolism",
+      "authors": [
+        "Hashim Islam",
+        "Logan K. Townsend",
+        "Tom J. Hazell"
+      ],
+      "score": 33,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1916293593",
+      "doi": "10.1371/journal.pone.0135319",
+      "title": "Health-Related Physical Fitness in Healthy Untrained Men: Effects on VO2max, Jump Performance and Flexibility of Soccer and Moderate-Intensity Continuous Running",
+      "year": 2015,
+      "cites": 74,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Zoran Milanović",
+        "Saša Pantelić",
+        "Goran Sporiš",
+        "Magni Mohr",
+        "Peter Krustrup"
+      ],
+      "score": 32,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2785773095",
+      "doi": "10.1177/0031512518754584",
+      "title": "Physiological, Perceptual, and Affective Responses to Six High-Intensity Interval Training Protocols",
+      "year": 2018,
+      "cites": 63,
+      "type": "article",
+      "venue": "Perceptual and Motor Skills",
+      "authors": [
+        "Lúcio Follador",
+        "Ragami Chaves Alves",
+        "Sandro dos Santos Ferreira",
+        "Cosme Franklim Buzzachera",
+        "Vinicius F. dos S. Andrade",
+        "Erick Doner Santos de Abreu Garcia"
+      ],
+      "score": 32,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3003268927",
+      "doi": "10.1249/mss.0000000000002289",
+      "title": "Cardiorespiratory Fitness Normalized to Fat-Free Mass and Mortality Risk",
+      "year": 2020,
+      "cites": 53,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Mary T. Imboden",
+        "Leonard A. Kaminsky",
+        "James E. Peterman",
+        "Haylee L. Hutzler",
+        "Mitchell H. Whaley",
+        "Bradley Stephen Fleenor"
+      ],
+      "score": 31,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2111479831",
+      "doi": "10.1249/mss.0b013e3181c47b65",
+      "title": "Influence of Cardiorespiratory Fitness on Lung Cancer Mortality",
+      "year": 2010,
+      "cites": 87,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Xuemei Sui",
+        "Duck-chul Lee",
+        "Charles E. Matthews",
+        "Swann Arp Adams",
+        "James R. Hébert",
+        "Timothy S. Church"
+      ],
+      "score": 30,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2591110013",
+      "doi": "10.1016/j.jsams.2017.01.237",
+      "title": "The near-infrared spectroscopy-derived deoxygenated haemoglobin breaking-point is a repeatable measure that demarcates exercise intensity domains",
+      "year": 2017,
+      "cites": 63,
+      "type": "article",
+      "venue": "Journal of science and medicine in sport",
+      "authors": [
+        "Danilo Iannetta",
+        "Ahmad Qahtani",
+        "Felipe Mattioni Maturana",
+        "Juan Manuel Murias"
+      ],
+      "score": 30,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4399906528",
+      "doi": "10.1007/s00421-024-05532-0",
+      "title": "The effects of high-intensity interval training versus moderate-intensity continuous training on athletes’ aerobic endurance performance parameters",
+      "year": 2024,
+      "cites": 36,
+      "type": "review",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Ziyi Wang",
+        "Jun Wang"
+      ],
+      "score": 29,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2211094917",
+      "doi": "10.1519/jsc.0000000000001197",
+      "title": "Current Scientific Evidence for a Polarized Cardiovascular Endurance Training Model",
+      "year": 2015,
+      "cites": 68,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Jay R. Hydren",
+        "Bruce S. Cohen"
+      ],
+      "score": 29,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2326018059",
+      "doi": "10.1055/s-0033-1347242",
+      "title": "Acute Metabolic, Hormonal, and Psychological Responses to Different Endurance Training Protocols",
+      "year": 2013,
+      "cites": 75,
+      "type": "article",
+      "venue": "Hormone and Metabolic Research",
+      "authors": [
+        "Patrick Wahl",
+        "Sebastian Mathes",
+        "K. Köhler",
+        "Silvia Achtzehn",
+        "Wilhelm Bloch",
+        "Joachim Mester"
+      ],
+      "score": 29,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4396748031",
+      "doi": "10.1007/s40279-024-02034-z",
+      "title": "Comparison of Polarized Versus Other Types of Endurance Training Intensity Distribution on Athletes’ Endurance Performance: A Systematic Review with Meta-analysis",
+      "year": 2024,
+      "cites": 26,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Pedro Silva Oliveira",
+        "Giorjines Fernando Boppre",
+        "Hélder Fonseca"
+      ],
+      "score": 28,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3012287826",
+      "doi": "10.3389/fendo.2020.00097",
+      "title": "Exercise Training in Obese Rats Does Not Induce Browning at Thermoneutrality and Induces a Muscle-Like Signature in Brown Adipose Tissue",
+      "year": 2020,
+      "cites": 49,
+      "type": "article",
+      "venue": "Frontiers in Endocrinology",
+      "authors": [
+        "Peter Aldiss",
+        "Jo Edward Lewis",
+        "Irene Lupini",
+        "Ian D. Bloor",
+        "Ramyar Chavoshinejad",
+        "David J. Boocock"
+      ],
+      "score": 28,
+      "queries": [
+        "zone 2 training mitochondrial"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2021077206",
+      "doi": "10.1249/mss.0b013e3181df12bf",
+      "title": "Cardiorespiratory Fitness, Adiposity, and All-Cause Mortality in Women",
+      "year": 2010,
+      "cites": 83,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Stephen William Farrell",
+        "Shannon J. FitzGerald",
+        "Paul A. McAuley",
+        "Carolyn E. Barlow"
+      ],
+      "score": 28,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2949477567",
+      "doi": "10.3390/ijerph16122088",
+      "title": "Personalized Moderate-Intensity Exercise Training Combined with High-Intensity Interval Training Enhances Training Responsiveness",
+      "year": 2019,
+      "cites": 50,
+      "type": "article",
+      "venue": "International Journal of Environmental Research and Public Health",
+      "authors": [
+        "Bryant R. Byrd",
+        "Jamie Keith",
+        "Shawn M. Keeling",
+        "Ryan M. Weatherwax",
+        "Paul B. Nolan",
+        "Joyce S. Ramos"
+      ],
+      "score": 27,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4206185443",
+      "doi": "10.1016/j.jesf.2022.01.001",
+      "title": "Effects of 8-week high-intensity interval training and moderate-intensity continuous training on bone metabolism in sedentary young females",
+      "year": 2022,
+      "cites": 40,
+      "type": "article",
+      "venue": "Journal of Exercise Science & Fitness",
+      "authors": [
+        "Mingyue Lu",
+        "Mingxing Li",
+        "Longyan Yi",
+        "Feifei Li",
+        "Lin Feng",
+        "Tianyi Ji"
+      ],
+      "score": 27,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3133793334",
+      "doi": "10.3390/sports9030034",
+      "title": "Recovery from Different High-Intensity Interval Training Protocols: Comparing Well-Trained Women and Men",
+      "year": 2021,
+      "cites": 43,
+      "type": "article",
+      "venue": "Sports",
+      "authors": [
+        "Laura Hottenrott",
+        "Martin Möhle",
+        "Alexander E. Ide",
+        "Sascha Ketelhut",
+        "Oliver Stoll",
+        "Kuno Hottenrott"
+      ],
+      "score": 27,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1590479106",
+      "doi": "10.1113/expphysiol.2009.051029",
+      "title": "A hypoxia complement differentiates the muscle response to endurance exercise",
+      "year": 2010,
+      "cites": 76,
+      "type": "article",
+      "venue": "Experimental Physiology",
+      "authors": [
+        "Silvia Schmutz",
+        "Christoph Däpp",
+        "Matthias Beat Wittwer",
+        "Anne‐Cécile Durieux",
+        "Matthias Müeller",
+        "F. V. Weinstein"
+      ],
+      "score": 26,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2947724321",
+      "doi": "10.1123/ijspp.2018-0876",
+      "title": "The Moderating Role of Recovery Durations in High-Intensity Interval-Training Protocols",
+      "year": 2019,
+      "cites": 48,
+      "type": "review",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Patrick P.J.M. Schoenmakers",
+        "Florentina Johanna Hettinga",
+        "Kate E. Reed"
+      ],
+      "score": 26,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2907323399",
+      "doi": "10.1089/biores.2018.0032",
+      "title": "The Impact of Different High-Intensity Interval Training Protocols on Body Composition and Physical Fitness in Healthy Young Adult Females",
+      "year": 2018,
+      "cites": 50,
+      "type": "article",
+      "venue": "BioResearch open access",
+      "authors": [
+        "Elise C. Brown",
+        "Tamara Hew‐Butler",
+        "Charles R. C. Marks",
+        "Scotty J. Butcher",
+        "Myung Dong Choi"
+      ],
+      "score": 26,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2159108041",
+      "doi": "10.1038/ajh.2009.122",
+      "title": "The Joint Effects of Cardiorespiratory Fitness and Adiposity on Mortality Risk in Men With Hypertension",
+      "year": 2009,
+      "cites": 75,
+      "type": "article",
+      "venue": "American Journal of Hypertension",
+      "authors": [
+        "Paul A. McAuley",
+        "Xuemei Sui",
+        "Timothy S. Church",
+        "James W. Hardin",
+        "Jonathan N. Myers",
+        "Steven N. Blair"
+      ],
+      "score": 25,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2782650007",
+      "doi": "10.21831/jk.v5i2.14875",
+      "title": "Korelasi perubahan nilai VO2max, eritrosit, hemoglobin dan hematokrit setelah latihan high intensity interval training",
+      "year": 2017,
+      "cites": 49,
+      "type": "article",
+      "venue": "Jurnal Keolahragaan",
+      "authors": [
+        "Kukuh Pambuka Putra",
+        "Muchamad Arif Al Ardha",
+        "Angkit Kinasih",
+        "Redyte Setio Aji"
+      ],
+      "score": 24,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2887237979",
+      "doi": "10.1519/jsc.0000000000002737",
+      "title": "Continuous Moderate-Intensity but Not High-Intensity Interval Training Improves Immune Function Biomarkers in Healthy Young Men",
+      "year": 2018,
+      "cites": 48,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Marwa Khammassi",
+        "Nejmeddine Ouerghi",
+        "Mohamed Ahmed Said",
+        "Moncef Feki",
+        "Yosra Khammassi",
+        "Bruno Pereira"
+      ],
+      "score": 24,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2606528928",
+      "doi": "10.1016/j.ypmed.2017.04.014",
+      "title": "Cardiorespiratory fitness, physical activity and cancer mortality in men",
+      "year": 2017,
+      "cites": 49,
+      "type": "article",
+      "venue": "Preventive Medicine",
+      "authors": [
+        "Baruch Vainshelboim",
+        "Jan Müller",
+        "Ricardo Moreno Lima",
+        "Kevin Thomas Nead",
+        "Cariad Chester",
+        "Khin Chan"
+      ],
+      "score": 24,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2155799314",
+      "doi": "10.1139/h11-155",
+      "title": "Energy expenditure and dietary intake during high-volume and low-volume training periods among male endurance athletes",
+      "year": 2012,
+      "cites": 63,
+      "type": "article",
+      "venue": "Applied Physiology, Nutrition, and Metabolism",
+      "authors": [
+        "Clemens J. Drenowatz",
+        "Joey C. Eisenmann",
+        "Joseph J. Carlson",
+        "Karin Allor Pfeiffer",
+        "James M. Pivarnik"
+      ],
+      "score": 24,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2779460387",
+      "doi": "10.14198/jhse.2017.124.05",
+      "title": "Effects of a high-intensity interval training protocol based on functional exercises on performance and body composition in handball female players",
+      "year": 2017,
+      "cites": 50,
+      "type": "article",
+      "venue": "Journal of Human Sport and Exercise",
+      "authors": [
+        "Diego Alonso-Fernández",
+        "Fabio Lima-Correa",
+        "Águeda Gutiérrez-Sánchez",
+        "Olaia Abadía García de Vicuña"
+      ],
+      "score": 24,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2106281058",
+      "doi": "10.1093/ije/dyp191",
+      "title": "Dietary patterns and the risk of mortality: impact of cardiorespiratory fitness",
+      "year": 2009,
+      "cites": 71,
+      "type": "article",
+      "venue": "International Journal of Epidemiology",
+      "authors": [
+        "Mariane Héroux",
+        "Ian Janssen",
+        "Miu Lam",
+        "Duck-chul Lee",
+        "James R. Hébert",
+        "Xuemei Sui"
+      ],
+      "score": 23,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4385412004",
+      "doi": "10.1136/bmjsem-2023-001601",
+      "title": "Exercise intensity domains determined by heart rate at the ventilatory thresholds in patients with cardiovascular disease: new insights and comparisons to cardiovascular rehabilitation prescription recommendations",
+      "year": 2023,
+      "cites": 31,
+      "type": "article",
+      "venue": "BMJ Open Sport & Exercise Medicine",
+      "authors": [
+        "Juliana Goulart Prata Oliveira Milani",
+        "Maurício Milani",
+        "Graziella França Bernardelli Cipriano",
+        "Dominique Hansen",
+        "Gerson Cipriano"
+      ],
+      "score": 23,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2793240412",
+      "doi": "10.3389/fphys.2018.00251",
+      "title": "Influence of Endurance Training During Childhood on Total Hemoglobin Mass",
+      "year": 2018,
+      "cites": 45,
+      "type": "article",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Nicole Prommer",
+        "Nadine Bianca Wachsmuth",
+        "Ina Thieme",
+        "Christian J. Wachsmuth",
+        "Érica Mabel Mancera-Soto",
+        "Andreas Hohmann"
+      ],
+      "score": 23,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2776741253",
+      "doi": "10.1139/apnm-2017-0595",
+      "title": "Modified sprint interval training protocols: physiological and psychological responses to 4 weeks of training",
+      "year": 2017,
+      "cites": 48,
+      "type": "article",
+      "venue": "Applied Physiology, Nutrition, and Metabolism",
+      "authors": [
+        "Greg L. McKie",
+        "Hashim Islam",
+        "Logan K. Townsend",
+        "Jennifer Robertson‐Wilson",
+        "Mark A. Eys",
+        "Tom J. Hazell"
+      ],
+      "score": 23,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4306293644",
+      "doi": "10.7759/cureus.30322",
+      "title": "Effects of Aerobic Exercise Versus High-Intensity Interval Training on V̇O2max and Blood Pressure",
+      "year": 2022,
+      "cites": 32,
+      "type": "review",
+      "venue": "Cureus",
+      "authors": [
+        "Jean Tamayo Acosta",
+        "Ariel E Sosa Gomez",
+        "Steven Samuel",
+        "Stephanie S Pelenyi",
+        "Rachel E Acosta",
+        "Marjorie Acosta"
+      ],
+      "score": 22,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2971586016",
+      "doi": "10.1123/ijspp.2018-0722",
+      "title": "Perspectives and Determinants for Training-Intensity Distribution in Elite Endurance Athletes",
+      "year": 2019,
+      "cites": 40,
+      "type": "article",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Jan Bourgois",
+        "Gil Bourgois",
+        "Jan Boone"
+      ],
+      "score": 22,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2091610398",
+      "doi": "10.1249/mss.0b013e31826524be",
+      "title": "Cardiorespiratory Fitness, LDL Cholesterol, and CHD Mortality in Men",
+      "year": 2012,
+      "cites": 57,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Stephen William Farrell",
+        "Carrie E. Finley",
+        "Scott M. Grundy"
+      ],
+      "score": 21,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3157316456",
+      "doi": "10.1007/s00421-021-04699-0",
+      "title": "Physiological and performance responses of sprint interval training and endurance training in Gaelic football players",
+      "year": 2021,
+      "cites": 34,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "David T. Kelly",
+        "Cathal J. Cregg",
+        "Paul L. O’Connor",
+        "Bryan D. Cullen",
+        "Niall M. Moyna"
+      ],
+      "score": 21,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4213076665",
+      "doi": "10.23736/s0022-4707.22.13589-9",
+      "title": "Effects of two low-volume high-intensity interval training protocols in professional soccer: sprint interval training versus small-sided games",
+      "year": 2022,
+      "cites": 31,
+      "type": "article",
+      "venue": "The Journal of Sports Medicine and Physical Fitness",
+      "authors": [
+        "Michał Boraczyński",
+        "James Laskin",
+        "Jan Gajewski",
+        "Robert Podstawski",
+        "Mariusz A. BRODNICKI",
+        "Tomasz Boraczyński"
+      ],
+      "score": 21,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2809103857",
+      "doi": "10.1007/s00421-018-3910-3",
+      "title": "Change in VO2max and time trial performance in response to high-intensity interval training prescribed using ventilatory threshold",
+      "year": 2018,
+      "cites": 39,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Todd Anthony Astorino",
+        "Jamie L. DeRevere",
+        "Theodore Anderson",
+        "Erin Kellogg",
+        "Patrick Holstrom",
+        "Sebastian Ring"
+      ],
+      "score": 20,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3034850191",
+      "doi": "10.3390/jfmk5020041",
+      "title": "The Effects of Short-Term High-Intensity Interval Training and Moderate Intensity Continuous Training on Body Fat Percentage, Abdominal Circumference, BMI and VO2max in Overweight Subjects",
+      "year": 2020,
+      "cites": 35,
+      "type": "article",
+      "venue": "Journal of Functional Morphology and Kinesiology",
+      "authors": [
+        "Luca Russomando",
+        "Vincenzo Bono",
+        "Annamaria Mancini",
+        "Alessia Terracciano",
+        "Francesca Cozzolino",
+        "Esther Imperlini"
+      ],
+      "score": 20,
+      "queries": [
+        "high intensity interval training VO2max",
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2936847071",
+      "doi": "10.1007/s00421-019-04138-1",
+      "title": "Acute cardiopulmonary responses to strength training, high-intensity interval training and moderate-intensity continuous training",
+      "year": 2019,
+      "cites": 37,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Roberto Falz",
+        "Sven Fikenzer",
+        "Roman Holzer",
+        "Ulrich Laufs",
+        "Kati Fikenzer",
+        "Martin W. Busse"
+      ],
+      "score": 20,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2771756029",
+      "doi": "10.1113/ep086767",
+      "title": "Impact of high‐intensity interval training and moderate‐intensity continuous training on resting and postexercise cardiac troponin T concentration",
+      "year": 2018,
+      "cites": 40,
+      "type": "article",
+      "venue": "Experimental Physiology",
+      "authors": [
+        "Jinlei Nie",
+        "Haifeng Zhang",
+        "Zhaowei Kong",
+        "Keith George",
+        "Jonathan P. Little",
+        "Tom Kwokkeung Tong"
+      ],
+      "score": 20,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2809954274",
+      "doi": "10.1123/ijspp.2018-0040",
+      "title": "Polarized Versus High-Intensity Multimodal Training in Recreational Runners",
+      "year": 2018,
+      "cites": 40,
+      "type": "article",
+      "venue": "International Journal of Sports Physiology and Performance",
+      "authors": [
+        "Andrew J. Carnes",
+        "Sara E. Mahoney"
+      ],
+      "score": 20,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4287958994",
+      "doi": "10.1042/bsr20220798",
+      "title": "Skeletal muscle biochemical origin of exercise intensity domains and their relation to whole-body V̇O2 kinetics",
+      "year": 2022,
+      "cites": 29,
+      "type": "article",
+      "venue": "Bioscience Reports",
+      "authors": [
+        "Bernard Korzeniewski",
+        "Harry B. Rossiter"
+      ],
+      "score": 20,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2791542197",
+      "doi": "10.1519/jsc.0000000000002374",
+      "title": "Comparison of Sprint Interval and Endurance Training in Team Sport Athletes",
+      "year": 2018,
+      "cites": 39,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "David Thomas Kelly",
+        "Críonna Tobin",
+        "Brendan Egan",
+        "Andrew L. McCarren",
+        "Paul L. O’Connor",
+        "Noel McCaffrey"
+      ],
+      "score": 20,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2079460121",
+      "doi": "10.1007/s00421-014-2908-8",
+      "title": "A ‘ramp-sprint’ protocol to characterise indices of aerobic function and exercise intensity domains in a single laboratory test",
+      "year": 2014,
+      "cites": 46,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Scott R. Murgatroyd",
+        "Lindsey A. Wylde",
+        "Daniel T. Cannon",
+        "Susan A. Ward",
+        "Harry B. Rossiter"
+      ],
+      "score": 19,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4308059031",
+      "doi": "10.1111/sms.14257",
+      "title": "Effects of plyometric training on different 8‐week training intensity distributions in well‐trained endurance runners",
+      "year": 2022,
+      "cites": 26,
+      "type": "article",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Luca Filipas",
+        "Matteo Bonato",
+        "Alice Maggio",
+        "Gabriele Gallo",
+        "Roberto Codella"
+      ],
+      "score": 18,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2779472433",
+      "doi": "10.14814/phy2.14014",
+      "title": "Exercise tolerance through severe and extreme intensity domains",
+      "year": 2019,
+      "cites": 32,
+      "type": "article",
+      "venue": "Physiological Reports",
+      "authors": [
+        "Andrew M. Alexander",
+        "Kaylin D. Didier",
+        "Shane M. Hammer",
+        "Alex C. Dzewaltowski",
+        "Karly N. Kriss",
+        "Garrett M. Lovoy"
+      ],
+      "score": 17,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2782462798",
+      "doi": "10.1016/j.mayocp.2017.11.020",
+      "title": "Change in Submaximal Cardiorespiratory Fitness and All-Cause Mortality",
+      "year": 2018,
+      "cites": 32,
+      "type": "article",
+      "venue": "Mayo Clinic Proceedings",
+      "authors": [
+        "Louise de Lannoy",
+        "Xuemei Sui",
+        "Carl J. Lavie",
+        "Steven N. Blair",
+        "Robert R. Ross"
+      ],
+      "score": 16,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4205551848",
+      "doi": "10.1111/sms.14129",
+      "title": "Disturbance of desire‐goal motivational dynamics during different exercise intensity domains",
+      "year": 2022,
+      "cites": 23,
+      "type": "article",
+      "venue": "Scandinavian Journal of Medicine and Science in Sports",
+      "authors": [
+        "Ian M. Taylor",
+        "Summer Whiteley",
+        "Richard A. Ferguson"
+      ],
+      "score": 16,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2905710180",
+      "doi": "10.3357/amhp.5217.2019",
+      "title": "Resisted and Endurance High Intensity Interval Training for Combat Preparedness",
+      "year": 2018,
+      "cites": 30,
+      "type": "article",
+      "venue": "Aerospace Medicine and Human Performance",
+      "authors": [
+        "Jose Grancisco Tornero-Aguilera",
+        "Vicente Javier Clemente‐Suárez"
+      ],
+      "score": 15,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2799869302",
+      "doi": "10.1080/15412555.2018.1446926",
+      "title": "Comparison of Effects of Endurance and Strength Training Programs in Patients with COPD",
+      "year": 2018,
+      "cites": 29,
+      "type": "article",
+      "venue": "COPD: Journal of Chronic Obstructive Pulmonary Disease",
+      "authors": [
+        "Michael J. Berry",
+        "Katherine L. Shields",
+        "Norman E. Adair"
+      ],
+      "score": 15,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4405732314",
+      "doi": "10.1519/jsc.0000000000005033",
+      "title": "Effects of Polarized Training vs. Other Training Intensity Distribution Models on Physiological Variables and Endurance Performance in Different-Level Endurance Athletes: A Scoping Review",
+      "year": 2024,
+      "cites": 17,
+      "type": "review",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Tomás Rivera-Köfler",
+        "Adrián Varela-Sanz",
+        "Alexis Padrón-Cabo",
+        "Manuel Avelino Giráldez García",
+        "Iker Muñoz‐Pérez"
+      ],
+      "score": 14,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3162743869",
+      "doi": "10.1007/s00424-021-02573-8",
+      "title": "Metabolic instability vs fibre recruitment contribution to the $${\\dot{V}O_2}$$ slow component in different exercise intensity domains",
+      "year": 2021,
+      "cites": 22,
+      "type": "article",
+      "venue": "Pflügers Archiv - European Journal of Physiology",
+      "authors": [
+        "Alessandro L. Colosio",
+        "Kevin Caen",
+        "Jan Bourgois",
+        "Jan Boone",
+        "Silvia Pogliaghi"
+      ],
+      "score": 14,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4385173664",
+      "doi": "10.33222/juara.v8i1.2813",
+      "title": "The Effect Of High-Intensity Interval Training And Fartlek On Vo2max Players U15 And U23 Pamoso Football School",
+      "year": 2023,
+      "cites": 18,
+      "type": "article",
+      "venue": "JUARA: Jurnal Olahraga",
+      "authors": [
+        "Muhammad Sopyan",
+        "Bambang Budi Raharjo",
+        "Donny Wira Yudha Kusuma"
+      ],
+      "score": 13,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3006411646",
+      "doi": "10.1055/a-1073-8016",
+      "title": "6-week High-intensity Interval Training (HIIT) of the Lower Extremities Improves VO2max of the Upper Extremities",
+      "year": 2020,
+      "cites": 23,
+      "type": "article",
+      "venue": "International Journal of Sports Medicine",
+      "authors": [
+        "Natalie Marterer",
+        "Verena Menz",
+        "Sachin B. Amin",
+        "Martin Faulhaber"
+      ],
+      "score": 13,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4366725391",
+      "doi": "10.1055/a-2044-8952",
+      "title": "Moderate to Vigorous-intensity Continuous Training versus Highintensity Interval Training for Improving VO2max in Women: A Systematic Review and Meta-analysis",
+      "year": 2023,
+      "cites": 13,
+      "type": "review",
+      "venue": "International Journal of Sports Medicine",
+      "authors": [
+        "Robert Mitchell Lindner",
+        "Isaac Selva Raj",
+        "Angela Wei Hong Yang",
+        "Shadman Zaman",
+        "Brianna Larsen",
+        "Joshua Denham"
+      ],
+      "score": 13,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4323926858",
+      "doi": "10.54082/jupin.127",
+      "title": "Literature Review: Perbandingan High Intensity Interval Training (HIIT) dengan Circuit Training Terhadap Peningkatan Vo2max pada Atlet Bulutangkis",
+      "year": 2023,
+      "cites": 16,
+      "type": "article",
+      "venue": "Jurnal Penelitian Inovatif",
+      "authors": [
+        "Ziyadatul Khair",
+        "Anita Faradilla Rahim",
+        "Ali Multazam"
+      ],
+      "score": 12,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4404824566",
+      "doi": "10.3390/sports12120326",
+      "title": "The Effect of Polarized Training Intensity Distribution on Maximal Oxygen Uptake and Work Economy Among Endurance Athletes: A Systematic Review",
+      "year": 2024,
+      "cites": 11,
+      "type": "review",
+      "venue": "Sports",
+      "authors": [
+        "Henrik Lyngstad Nøst",
+        "Morten Andreàs Aune",
+        "Roland van den Tillaar"
+      ],
+      "score": 12,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3035830584",
+      "doi": "10.1249/mss.0000000000002425",
+      "title": "Modeling the Recovery of W′ in the Moderate to Heavy Exercise Intensity Domain",
+      "year": 2020,
+      "cites": 21,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Vijay Sarthy M. Sreedhara",
+        "Faraz Ashtiani",
+        "Gregory M. Mocko",
+        "Ardalan Vahidi",
+        "Randolph Edward Hutchison"
+      ],
+      "score": 12,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2328225274",
+      "doi": "10.1249/mss.0000000000000435",
+      "title": "Nonexercise Cardiorespiratory Fitness and Mortality in Older Adults",
+      "year": 2014,
+      "cites": 28,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "David Martínez‐Gómez",
+        "Pilar Guallar‐Castillón",
+        "Pedro Curi Hallal",
+        "Esther López‐García",
+        "Fernando Rodríguez‐Artalejo"
+      ],
+      "score": 11,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4392003627",
+      "doi": "10.1080/02640414.2024.2316504",
+      "title": "Different categories of VO 2 kinetics in the ‘extreme’ exercise intensity domain",
+      "year": 2023,
+      "cites": 15,
+      "type": "article",
+      "venue": "Journal of Sports Sciences",
+      "authors": [
+        "Özgür Özkaya",
+        "Andrew Mark Jones",
+        "Mark Burnley",
+        "Hakan As",
+        "Görkem Aybars Balcı"
+      ],
+      "score": 11,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3214166406",
+      "doi": "10.1152/japplphysiol.00881.2020",
+      "title": "mTOR signaling-related microRNAs as cardiac hypertrophy modulators in high-volume endurance training",
+      "year": 2021,
+      "cites": 18,
+      "type": "article",
+      "venue": "Journal of Applied Physiology",
+      "authors": [
+        "Bruno Rocha de Avila Pelozin",
+        "Úrsula Paula Renó Soci",
+        "João Lucas Penteado Gomes",
+        "Edilamar Menezes de Oliveira",
+        "Tiago Menezes Fernandes"
+      ],
+      "score": 11,
+      "queries": [
+        "endurance training volume response"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2960674124",
+      "doi": "10.1249/mss.0000000000002081",
+      "title": "Feasibility of Two High-Intensity Interval Training Protocols in Cancer Survivors",
+      "year": 2019,
+      "cites": 20,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Kathrin Schlüter",
+        "Justine Schneider",
+        "Tanja Sprave",
+        "Joachim Wiskemann",
+        "Friederike Rosenberger"
+      ],
+      "score": 11,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2806323237",
+      "doi": "10.3791/57788-v",
+      "title": "The TreadWheel: Interval Training Protocol for Gently Induced Exercise in Drosophila melanogaster",
+      "year": 2018,
+      "cites": 22,
+      "type": "article",
+      "venue": "Journal of Visualized Experiments",
+      "authors": [
+        "Kelsey Elizabeth Lowman",
+        "Brélahn J. Wyatt",
+        "Owen P. Cunneely",
+        "Laura K Reed"
+      ],
+      "score": 11,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4295015809",
+      "doi": "10.1249/mss.0000000000003031",
+      "title": "Effects of a 6-wk Sprint Interval Training Protocol at Different Altitudes on Circulating Extracellular Vesicles",
+      "year": 2022,
+      "cites": 17,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Geoffrey Warnier",
+        "Estelle De Groote",
+        "Ophélie Delcorte",
+        "DANIEL NICOLAS MARTINEZ",
+        "Joshua P. Nederveen",
+        "Mats Inge Nilsson"
+      ],
+      "score": 11,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4312305948",
+      "doi": "10.33394/gjpok.v8i2.4921",
+      "title": "PENGARUH LATIHAN HIGH INTENSITY INTERVAL TRAINING (HIIT) TERHADAP PENINGKATAN VO2MAX ATLET",
+      "year": 2022,
+      "cites": 15,
+      "type": "article",
+      "venue": "Gelora: Jurnal Pendidikan Olahraga dan Kesehatan IKIP Mataram",
+      "authors": [
+        "Khapipudin Khapipudin",
+        "Putra Muhammad Yusuf",
+        "Indri Susilawati"
+      ],
+      "score": 10,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4399185434",
+      "doi": "10.22514/jomh.2024.064",
+      "title": "Effects of different rest intervals in high intensity interval training programs on VO2max, body composition, and isokinetic strength and power",
+      "year": 2024,
+      "cites": 13,
+      "type": "article",
+      "venue": "Journal of Men's Health",
+      "authors": [
+        "Recep Fatih Kayhan",
+        "Serdar Bayrakdaroğlu",
+        "Halil İbrahim Ceylan",
+        "Özgür Eken",
+        "Yeşim Bayrakdaroğlu",
+        "Georgian Bădicu"
+      ],
+      "score": 10,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4411625299",
+      "doi": "10.1007/s40279-025-02261-y",
+      "title": "Much Ado About Zone 2: A Narrative Review Assessing the Efficacy of Zone 2 Training for Improving Mitochondrial Capacity and Cardiorespiratory Fitness in the General Population",
+      "year": 2025,
+      "cites": 11,
+      "type": "review",
+      "venue": "Sports Medicine",
+      "authors": [
+        "Kristi L. Storoschuk",
+        "Andres Moran-MacDonald",
+        "Martin J. Gibala",
+        "Brendon J. Gurd"
+      ],
+      "score": 10,
+      "queries": [
+        "zone 2 training mitochondrial"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2151580091",
+      "doi": "10.1016/j.diabres.2009.05.012",
+      "title": "Cardiorespiratory fitness and mortality in diabetic men with and without cardiovascular disease",
+      "year": 2009,
+      "cites": 30,
+      "type": "article",
+      "venue": "Diabetes Research and Clinical Practice",
+      "authors": [
+        "Paul A. McAuley",
+        "Jonathan N. Myers",
+        "Brian T. Emerson",
+        "Ricardo B. Oliveira",
+        "Carolyn L. Blue",
+        "Jesse L. Pittsley"
+      ],
+      "score": 10,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4390744199",
+      "doi": "10.1152/japplphysiol.00429.2023",
+      "title": "No sex differences in oxygen uptake or extraction kinetics in the moderate or heavy exercise intensity domains",
+      "year": 2024,
+      "cites": 12,
+      "type": "article",
+      "venue": "Journal of Applied Physiology",
+      "authors": [
+        "Maria Solleiro Pons",
+        "Lina Bernert",
+        "Emily Hume",
+        "Luke Hughes",
+        "Zander J. Williams",
+        "Mark Burnley"
+      ],
+      "score": 10,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4309008705",
+      "doi": "10.3390/ijerph192214954",
+      "title": "Acute Effects of Sprint Interval Training and Chronic Effects of Polarized Training (Sprint Interval Training, High Intensity Interval Training, and Endurance Training) on Choice Reaction Time in Mountain Bike Cyclists",
+      "year": 2022,
+      "cites": 14,
+      "type": "article",
+      "venue": "International Journal of Environmental Research and Public Health",
+      "authors": [
+        "Paulina Hebisz",
+        "Cristina Cortis",
+        "Rafał G. Hebisz"
+      ],
+      "score": 9,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2897054982",
+      "doi": "10.1080/02640414.2018.1527674",
+      "title": "Acute intraocular pressure responses to high-intensity interval-training protocols in men and women",
+      "year": 2018,
+      "cites": 18,
+      "type": "article",
+      "venue": "Journal of Sports Sciences",
+      "authors": [
+        "Jesús Vera",
+        "Raimundo Jiménez",
+        "Beatríz Redondo",
+        "David Cárdenas Vélez",
+        "Bryon Robert McKay",
+        "Amador García‐Ramos"
+      ],
+      "score": 9,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2985605794",
+      "doi": "10.1519/jsc.0000000000003308",
+      "title": "Energy Metabolism in Continuous, High-Intensity, and Sprint Interval Training Protocols With Matched Mean Intensity",
+      "year": 2019,
+      "cites": 16,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Julian Eigendorf",
+        "Mirja Maassen",
+        "Dirk Apitius",
+        "Norbert Maassen"
+      ],
+      "score": 9,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4399404042",
+      "doi": "10.26740/jossae.v7n2.p127-135",
+      "title": "The Effect of the High-Intensity Interval Training Program in Increasing VO²max Capacity and Heart Rate Recovery",
+      "year": 2023,
+      "cites": 11,
+      "type": "article",
+      "venue": "JOSSAE (Journal of Sport Science and Education)",
+      "authors": [
+        "Nur Subekti",
+        "Amar Abdullah Dani Arni Raihan",
+        "Muhammad Hafif",
+        "Agam Akhmad Syaukani"
+      ],
+      "score": 8,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3019700861",
+      "doi": "10.1519/jsc.0000000000003619",
+      "title": "Predicting Changes in Maximal Oxygen Uptake in Response to Polarized Training (Sprint Interval Training, High-Intensity Interval Training, and Endurance Training) in Mountain Bike Cyclists",
+      "year": 2020,
+      "cites": 14,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Rafał G. Hebisz",
+        "Paulina Hebisz",
+        "Natalia Danek",
+        "Kamil Michalik",
+        "Marek W. Zatoń"
+      ],
+      "score": 8,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2731403201",
+      "doi": "10.1139/apnm-2017-0198",
+      "title": "Effect of acute nitrate ingestion on V̇O2 response at different exercise intensity domains",
+      "year": 2017,
+      "cites": 16,
+      "type": "article",
+      "venue": "Applied Physiology, Nutrition, and Metabolism",
+      "authors": [
+        "Thaysa Ghiarone",
+        "Thays Ataide‐Silva",
+        "Rômulo Cássio de Moraes Bertuzzi",
+        "Glenn K. McConell",
+        "Adriano Eduardo Lima‐Silva"
+      ],
+      "score": 8,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4220999988",
+      "doi": "10.3791/63708",
+      "title": "A Real-World High-Intensity Interval Training Protocol for Cardiorespiratory Fitness Improvement",
+      "year": 2022,
+      "cites": 12,
+      "type": "article",
+      "venue": "Journal of Visualized Experiments",
+      "authors": [
+        "Fernando Gripp",
+        "Gilton de Jesus Gomes",
+        "Ricardo Augusto Leoni De Sousa",
+        "Júllia Alves de Andrade",
+        "Ilkilene Pinheiro Queiroz",
+        "Caíque Olegário Diniz e Magalhães"
+      ],
+      "score": 8,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4280530215",
+      "doi": "10.1249/mss.0000000000002924",
+      "title": "Polarized Training Is Not Optimal for Endurance Athletes: Response to Foster and Colleagues",
+      "year": 2022,
+      "cites": 11,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Mark Burnley",
+        "Shawn E. Bearden",
+        "Andrew Mark Jones"
+      ],
+      "score": 7,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4280495607",
+      "doi": "10.1249/mss.0000000000002923",
+      "title": "Polarized Training Is Optimal for Endurance Athletes: Response to Burnley, Bearden, and Jones",
+      "year": 2022,
+      "cites": 10,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Carl Foster",
+        "Arturo Casado",
+        "Jonathan Esteve-Lanao",
+        "Thomas A. Haugen",
+        "Stephen Seiler"
+      ],
+      "score": 7,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4383186721",
+      "doi": "10.1093/procel/pwad041",
+      "title": "Aging-induced YTHDF aggregates impair mitochondrial function by trapping mitochondrial RNAs and suppressing their expression in the brain",
+      "year": 2023,
+      "cites": 10,
+      "type": "article",
+      "venue": "Protein & Cell",
+      "authors": [
+        "Juan Zhang",
+        "Dingfeng Li",
+        "Keqiang He",
+        "Qiang Liu",
+        "Zhongwen Xie"
+      ],
+      "score": 7,
+      "queries": [
+        "zone 2 training mitochondrial"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3157243427",
+      "doi": "10.1155/2021/5554597",
+      "title": "Effects of High-Intensity Interval Training Protocols on Liver Enzymes and Wellness in Women",
+      "year": 2021,
+      "cites": 11,
+      "type": "article",
+      "venue": "Journal of Sports Medicine",
+      "authors": [
+        "Timothy A. Rengers",
+        "Samantha C. Orr",
+        "Charles R. C. Marks",
+        "Tamara Hew‐Butler",
+        "Myung Dong Choi",
+        "Scotty J. Butcher"
+      ],
+      "score": 7,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3171140785",
+      "doi": "10.37506/ijfmt.v15i3.15715",
+      "title": "Comparison of High-Intensity Interval Training and Moderate-Intensity Continuous Training on VO2max and Response Reaction Time in Basketball Referees",
+      "year": 2021,
+      "cites": 9,
+      "type": "article",
+      "venue": "Indian Journal of Forensic Medicine & Toxicology",
+      "authors": [
+        "Breklen Risal Arywibowo",
+        "Deandra Maharani Widiatmaja",
+        "Sakina Sakina",
+        "Abdurachman",
+        "Purwo Sri Rejeki"
+      ],
+      "score": 6,
+      "queries": [
+        "high intensity interval training VO2max",
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3173550375",
+      "doi": "10.15561/20755279.2021.0305",
+      "title": "The effect of 8 weeks moderate-intensity continuous training on central hemodynamics and VO2max in non-athlete male",
+      "year": 2021,
+      "cites": 10,
+      "type": "article",
+      "venue": "Physical Education of Students",
+      "authors": [
+        "Mahdiabadi Javad"
+      ],
+      "score": 6,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4412833245",
+      "doi": "10.3390/sports13080245",
+      "title": "Physiological Demands Across Exercise Intensity Domains in Rowing: Implications of Weight Category and Sex Differences",
+      "year": 2025,
+      "cites": 7,
+      "type": "article",
+      "venue": "Sports",
+      "authors": [
+        "Manoel J. Rios",
+        "Ricardo Cardoso",
+        "Ana Sofia Monteiro",
+        "João Paulo Vilas‐Boas",
+        "Ricardo Jorge Fernandes"
+      ],
+      "score": 6,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1666660693",
+      "doi": "10.1519/jsc.0000000000003282",
+      "title": "Comparison of the Affective Responses to Continuous Training and High-Intensity Interval Training Protocols: Application of the Dual-Mode Model",
+      "year": 2020,
+      "cites": 10,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Sheila K. Alicea",
+        "April D. Parrott",
+        "Tina M. Manos",
+        "Young Sub Kwon"
+      ],
+      "score": 6,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4400412806",
+      "doi": "10.1007/s00421-024-05545-9",
+      "title": "Polarized running training adapted to versus contrary to the menstrual cycle phases has similar effects on endurance performance and cardiovascular parameters",
+      "year": 2024,
+      "cites": 6,
+      "type": "article",
+      "venue": "European Journal of Applied Physiology",
+      "authors": [
+        "Claudia Kubica",
+        "Sascha Ketelhut",
+        "Claudio Renato Nigg"
+      ],
+      "score": 5,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4387392778",
+      "doi": "10.23736/s0022-4707.23.15277-7",
+      "title": "Effects of a training intervention tailored to the menstrual cycle on endurance performance and hemodynamics",
+      "year": 2023,
+      "cites": 7,
+      "type": "article",
+      "venue": "The Journal of Sports Medicine and Physical Fitness",
+      "authors": [
+        "Claudia Kubica",
+        "Sascha Ketelhut",
+        "Dario Querciagrossa",
+        "Manuel BURGER",
+        "Mara WIDMER",
+        "Julia BERNHARD"
+      ],
+      "score": 5,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3141213398",
+      "doi": "10.1139/apnm-2020-1053",
+      "title": "Load-matched acute and chronic exercise induce changes in mitochondrial biogenesis and metabolic markers",
+      "year": 2021,
+      "cites": 8,
+      "type": "article",
+      "venue": "Applied Physiology, Nutrition, and Metabolism",
+      "authors": [
+        "Natália de Almeida Rodrigues",
+        "Cláudio Alexandre Gobatto",
+        "Lucas Dantas Maia Forte",
+        "Filipe Antônio de Barros Sousa",
+        "Adriana Souza Torsoni",
+        "Thaís de Fante"
+      ],
+      "score": 5,
+      "queries": [
+        "zone 2 training mitochondrial"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2765509586",
+      "doi": "10.1002/oby.22009",
+      "title": "Cardiorespiratory Fitness, Adiposity, and Cancer Mortality in Men",
+      "year": 2017,
+      "cites": 11,
+      "type": "article",
+      "venue": "Obesity",
+      "authors": [
+        "Baruch Vainshelboim",
+        "Zhongming Chen",
+        "Yvonne Nicole Lee",
+        "Aryo Sorayya",
+        "Peter F Kokkinos",
+        "Kevin Thomas Nead"
+      ],
+      "score": 5,
+      "queries": [
+        "cardiorespiratory fitness mortality"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4210618784",
+      "doi": "10.3791/63328",
+      "title": "Accumulated High-intensity Interval Training Protocol: A New Approach to Study Health Markers in Wistar Rats",
+      "year": 2022,
+      "cites": 7,
+      "type": "article",
+      "venue": "Journal of Visualized Experiments",
+      "authors": [
+        "Ricardo Augusto Leoni De Sousa",
+        "Bruno Ferreira Mendes",
+        "Liliane Vanessa Costa-Pereira",
+        "Ramona Ramalho de Souza Pereira",
+        "Júllia Alves de Andrade",
+        "Caíque Olegário Diniz e Magalhães"
+      ],
+      "score": 5,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4412847766",
+      "doi": "10.59923/champions.v3i2.444",
+      "title": "The Influence of High Intensity Interval Training (HIIT) on VO2Max Endurance in Extracurricular Basketball Participant at SMA",
+      "year": 2025,
+      "cites": 4,
+      "type": "article",
+      "venue": "Champions: Education Journal of Sport, Health, and Recreation",
+      "authors": [
+        "Rifki Ahmad Ridwandhani",
+        "Dedi Iskandar"
+      ],
+      "score": 4,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4409976419",
+      "doi": "10.15561/26649837.2025.0206",
+      "title": "Efficiency of high-intensity interval training on VO2max vital capacity and body composition in male swimmers",
+      "year": 2025,
+      "cites": 5,
+      "type": "article",
+      "venue": "Pedagogy of Physical Culture and Sports",
+      "authors": [
+        "Ashira Hiruntrakul",
+        "Parichat Rirermkul",
+        "Tanapol Kaewwong",
+        "Surumpa Charoensuk Kaewwong",
+        "Austtasit Chainarong",
+        "Nur Azis Rohmansyah"
+      ],
+      "score": 4,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4409118713",
+      "doi": "10.1007/s13105-025-01079-6",
+      "title": "Polarized or threshold training: is there a superior training intensity distribution to improve V̇O2max, endurance capacity and mitochondrial function? A study in Wistar Rat models",
+      "year": 2025,
+      "cites": 4,
+      "type": "article",
+      "venue": "Journal of Physiology and Biochemistry",
+      "authors": [
+        "Pedro Silva Oliveira",
+        "Miguel Anjos",
+        "Ariane Ethur Flores",
+        "Francisco Peixoto",
+        "Ana Isabel Padrão",
+        "Hélder Fonseca"
+      ],
+      "score": 4,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4406084613",
+      "doi": "10.3390/metabo15010017",
+      "title": "The Metabolome Characteristics of Aerobic Endurance Development in Adolescent Male Rowers Using Polarized and Threshold Model: An Original Research",
+      "year": 2025,
+      "cites": 5,
+      "type": "article",
+      "venue": "Metabolites",
+      "authors": [
+        "Fanming Kong",
+        "Mingxia Zhu",
+        "Xinliang Pan",
+        "Li Zhao",
+        "Sanjun Yang",
+        "Jin-Yuan Zhuo"
+      ],
+      "score": 4,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4410236059",
+      "doi": "10.1016/j.jth.2025.102064",
+      "title": "Characterizing intensity of E-biking in the context of the exercise intensity domains framework",
+      "year": 2025,
+      "cites": 4,
+      "type": "article",
+      "venue": "Journal of Transport & Health",
+      "authors": [
+        "Alberto Bonardi",
+        "Francesco Negro",
+        "Danilo Iannetta"
+      ],
+      "score": 4,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4380925250",
+      "doi": "10.1590/1517-8692202430012021_0311i",
+      "title": "CRITICAL SPEED, THRESHOLDS FOR VO2MAX AND BOUNDARIES OF THE SEVERE EXERCISE INTENSITY DOMAIN",
+      "year": 2024,
+      "cites": 5,
+      "type": "article",
+      "venue": "Revista Brasileira de Medicina do Esporte",
+      "authors": [
+        "David Wilfred Hill",
+        "Linda Weaver Glass",
+        "Jakob Langberg Vingren"
+      ],
+      "score": 4,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2888191855",
+      "doi": "10.1519/jsc.0000000000002884",
+      "title": "Demarcating Exercise Intensity Domains in Freestyle Swimming: Is There an Alternative to Incremental Step Test and Beats Below HRmax Method?",
+      "year": 2019,
+      "cites": 7,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "Eva Piatrikova",
+        "Ana Sousa",
+        "Nicholas J. Willsmer",
+        "Javier Thomas Gonzalez",
+        "Sean Williams"
+      ],
+      "score": 4,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4221030218",
+      "doi": "10.7752/jpes.2022.01027",
+      "title": "Effect of high-intensity interval training vs. moderate-intensity continuous training in young trained cyclists",
+      "year": 2022,
+      "cites": 4,
+      "type": "article",
+      "venue": "Journal of Physical Education and Sport",
+      "authors": [
+        "Ebru Yalcin",
+        "Gülşah Şahin",
+        "Ali Çoşkun",
+        "Onur YALÇIN"
+      ],
+      "score": 3,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4308937023",
+      "doi": "10.46634/riics.136",
+      "title": "Training intensity distribution on running time in amateur endurance runners: a scoping review",
+      "year": 2022,
+      "cites": 5,
+      "type": "review",
+      "venue": "Revista de Investigación e Innovación en Ciencias de la Salud",
+      "authors": [
+        "Jerman Jesyd Cruz-González",
+        "Víctor Hugo Arboleda Serna"
+      ],
+      "score": 3,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2964370455",
+      "doi": "10.1519/jsc.0000000000003280",
+      "title": "Acute Demands and Recovery From Common Interval Training Protocols",
+      "year": 2019,
+      "cites": 5,
+      "type": "article",
+      "venue": "The Journal of Strength and Conditioning Research",
+      "authors": [
+        "David J. Elmer",
+        "Elise N. Barron",
+        "Juan L. Chavez"
+      ],
+      "score": 3,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2322588647",
+      "doi": "10.1097/jwh.0000000000000017",
+      "title": "Testing Tabata High-Intensity Interval Training Protocol in Hispanic Obese Women",
+      "year": 2014,
+      "cites": 8,
+      "type": "article",
+      "venue": "Journal of Womenʼs Health Physical Therapy",
+      "authors": [
+        "Farah A. Ramírez-Marrero",
+        "Juan Trinidad",
+        "Juliana Pollock",
+        "Ángel Casul",
+        "Flavia Bayron"
+      ],
+      "score": 3,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7166867010",
+      "doi": "10.3389/fphys.2026.1832895",
+      "title": "Acute hemodynamic responses to high intensity interval training, moderate intensity continuous training, and vigorous intensity continuous training in active men",
+      "year": 2026,
+      "cites": 2,
+      "type": "article",
+      "venue": "Frontiers in Physiology",
+      "authors": [
+        "Todd Anthony Astorino",
+        "Andrea Michel",
+        "Hailey Schepper",
+        "Averee Wolter",
+        "Dalton Ferguson",
+        "Gabriella Ho"
+      ],
+      "score": 2,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4405360001",
+      "doi": "10.2196/64437",
+      "title": "Mitochondrial Fitness Science Communication for Aging Adults: Prospective Formative Pilot Study",
+      "year": 2024,
+      "cites": 3,
+      "type": "article",
+      "venue": "JMIR Formative Research",
+      "authors": [
+        "Cathy A. Maxwell",
+        "Brandon F. Grubbs",
+        "Mary S. Dietrich",
+        "Jeffrey T. Boon",
+        "John Dunavan",
+        "Kelly J. Knickerbocker"
+      ],
+      "score": 2,
+      "queries": [
+        "zone 2 training mitochondrial"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2963288595",
+      "doi": "10.1113/jp278528",
+      "title": "Exercise – not as hot as you think",
+      "year": 2019,
+      "cites": 3,
+      "type": "article",
+      "venue": "The Journal of Physiology",
+      "authors": [
+        "Peter Aldiss"
+      ],
+      "score": 2,
+      "queries": [
+        "zone 2 training mitochondrial"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4411320372",
+      "doi": "10.1080/14763141.2025.2513474",
+      "title": "Thoracoabdominal breathing pattern across exercise intensity domains: performance level insights in cyclists",
+      "year": 2025,
+      "cites": 2,
+      "type": "article",
+      "venue": "Sports Biomechanics",
+      "authors": [
+        "Ana Luiza de Castro Lopes",
+        "Karine Jacon Sarro",
+        "Isabella Martins Rodrigues",
+        "Gustavo Ramos Dalla Bernardina",
+        "Filipe Antônio de Barros Sousa",
+        "Natália de Almeida Rodrigues"
+      ],
+      "score": 2,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4414406372",
+      "doi": "10.47197/retos.v73.113264",
+      "title": "The impact of high-intensity interval training on VO2max of futsal student-athletes",
+      "year": 2025,
+      "cites": 1,
+      "type": "article",
+      "venue": "Retos",
+      "authors": [
+        "Rasyono Rasyono",
+        "Bayu Insanistyo",
+        "Yahya Eko Nopiyanto",
+        "Arizky Ramadhan",
+        "Cahyo Wibowo"
+      ],
+      "score": 1,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7162137200",
+      "doi": "10.15294/active.v15i2.48805",
+      "title": "Effect of High-Intensity Interval Training (HIIT) on Increasing VO2max in Pemalang Futsal Athletes",
+      "year": 2026,
+      "cites": 1,
+      "type": "article",
+      "venue": "ACTIVE: Journal of Physical Education, Sport, Health and Recreation",
+      "authors": [
+        "Muhammad Ainu Ridho",
+        "Ranu Baskora Aji Putra"
+      ],
+      "score": 1,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4416345450",
+      "doi": "10.51473/rcmos.v1i2.2025.1690",
+      "title": "Treinamento intervalado de alta intensidade (HIIT) vs. Treinamento Contínuo de Intensidade Moderada (MICT) na Otimização da Capacidade Cardiorrespiratória (VO2max)",
+      "year": 2025,
+      "cites": 1,
+      "type": "article",
+      "venue": "RCMOS - Revista Científica Multidisciplinar O Saber",
+      "authors": [
+        "Virgínia Vezzosi Fournier"
+      ],
+      "score": 1,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2084726686",
+      "doi": "10.1055/s-0032-1321904",
+      "title": "Oxygen Uptake Kinetics as a Determinant of Exercise Intensity Domains",
+      "year": 2012,
+      "cites": 2,
+      "type": "article",
+      "venue": "International Journal of Sports Medicine",
+      "authors": [
+        "Dalton Müller Pessôa Filho",
+        "Francisco Alves",
+        "Joana F. Reis",
+        "Camila Coelho Greco",
+        "Benedito Sérgio Denadai"
+      ],
+      "score": 1,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4223547321",
+      "doi": "10.7717/peerj.13199",
+      "title": "Determination of exercise intensity domains during upright versus supine cycling: a methodological study",
+      "year": 2022,
+      "cites": 2,
+      "type": "article",
+      "venue": "PeerJ",
+      "authors": [
+        "Damir Zubac",
+        "Vladimir Ivančev",
+        "Vincent Martin",
+        "Antonio Dello Iacono",
+        "Cécil J. W. Meulenberg",
+        "Adam C. McDonnell"
+      ],
+      "score": 1,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4312100781",
+      "doi": "10.3390/physiologia3010001",
+      "title": "Assessing Asymmetry in Exercise Intensity Domains between Lower Limbs in Persons with Multiple Sclerosis: A Pilot Study",
+      "year": 2022,
+      "cites": 1,
+      "type": "article",
+      "venue": "Physiologia",
+      "authors": [
+        "John W. Farrell III",
+        "Shelby R. Shipman",
+        "Christopher D. Black",
+        "Carl J. Ade",
+        "Rebecca D Larson"
+      ],
+      "score": 1,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7135077735",
+      "doi": "10.1371/journal.pone.0344711",
+      "title": "Gait adaptations on a treadmill in the moderate exercise intensity domain – Comparison between older adults with and without a history of falls",
+      "year": 2026,
+      "cites": 1,
+      "type": "article",
+      "venue": "PLoS ONE",
+      "authors": [
+        "Kyra Woitzik",
+        "Arbër Gashi",
+        "Tania Zieschang",
+        "Jessica Koschate"
+      ],
+      "score": 1,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2052110335",
+      "doi": "10.4236/wjcd.2014.410059",
+      "title": "Health Promotion in Cardiac Rehabilitation Patients through the Use of a High-Intensity Interval Training Protocol",
+      "year": 2014,
+      "cites": 3,
+      "type": "article",
+      "venue": "World Journal of Cardiovascular Diseases",
+      "authors": [
+        "Michelle Rovena Tinkham"
+      ],
+      "score": 1,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4414017461",
+      "doi": "10.3390/jfmk10030340",
+      "title": "Effects of a Moderate-Intensity Interval Training Protocol on University Students’ Body Composition: A Pilot Study",
+      "year": 2025,
+      "cites": 1,
+      "type": "article",
+      "venue": "Journal of Functional Morphology and Kinesiology",
+      "authors": [
+        "Bastián Parada-Flores",
+        "Luis Marcel Valenzuela Contreras",
+        "Cristian Martínez‐Salazar",
+        "Pablo Felipe Luna-Villouta",
+        "Daniela Lara-Aravena",
+        "Constanza Pino-Bárcena"
+      ],
+      "score": 1,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7213457926",
+      "doi": "10.67322/cpjok.v18i3.1256",
+      "title": "VO₂max Responses to Shuttle-Run High-Intensity Interval Training in School Futsal Players",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "COMPETITOR: Jurnal Pendidikan Kepelatihan Olahraga",
+      "authors": [
+        "Muh. Taufik Adnan",
+        "Muhammad Husni Tamim",
+        "Mahfuz",
+        "Didik Daniyantara",
+        "Haerul Hattami",
+        "Hesna Sukmawati"
+      ],
+      "score": 0,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7165875148",
+      "doi": "10.33666/jitk.v16i2.681",
+      "title": "The Impact of High-Intensity Interval Training (HIIT) on VO₂Max Improvement in Futsal Athletes",
+      "year": 2025,
+      "cites": 0,
+      "type": "article",
+      "venue": "Jurnal Ilmu dan Teknologi Kesehatan",
+      "authors": [
+        "Boki Jaleha",
+        "Suci Amanati",
+        "Maya Triyanita"
+      ],
+      "score": 0,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7165942949",
+      "doi": "10.37742/jmpo.v7i1.201",
+      "title": "The Effect of High-Intensity Interval Training on Cardiovascular Endurance (VO₂max) in Badminton Athletes at Mahmuda Club, Padang",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Jurnal Master Penjas & Olahraga",
+      "authors": [
+        "Yuni Rahmah",
+        "Wilda Welis",
+        "Ahmad Chaeroni",
+        "Fahd Mukhtarsyaf"
+      ],
+      "score": 0,
+      "queries": [
+        "high intensity interval training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7152515345",
+      "doi": "10.5281/zenodo.19484288",
+      "title": "High-Intensity Interval Training vs. Moderate Continuous Exercise — Effects on VO₂max, Lactate Threshold, Heart Rate Variability, and Body Composition in Sedentary Adults",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "International Journal of Advanced Multidisciplinary Application",
+      "authors": [
+        "Erik Andersen",
+        "Fiona MacLeod",
+        "Lukas Becker",
+        "Caterina Esposito"
+      ],
+      "score": 0,
+      "queries": [
+        "moderate intensity continuous training VO2max"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4245395182",
+      "doi": "10.34045/sems/2021/1",
+      "title": "Effects of two endurance training protocols (High Intensity Interval Training = HIIT versus Polarized Training = POL) on endurance capacity, heart rate at rest and heart rate variability (HRV) in young sport students",
+      "year": 2021,
+      "cites": 0,
+      "type": "article",
+      "venue": "Swiss Sports & Exercise Medicine",
+      "authors": [],
+      "score": 0,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1979378116",
+      "doi": "10.1249/01.mss.0000386035.58045.f3",
+      "title": "Characteristic Of Endurance Load Of A Successful Training Program For Chinese Top Speed Skaters",
+      "year": 2010,
+      "cites": 0,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Hongjun Yu",
+        "Xiaoping Chen",
+        "Weimo Zhu"
+      ],
+      "score": 0,
+      "queries": [
+        "polarized training endurance"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4402663527",
+      "doi": "10.1249/01.mss.0001054064.55954.ad",
+      "title": "Performance Diagnostic Team Work In The Daily Life Of An U23 Canoeing Athlete",
+      "year": 2024,
+      "cites": 0,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Gabor Kurucsai",
+        "Zsofia Reger",
+        "Péter Takács",
+        "Attila Horváth",
+        "Marianna Sári"
+      ],
+      "score": 0,
+      "queries": [
+        "zone 2 training mitochondrial"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2172102000",
+      "doi": "10.1111/j.1753-4887.2010.00349.x",
+      "title": "23rd Marabou Symposium: Nutrition and the Aging Brain",
+      "year": 2010,
+      "cites": 0,
+      "type": "article",
+      "venue": "Nutrition Reviews",
+      "authors": [
+        "W. P. T. James"
+      ],
+      "score": 0,
+      "queries": [
+        "zone 2 training mitochondrial"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7202341735",
+      "doi": "10.1002/ejsc.70236",
+      "title": "Movement Dynamics of Treadmill Running Within the Different Exercise Intensity Domains in Male Runners",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "European Journal of Sport Science",
+      "authors": [
+        "Ben Hunter",
+        "Bettina Karsten",
+        "Mark Burnley",
+        "Andrew Greenhalgh",
+        "Daniel Muniz‐Pumares"
+      ],
+      "score": 0,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7140099701",
+      "doi": "10.5960/dzsm.2025.643",
+      "title": "Determination of the Boundary between Heavy to Severe Exercise Intensity Domain in Recreational Triathletes and Cyclists",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "German Journal of Sports Medicine",
+      "authors": [
+        "Paul Siemers",
+        "Marcelle Schaffarczyk",
+        "Thomas Gronwald"
+      ],
+      "score": 0,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7213544267",
+      "doi": "10.1249/01.mss.0001264776.47959.3c",
+      "title": "Validity Of Rating Of Perceived Exertion To Prescribe Endurance Training Within Different Exercise Intensity Domains",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Medicine & Science in Sports & Exercise",
+      "authors": [
+        "Daniel Bok",
+        "Fran Žganec Brajša",
+        "Jere Gulin",
+        "Sanja Šimek Šalaj",
+        "Carl Foster"
+      ],
+      "score": 0,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7165807709",
+      "doi": "10.5281/zenodo.20828236",
+      "title": "Heart rate responses across moderate, heavy, and severe exercise intensity domains during incremental ramp exercise in healthy young males",
+      "year": 2026,
+      "cites": 0,
+      "type": "article",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "authors": [
+        "Çağrı Özdenk",
+        "Fethi Ahmet Uğur"
+      ],
+      "score": 0,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W240354261",
+      "doi": "10.15002/00007229",
+      "title": "Kinetics of cerebral blood flow in the moderate and heavy exercise intensity domains estimated using the transcranial Doppler method",
+      "year": 2010,
+      "cites": 1,
+      "type": "article",
+      "venue": "法政大学スポーツ健康学研究",
+      "authors": [
+        "Mikio Hiura",
+        "Shigeki Izumi"
+      ],
+      "score": 0,
+      "queries": [
+        "exercise intensity domains"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7225316810",
+      "doi": "10.37420/j.ssp.2025.004",
+      "title": "Field based Comparison of Sprint Interval Training Protocols in Recreational Populations for Running",
+      "year": 2025,
+      "cites": 0,
+      "type": "article",
+      "venue": "Sports & Social Psychology",
+      "authors": [
+        "Zhaoqi He"
+      ],
+      "score": 0,
+      "queries": [
+        "interval training protocol"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4309831412",
+      "doi": "10.15836/ccar2022.330",
+      "title": "High-intensity interval training protocol as a structural part of cardiac rehabilitation – advantages and limitations",
+      "year": 2022,
+      "cites": 0,
+      "type": "article",
+      "venue": "Cardiologia Croatica",
+      "authors": [
+        "Ivona Brajković",
+        "Irena Kužet Mioković",
+        "Marica Komosar-Cvetković"
+      ],
+      "score": 0,
+      "queries": [
+        "interval training protocol"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+---
+import type { NavNode } from '../lib/nav';
+import { landingUrl } from '../lib/nav';
+import { url } from '../lib/url';
+import { plural } from '../lib/plural';
+
+interface Props {
+  node: NavNode;
+  size?: 'lg' | 'sm';
+}
+const { node, size = 'lg' } = Astro.props;
+const href = url(landingUrl(node.id));
+---
+
+<a class:list={['card', { 'card--sm': size === 'sm' }]} href={href} style={`--card-accent:${node.accent}`}>
+  <div class="card__top">
+    <span>Лэндинг</span>
+    {node.status === 'draft' && <span class="badge">черновик</span>}
+  </div>
+  <h3>{node.title}</h3>
+  {node.subtitle && <div class="card__sub">{node.subtitle}</div>}
+  <p>{node.hook}</p>
+  <div class="card__foot">
+    {node.children.length > 0 && (
+      <span class="badge badge--accent">
+        {node.children.length} {plural(node.children.length, 'подтема', 'подтемы', 'подтем')}
+      </span>
+    )}
+  </div>
+</a>
