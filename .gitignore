@@ -8,7 +8,9 @@ dist/
 .env.*
 !.env.example
 
-# Кэши скриптов исследований (не нужны для сайта)
+# Кэши и промежуточные файлы скриптов исследований (не нужны для сайта)
 research/_cache/
 research/_http_cache/
 research/_harvest.log
+research/_candidates/
+research/*/_*
