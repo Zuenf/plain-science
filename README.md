@@ -1,6 +1,6 @@
 # Plain Science
 
-Портал научных лэндингов **Plain Science**: сложные статьи — понятным языком, от «Простыми словами» до метаданных, с графиками, тултипами терминов, словарём и поиском.
+Портал научных статей **Plain Science**: научные исследования — понятным языком, от «Простыми словами» до метаданных, с графиками, тултипами терминов, словарём и поиском.
 
 **Стек:** Astro 5 (content collections + MDX), свой лёгкий клиентский слой (без фреймворка), поиск по JSON-индексу, собираемому на билде. Хостинг — GitHub Pages.
 
@@ -11,17 +11,17 @@ npm install
 npm run dev            # http://localhost:4321
 npm run build          # сборка в dist/
 npm run preview        # посмотреть собранное
-npm run new -- <slug>  # создать скелет лэндинга (см. ниже)
+npm run new -- <slug>  # создать скелет статьи (см. ниже)
 ```
 
-## Как добавить лэндинг
+## Как добавить статью
 
-Лэндинг — это папка с `index.mdx`:
+Статья — это папка с `index.mdx`:
 
 ```
 src/content/landings/
-  trenirovki/index.mdx          → /l/trenirovki/          (родитель)
-  trenirovki/sila/index.mdx     → /l/trenirovki/sila/     (ребёнок)
+  trenirovki/index.mdx          → /l/trenirovki/          (родительская)
+  trenirovki/sila/index.mdx     → /l/trenirovki/sila/     (дочерняя)
   trenirovki/sila/…/index.mdx   → третий уровень (максимум)
 ```
 
@@ -31,7 +31,7 @@ src/content/landings/
 npm run new -- gipetrofiya --parent trenirovki --title "Нарастить мышцы" --subtitle "гипертрофия"
 ```
 
-### Frontmatter лэндинга
+### Frontmatter статьи
 
 | Поле | Что это |
 | --- | --- |
@@ -44,7 +44,7 @@ npm run new -- gipetrofiya --parent trenirovki --title "Нарастить мы�
 | `unlisted` | `true` — страница доступна по адресу, но скрыта из меню и с главной (служебные страницы) |
 | `order` | Порядок сортировки среди соседей |
 | `readingTime` | Минут на чтение (если не задано — оценивается) |
-| `theme` | Стиль лэндинга: `accent`, `accent2`, `bg`, `surface`, `text`, `fontDisplay`, `fontBody`, `radius` |
+| `theme` | Стиль статьи: `accent`, `accent2`, `bg`, `surface`, `text`, `fontDisplay`, `fontBody`, `radius` |
 
 ### Компоненты (доступны в MDX без импорта)
 
@@ -58,15 +58,7 @@ npm run new -- gipetrofiya --parent trenirovki --title "Нарастить мы�
 <GoalSwitcher />                                      <!-- свитчер целей: Сила / Мышцы / Выносливость / Мощность / Здоровье -->
 ```
 
-Иллюстрации-схемы кладутся в `src/assets/illustrations/<тема>/` и подключаются в MDX импортом:
-
-```mdx
-import mechanism from '../../../assets/illustrations/trenirovki/mechanism.svg';
-<figure class="illustration">
-  <img src={mechanism.src} alt="…" width="640" height="570" loading="lazy" />
-  <figcaption>Подпись. Схема: Plain Science, SVG.</figcaption>
-</figure>
-```
+Также в `src/pages/l/[...slug].astro` зарегистрированы `Scheme` (HTML/CSS-схемы из `src/data/schemes.ts`), `HowToTrain` и `TrainingCalculator`.
 
 Слои `Depth`: 1 — «Простыми словами», 2 — «Что показали данные», 3 — «Как это изучали», 4 — «Метаданные». Заголовки слоёв складываются в оглавление автоматически.
 
@@ -74,8 +66,8 @@ import mechanism from '../../../assets/illustrations/trenirovki/mechanism.svg';
 
 ## Иллюстрации
 
-- **Схемы и диаграммы** — SVG кодом (пример: `design/illustrations/sample-mechanism.svg`), точные подписи на русском, без лицензий. Основной инструмент для механизмов и анатомии.
-- Картинки из открытых источников — только CC0 / CC-BY / public domain, с подписью и записью на странице «Источники изображений».
+- **Схемы механизмов** — адаптивный HTML/CSS через `Scheme.astro` + `src/data/schemes.ts`, подписи в HTML; не SVG-картинки и без текста на изображениях.
+- **Иллюстрации из открытых источников** — только CC0 / CC-BY / public domain, с подписью.
 
 ## Словарь
 
@@ -93,11 +85,11 @@ seeAlso: ["mps", "doza-otvet"]
 Подробное объяснение (Markdown). Оно откроется по кнопке «Подробнее в словаре».
 ```
 
-Страница термина сама показывает, в каких лэндингах он встречается.
+Страница термина сама показывает, в каких статьях он встречается.
 
 ## Поиск
 
-Индекс собирается на билде: `src/pages/search-index.json.ts` (лэндинги + словарь). Клиент (`src/scripts/ui.ts`) нормализует запрос, грубо стеммит русские окончания и ищет по заголовку, тегам, описанию и тексту. Открывается из меню, из шапки или по `Ctrl+K`. Бэкенд не нужен.
+Индекс собирается на билде: `src/pages/search-index.json.ts` (статьи + словарь). Клиент (`src/scripts/ui.ts`) нормализует запрос, грубо стеммит русские окончания и ищет по заголовку, тегам, описанию и тексту. Открывается из меню, из шапки или по `Ctrl+K`. Бэкенд не нужен.
 
 ## Исследование и провенанс
 
@@ -124,9 +116,9 @@ Workflow: `.github/workflows/deploy.yml`. В настройках репозит
 ```
 src/
   content.config.ts        схемы коллекций (landings, glossary)
-  content/landings/…       лэндинги
+  content/landings/…       статьи
   content/glossary/…       словарь
-  components/              Depth, Term, Chart, Source, Quote, Callout, Menu, NavTree, SiteFooter, Search, LandingCard
+  components/              Depth, Term, Chart, Source, Quote, Callout, Scheme, GoalSwitcher, HowToTrain, TrainingCalculator, Menu, NavTree, SiteFooter, Search, LandingCard
   layouts/Base.astro       шапка, меню, поиск, подвал
   pages/                   index, l/[...slug], glossary/…, about, *-index.json
   scripts/ui.ts            меню-ящик, поиск, тултипы, прогресс чтения, TOC

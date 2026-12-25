@@ -1,4 +1,4 @@
-// Генератор скелета нового лэндинга.
+// Генератор скелета новой статьи.
 //   npm run new -- <slug> [--parent <parentId>] [--title "Заголовок"] [--subtitle "термин"] [--accent "#c2410c"]
 // Примеры:
 //   npm run new -- gipetrofiya --parent trenirovki --title "Нарастить мышцы" --subtitle "гипертрофия"
@@ -39,7 +39,7 @@ try {
 const body = `---
 title: "${title}"
 ${subtitle ? `subtitle: "${subtitle}"\n` : ''}hook: "Одна фраза, зачем читать этот разбор."
-summary: "О чём лэндинг — для карточки, поиска и мета-описания."
+summary: "О чём статья — для карточки, поиска и мета-описания."
 tags: ["черновик"]
 status: draft
 order: 100

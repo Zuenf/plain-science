@@ -233,7 +233,7 @@ function initSearch() {
         (r) => `
       <li role="option" aria-selected="false">
         <a href="${withBase(r.url)}">
-          <span class="kind">${r.kind === 'term' ? 'Словарь' : 'Лэндинг'}</span>
+          <span class="kind">${r.kind === 'term' ? 'Словарь' : 'Статья'}</span>
           <div><strong>${highlight(r.title, tokens)}</strong></div>
           ${r.path ? `<div class="path">${escapeHtml(r.path)}</div>` : ''}
           <span class="snip">${highlight(snippet(r.summary || r.text, tokens), tokens)}</span>

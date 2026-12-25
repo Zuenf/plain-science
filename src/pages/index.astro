@@ -33,11 +33,11 @@ const totalTerms = glossary.length;
     <section aria-labelledby="topics">
       <div class="section-head">
         <h2 id="topics">Темы</h2>
-        <span class="badge">{total} {plural(total, 'лэндинг', 'лэндинга', 'лэндингов')}</span>
+        <span class="badge">{total} {plural(total, 'статья', 'статьи', 'статей')}</span>
       </div>
       {
         tree.length === 0 && (
-          <p style="color:var(--muted)">Лэндингов пока нет — первый появится после сбора досье.</p>
+          <p style="color:var(--muted)">Статей пока нет — первая появится после сбора досье.</p>
         )
       }
       <div class="topics">

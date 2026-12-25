@@ -14,7 +14,7 @@ const href = url(landingUrl(node.id));
 
 <a class:list={['card', { 'card--sm': size === 'sm' }]} href={href} style={`--card-accent:${node.accent}`}>
   <div class="card__top">
-    <span>Лэндинг</span>
+    <span>Статья</span>
     {node.status === 'draft' && <span class="badge">черновик</span>}
   </div>
   <h3>{node.title}</h3>

@@ -1,4 +1,4 @@
-# Источники родительского лэндинга «Эффективные тренировки»
+# Источники родительской статьи «Эффективные тренировки»
 # Формат: DOI | зачем в разборе
 10.1249/mss.0b013e318213fefb | Garber 2011 — ACSM position stand: quantity & quality of exercise
 10.1249/mss.0b013e3181915670 | ACSM 2009 — progression models in resistance training (position stand)

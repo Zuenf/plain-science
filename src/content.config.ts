@@ -2,8 +2,8 @@ import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
 /**
- * Лэндинг = папка src/content/landings/<slug>/index.mdx
- * Дочерний лэндинг = src/content/landings/<parent>/<slug>/index.mdx
+ * Статья = папка src/content/landings/<slug>/index.mdx
+ * Дочерняя статья = src/content/landings/<parent>/<slug>/index.mdx
  * Иерархия выводится из пути, отдельного поля parent нет — адрес и есть истина.
  */
 const landings = defineCollection({

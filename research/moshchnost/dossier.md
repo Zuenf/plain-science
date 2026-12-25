@@ -1,6 +1,6 @@
 # Мощность — досье
 
-26 источников, все с абстрактами: 22 — OpenAlex, 4 — Europe PMC (Cormie 2011, Tillin 2013, Sáez de Villarreal 2009 JSAMS, Stojanović 2016). Все 26 DOI новые, пересечений с уже готовыми лэндингами нет.
+26 источников, все с абстрактами: 22 — OpenAlex, 4 — Europe PMC (Cormie 2011, Tillin 2013, Sáez de Villarreal 2009 JSAMS, Stojanović 2016). Все 26 DOI новые, пересечений с уже готовыми статьями нет.
 
 ## Рамка
 

@@ -1,4 +1,4 @@
-// Генератор иллюстраций для лэндингов.
+// Генератор иллюстраций для статей.
 //
 //   node scripts/gen-image.mjs --prompt "barbell back squat, athlete silhouette" --style c --aspect 4:3 --out design/illustrations/squat
 //   node scripts/gen-image.mjs --check          # какие провайдеры готовы и достижимы из твоей сети
@@ -70,7 +70,6 @@ if (argv.includes('--check')) {
     console.log(`${id.padEnd(13)} ${ready ? 'ключи: ок      ' : 'нет: ' + missing.join(', ')}`);
     console.log(`${''.padEnd(13)} сеть: ${net.padEnd(14)} ${c.title}. ${c.note}`);
   }
-  console.log('\nЕсли из РФ не открывается Gemini и т.п. — это ожидаемо; kandinsky / yandexart / gigachat / local работают без VPN.');
   process.exit(0);
 }
 

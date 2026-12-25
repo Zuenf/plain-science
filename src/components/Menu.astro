@@ -31,7 +31,7 @@ const total = (nodes: NavNode[]): number => nodes.reduce((n, x) => n + 1 + total
     </button>
 
     <div class="drawer__group">
-      <div class="drawer__label">Лэндинги · {total(tree)}</div>
+      <div class="drawer__label">Статьи · {total(tree)}</div>
       <NavTree nodes={tree} path={path} />
     </div>
 
