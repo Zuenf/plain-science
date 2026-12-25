@@ -7,7 +7,10 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "new": "node scripts/new-landing.mjs"
+    "new": "node scripts/new-landing.mjs",
+    "check": "node scripts/check.mjs",
+    "source": "node scripts/source.mjs",
+    "meta": "node scripts/meta-from-sources.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^4.3.0",

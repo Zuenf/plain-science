@@ -1,0 +1,42 @@
+---
+/**
+ * Общий хвост раздела «Метаданные»: как читать таблицу + ссылки на провенанс и соседние разборы.
+ * Заменяет копипасту в 8 статьях; заголовки соседей берутся из коллекции.
+ */
+import { getCollection } from 'astro:content';
+import { url } from '../lib/url';
+
+interface Props {
+  slug: string;
+  variant?: 'child' | 'parent';
+  lead?: string;
+  related?: string[];
+  relatedLabel?: string;
+}
+
+const { slug, variant = 'child', lead, related = [], relatedLabel = '' } = Astro.props;
+const entries = await getCollection('landings');
+const titleOf = (id: string) => entries.find((e) => e.id === `trenirovki/${id}` || e.id === id)?.data.title ?? id;
+const parentTitle = titleOf('trenirovki');
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+const childLead =
+  lead ??
+  'Как читать эту таблицу: размер эффекта и интервал показывают величину и точность результата; дизайн и выборка — насколько ему можно верить; цитирования и квартиль — контекст, а не аргумент.';
+
+const relatedHtml = related
+  .map((id) => `<a href="${url(`/l/trenirovki/${id}/`)}">«${esc(titleOf(id))}»</a>`)
+  .join(', ')
+  .replace(/, ([^,]*)$/, ' и $1');
+
+const content =
+  variant === 'parent'
+    ? 'Как читать эту таблицу: размер эффекта и ДИ показывают, насколько велик и точен результат; выборка и дизайн — насколько ему можно верить; цитирования и квартиль — контекст, а не аргумент. Все цифры и цитаты на странице сверены с абстрактами и метаданными перечисленных работ; там, где данных в абстракте не было, мы ничего не додумывали.'
+    : `${childLead} Полные метаданные, включая авторов с h-index, абстракты, статус открытого доступа и квартили, лежат в <code>research/${slug}/sources.json</code>, а конспект выводов — в <code>research/${slug}/dossier.md</code>. Общая рамка — в <a href="${url('/l/trenirovki/')}">родительской статье «${esc(parentTitle)}»</a>${
+        related.length
+          ? `, а ${related.length === 1 ? `разбор ${relatedLabel} — на странице` : `разборы ${relatedLabel} — на страницах`} ${relatedHtml}`
+          : ''
+      }.`;
+---
+
+<p class="table-note" set:html={content} />

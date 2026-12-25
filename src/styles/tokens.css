@@ -1,0 +1,82 @@
+/* ============================================================
+   Plain Science — общая библиотека стилей.
+   Статьи переопределяют только токены через frontmatter.theme,
+   структура и компоненты остаются общими.
+   ============================================================ */
+
+:root {
+  color-scheme: light;
+  --bg: #fbfaf7;
+  --surface: #ffffff;
+  --surface-2: #f3f1ec;
+  --text: #14161a;
+  --muted: #5c6470;
+  --line: #e3dfd6;
+  --accent: #1f6feb;
+  --accent2: #0d9488;
+  --accent-soft: color-mix(in srgb, var(--accent) 12%, transparent);
+  --accent-ink: #ffffff;
+  --ok: #1a7f52;
+  --warn: #b26a00;
+  --danger: #b42318;
+
+  --font-display: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  --font-body: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  --step--1: clamp(0.82rem, 0.8rem + 0.1vw, 0.88rem);
+  --step-0: clamp(1rem, 0.97rem + 0.15vw, 1.08rem);
+  --step-1: clamp(1.2rem, 1.12rem + 0.4vw, 1.4rem);
+  --step-2: clamp(1.45rem, 1.3rem + 0.75vw, 1.85rem);
+  --step-3: clamp(1.8rem, 1.5rem + 1.5vw, 2.6rem);
+  --step-4: clamp(2.2rem, 1.6rem + 3vw, 4rem);
+
+  --radius: 14px;
+  --radius-sm: 9px;
+  --shadow: 0 1px 2px rgb(20 22 26 / 6%), 0 8px 28px rgb(20 22 26 / 7%);
+  --shadow-lg: 0 2px 6px rgb(20 22 26 / 8%), 0 24px 60px rgb(20 22 26 / 14%);
+  --shell: 74rem;
+  --prose: 68ch;
+  --header-h: 4rem;
+}
+
+/* Тёмная тема: явный выбор переключателя (data-theme) или системная настройка без выбора. */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0e1116;
+  --surface: #151a21;
+  --surface-2: #1b222b;
+  --text: #e8eaed;
+  --muted: #9aa4b2;
+  --line: #262e39;
+  --accent: #6ea8ff;
+  --accent2: #2dd4bf;
+  --accent-soft: color-mix(in srgb, var(--accent) 16%, transparent);
+  --accent-ink: #0b0f14;
+  --ok: #4ade80;
+  --warn: #fbbf24;
+  --danger: #f87171;
+  --shadow: 0 1px 2px rgb(0 0 0 / 40%), 0 8px 28px rgb(0 0 0 / 35%);
+  --shadow-lg: 0 2px 6px rgb(0 0 0 / 45%), 0 24px 60px rgb(0 0 0 / 55%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --bg: #0e1116;
+    --surface: #151a21;
+    --surface-2: #1b222b;
+    --text: #e8eaed;
+    --muted: #9aa4b2;
+    --line: #262e39;
+    --accent: #6ea8ff;
+    --accent2: #2dd4bf;
+    --accent-soft: color-mix(in srgb, var(--accent) 16%, transparent);
+    --accent-ink: #0b0f14;
+    --ok: #4ade80;
+    --warn: #fbbf24;
+    --danger: #f87171;
+    --shadow: 0 1px 2px rgb(0 0 0 / 40%), 0 8px 28px rgb(0 0 0 / 35%);
+    --shadow-lg: 0 2px 6px rgb(0 0 0 / 45%), 0 24px 60px rgb(0 0 0 / 55%);
+  }
+}

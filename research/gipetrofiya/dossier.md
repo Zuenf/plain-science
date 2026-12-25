@@ -68,4 +68,4 @@
 - `research/gipetrofiya/doi-list.txt`, `quartiles.json`, `sources.json`, `_europepmc.txt`, `dossier.md`.
 - `src/assets/illustrations/trenirovki/gipetrofiya-mechanism.svg` — схема «Почему мышца становится больше».
 - `scripts/fetch-europepmc.mjs` — добор абстрактов из Europe PMC и вливание в `sources.json`.
-- `scripts/meta-table.mjs`, `scripts/dump-sources.mjs` — вспомогательные выгрузки для проверки.
+- `npm run source -- <slug>` и `npm run meta -- <slug>` — компактный просмотр источников и синхронизация таблицы метаданных.

@@ -9,10 +9,15 @@
 ```bash
 npm install
 npm run dev            # http://localhost:4321
+npm run check          # сборка + проверка ссылок/терминов/DOI (короткий вывод)
 npm run build          # сборка в dist/
 npm run preview        # посмотреть собранное
 npm run new -- <slug>  # создать скелет статьи (см. ниже)
+npm run source -- <slug> [query] [--top N] [--abstract]  # посмотреть источники
+npm run meta -- <slug> # обновить подписи таблицы метаданных
 ```
+
+Правила для агентов и карта документации — в `AGENTS.md`, детали по контенту/исследованиям/дизайну — в `docs/` (`content.md`, `research.md`, `design.md`), история — `docs/history.md`.
 
 ## Как добавить статью
 
@@ -58,7 +63,7 @@ npm run new -- gipetrofiya --parent trenirovki --title "Нарастить мы�
 <GoalSwitcher />                                      <!-- свитчер целей: Сила / Мышцы / Выносливость / Мощность / Здоровье -->
 ```
 
-Также в `src/pages/l/[...slug].astro` зарегистрированы `Scheme` (HTML/CSS-схемы из `src/data/schemes.ts`), `HowToTrain` и `TrainingCalculator`.
+Также в `src/pages/l/[...slug].astro` зарегистрированы `Scheme` (HTML/CSS-схемы из `src/data/schemes/`), `HowToTrain`, `TrainingCalculator`, `TableNote` (общий хвост «Как читать эту таблицу») и `MetaTable` (таблица метаданных из `research/<slug>/meta.json` + `sources.json`).
 
 Слои `Depth`: 1 — «Простыми словами», 2 — «Что показали данные», 3 — «Как это изучали», 4 — «Метаданные». Заголовки слоёв складываются в оглавление автоматически.
 
@@ -66,7 +71,7 @@ npm run new -- gipetrofiya --parent trenirovki --title "Нарастить мы�
 
 ## Иллюстрации
 
-- **Схемы механизмов** — адаптивный HTML/CSS через `Scheme.astro` + `src/data/schemes.ts`, подписи в HTML; не SVG-картинки и без текста на изображениях.
+- **Схемы механизмов** — адаптивный HTML/CSS через `Scheme.astro` + `src/data/schemes/`, подписи в HTML; не SVG-картинки и без текста на изображениях.
 - **Иллюстрации из открытых источников** — только CC0 / CC-BY / public domain, с подписью.
 
 ## Словарь
@@ -95,7 +100,10 @@ seeAlso: ["mps", "doza-otvet"]
 
 Материалы по теме складываются в `research/<slug>/`:
 - `sources.json` — отобранные статьи с метаданными (OpenAlex: цитирования, авторы, h-index, журнал и квартиль, ретракции);
+- `meta.json` — русские подписи строк для `<MetaTable slug="…" />` (`doi`, `author`, `work`);
 - `dossier.md` — заметки, что показали статьи и какие мифы они опровергают.
+
+Просмотр источников без чтения гигантского JSON: `npm run source -- <slug> [query] [--top N] [--abstract]`.
 
 Харвест кандидатов: `node scripts/research-harvest.mjs` (пишет в `research/_candidates/`, кэш — `research/_cache/`, лог — `research/_harvest.log`). Если дневной бюджет OpenAlex на IP исчерпан, скрипт сразу останавливается с подсказкой: получить бесплатный ключ на `openalex.org/settings/api` и вписать `OPENALEX_API_KEY` в `.env`.
 
@@ -118,13 +126,16 @@ src/
   content.config.ts        схемы коллекций (landings, glossary)
   content/landings/…       статьи
   content/glossary/…       словарь
-  components/              Depth, Term, Chart, Source, Quote, Callout, Scheme, GoalSwitcher, HowToTrain, TrainingCalculator, Menu, NavTree, SiteFooter, Search, LandingCard
+  components/              Depth, Term, Chart, Source, Quote, Callout, Scheme, GoalSwitcher, HowToTrain, TrainingCalculator, TableNote, MetaTable, Menu, NavTree, SiteFooter, Search, LandingCard
+  data/schemes/            схемы по темам (trenirovki, vynoslivost) + types/index
   layouts/Base.astro       шапка, меню, поиск, подвал
   pages/                   index, l/[...slug], glossary/…, about, *-index.json
   scripts/ui.ts            меню-ящик, поиск, тултипы, прогресс чтения, TOC
-  styles/global.css        токены и компоненты
+  scripts/calculator.ts    логика калькулятора тренировки
+  styles/                  global.css + tokens/base/home/article/schemes/components/calculator.css
   lib/                     nav (дерево, крошки), url (base-путь), slug, plural
-scripts/                   research-harvest.mjs, new-landing.mjs
+scripts/                   research-harvest.mjs, research-enrich.mjs, fetch-europepmc.mjs, new-landing.mjs, source.mjs, check.mjs, meta-from-sources.mjs, gen-image.mjs
 design/                    референсы (references.html)
-research/                  досье и кандидаты
+research/                  sources.json, meta.json, dossier.md, doi-list.txt, quartiles.json
+docs/                      content.md, research.md, design.md, history.md
 ```

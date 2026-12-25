@@ -15,6 +15,8 @@ import LandingCard from '../../components/LandingCard.astro';
 import GoalSwitcher from '../../components/GoalSwitcher.astro';
 import HowToTrain from '../../components/HowToTrain.astro';
 import TrainingCalculator from '../../components/TrainingCalculator.astro';
+import TableNote from '../../components/TableNote.astro';
+import MetaTable from '../../components/MetaTable.astro';
 
 export async function getStaticPaths() {
   const landings = await getCollection('landings');
@@ -28,7 +30,7 @@ const tree = buildTree(landings);
 
 const { Content, headings } = await render(entry);
 
-const components = { Depth, Scheme, Term, Chart, Source, Quote, Callout, GoalSwitcher, HowToTrain, TrainingCalculator };
+const components = { Depth, Scheme, Term, Chart, Source, Quote, Callout, GoalSwitcher, HowToTrain, TrainingCalculator, TableNote, MetaTable };
 
 const data = entry.data;
 const crumbs = breadcrumbs(entry.id, landings);

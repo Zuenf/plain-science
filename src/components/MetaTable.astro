@@ -1,0 +1,78 @@
+---
+/**
+ * Таблица метаданных источников из research/<slug>/meta.json (подписи «Автор, год» и «Работа»)
+ * + research/<slug>/sources.json (журнал, квартиль, цитирования). Руками в MDX не дублируется.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+
+interface Props {
+  slug: string;
+}
+
+interface MetaRow {
+  doi: string;
+  author: string;
+  work: string;
+}
+
+const { slug } = Astro.props;
+const root = process.cwd();
+const metaFile = path.join(root, 'research', slug, 'meta.json');
+const sourcesFile = path.join(root, 'research', slug, 'sources.json');
+if (!fs.existsSync(metaFile) || !fs.existsSync(sourcesFile)) {
+  throw new Error(`MetaTable: нет research/${slug}/meta.json или sources.json — запусти npm run meta -- ${slug}`);
+}
+const normDoi = (d: string) => String(d ?? '').trim().toLowerCase().replace(/^https?:\/\/(dx\.)?doi\.org\//, '');
+const meta = JSON.parse(fs.readFileSync(metaFile, 'utf8')) as MetaRow[];
+const sources = (JSON.parse(fs.readFileSync(sourcesFile, 'utf8')).sources ?? []) as Array<{
+  doi?: string;
+  title?: string;
+  year?: number;
+  cites?: number;
+  venue?: { name?: string; quartile?: string };
+}>;
+const byDoi = new Map(sources.map((s) => [normDoi(s.doi ?? ''), s]));
+const rows = meta
+  .map((m) => {
+    const s = byDoi.get(normDoi(m.doi));
+    if (!s) return null;
+    const journal = s.venue?.name ?? '—';
+    const q = s.venue?.quartile;
+    return {
+      author: m.author,
+      work: m.work,
+      journal: q ? `${journal} · ${q}` : journal,
+      cites: s.cites ?? '—',
+      doi: m.doi,
+    };
+  })
+  .filter((r): r is NonNullable<typeof r> => r !== null);
+---
+
+<table>
+  <thead>
+    <tr>
+      <th>Автор, год</th>
+      <th>Работа</th>
+      <th>Журнал · Q</th>
+      <th style="text-align:right">Цит.</th>
+      <th>DOI</th>
+    </tr>
+  </thead>
+  <tbody>
+    {
+      rows.map((r) => (
+        <tr>
+          <td>{r.author}</td>
+          <td>{r.work}</td>
+          <td>{r.journal}</td>
+          <td style="text-align:right">{r.cites}</td>
+          <td>
+            <a href={`https://doi.org/${r.doi}`}>DOI</a>
+          </td>
+        </tr>
+      ))
+    }
+  </tbody>
+</table>

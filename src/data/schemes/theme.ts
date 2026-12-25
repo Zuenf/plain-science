@@ -1,42 +1,7 @@
-// Данные схем-иллюстраций («Простыми словами») для статей.
-// Раньше каждая схема была отдельным SVG; теперь это HTML/CSS-вёрстка (components/Scheme.astro),
-// которая адаптируется к ширине экрана и к светлой/тёмной теме.
+// Схемы темы «Эффективные тренировки»: родитель и корневые разборы.
+import type { SchemeData } from './types';
 
-export type Tone = 'accent' | 'accent2' | 'neutral';
-
-export interface SchemeItem {
-  num?: number | string;
-  title?: string;
-  chip?: string;
-  lines?: string[];
-  source?: string;
-  tone?: Tone;
-}
-
-export type SchemeBlock =
-  | { kind: 'steps'; kicker?: string; tone?: Tone; items: SchemeItem[] }
-  | { kind: 'cards'; kicker?: string; tone?: Tone; cols?: 2 | 3 | 4; items: SchemeItem[] }
-  | { kind: 'chain'; kicker?: string; tone?: Tone; items: SchemeItem[] }
-  | { kind: 'chips'; label?: string; tone?: Tone; items: SchemeItem[] }
-  | { kind: 'note'; num?: number | string; title?: string; text: string; tone?: Tone }
-  | { kind: 'formula'; text: string };
-
-export interface SchemeFact {
-  kicker: string;
-  lines: string[];
-  source?: string;
-  tone?: Tone;
-}
-
-export interface SchemeData {
-  title: string;
-  subtitle?: string;
-  blocks: SchemeBlock[];
-  facts?: SchemeFact[];
-  footnote?: { label: string; text: string };
-}
-
-const schemes = {
+export const themeSchemes = {
   trenirovki: {
     title: 'Как нагрузка превращается в результат',
     blocks: [
@@ -172,67 +137,6 @@ const schemes = {
     },
   },
 
-  aerobnaya: {
-    title: 'Кислородная цепочка: где растёт VO2max',
-    subtitle: 'Доставка кислорода к мышцам и его использование — два конца одной цепочки',
-    blocks: [
-      {
-        kind: 'chain',
-        kicker: 'Цепочка доставки',
-        items: [
-          { title: 'Лёгкие', lines: ['Кислород из воздуха в кровь'] },
-          { title: 'Сердце', lines: ['Ударный объём и частота — насос'] },
-          { title: 'Кровь', lines: ['Гемоглобин и капилляры у мышц'] },
-          { title: 'Мышцы', lines: ['Митохондрии волокна I типа'] },
-        ],
-      },
-      {
-        kind: 'formula',
-        text: 'VO2max = доставка O2 сердцем и кровью × извлечение O2 мышцами',
-      },
-      {
-        kind: 'cards',
-        kicker: 'Три зоны интенсивности',
-        cols: 3,
-        items: [
-          {
-            title: 'Умеренная',
-            lines: ['ниже первого порога', 'база, капилляры, экономичность'],
-            tone: 'accent',
-          },
-          {
-            title: 'Пороговая',
-            lines: ['между порогами', 'рабочая зона для 25 мин – 3 ч'],
-            tone: 'accent2',
-          },
-          {
-            title: 'Высокая',
-            lines: ['выше критической мощности: VO2max, сердце, митохондрии'],
-            tone: 'accent',
-          },
-        ],
-      },
-    ],
-    facts: [
-      {
-        kicker: '6 недель, 84 человека',
-        lines: ['**HIIT +6,2** мл/кг/мин к VO2max', 'умеренная работа — **+1,8** (не значимо)'],
-        source: 'Inglis et al., 2024 · 3 занятия в неделю',
-        tone: 'accent',
-      },
-      {
-        kicker: '122 007 человек, 8,4 года',
-        lines: ['Элитный фитнес vs низкий:', '**HR 0,20** — риск смерти ниже в 5 раз'],
-        source: 'Mandsager et al., 2018 · наблюдательно',
-        tone: 'accent2',
-      },
-    ],
-    footnote: {
-      label: 'Важно:',
-      text: 'лёгкая база занимает большую часть объёма, но без высокой интенсивности потолок не растёт.',
-    },
-  },
-
   moshchnost: {
     title: 'Мощность: сила × скорость',
     subtitle: 'Откуда берётся мощность, чем её тренировать и что показывают данные',
@@ -308,87 +212,6 @@ const schemes = {
     footnote: {
       label: 'Главное:',
       text: 'сила — фундамент, скорость — вектор, а нагрузка — регулятор.',
-    },
-  },
-
-  silovaya: {
-    title: 'Почему мышца устаёт и что её тренирует',
-    subtitle: 'Два способа измерить выносливость, механизмы утомления и три режима нагрузки',
-    blocks: [
-      {
-        kind: 'cards',
-        kicker: 'Два способа измерить выносливость',
-        cols: 2,
-        items: [
-          {
-            title: 'Абсолютная',
-            lines: ['больше повторов с тем же весом', 'растёт почти после любой силовой тренировки'],
-            tone: 'accent2',
-          },
-          {
-            title: 'Относительная',
-            lines: ['вес пересчитывают от 1ПМ:', 'растёт от лёгких нагрузок и больших чисел повторов'],
-            tone: 'accent',
-          },
-        ],
-      },
-      {
-        kind: 'cards',
-        kicker: 'Почему мышца устаёт — это не только «закисление»',
-        cols: 4,
-        items: [
-          { title: 'ЦНС', lines: ['снижение нейронного драйва'], tone: 'accent' },
-          { title: 'Ионы и запас', lines: ['K⁺, H⁺, Ca²⁺', 'фосфокреатин и его распад'], tone: 'accent2' },
-          { title: 'Метаболиты', lines: ['лактат — маркер и топливо, а не главный виновник'], tone: 'accent' },
-          { title: 'Аэробная база', lines: ['капилляры, митохондрии, буферы'], tone: 'accent2' },
-        ],
-      },
-      {
-        kind: 'cards',
-        kicker: 'Что растёт от режима · Schoenfeld 2015',
-        cols: 3,
-        items: [
-          {
-            title: 'Тяжёлые 8–12',
-            chip: 'Сила +19,6%',
-            lines: ['присед, 1ПМ'],
-            source: 'Schoenfeld 2015',
-            tone: 'accent',
-          },
-          {
-            title: 'Лёгкие 25–35',
-            chip: 'Жим 50%: +16,6%',
-            lines: ['выносливость до отказа'],
-            source: 'Schoenfeld 2015',
-            tone: 'accent2',
-          },
-          {
-            title: 'Гипертрофия',
-            chip: '9,3 vs 9,5%',
-            lines: ['квадрицепс: без разницы'],
-            source: 'Schoenfeld 2015',
-            tone: 'accent2',
-          },
-        ],
-      },
-    ],
-    facts: [
-      {
-        kicker: '1–3–5 подходов за 6 месяцев',
-        lines: ['**5 > 3 > 1**: больше силы и выносливости'],
-        source: 'Radaelli et al., 2015 · 48 мужчин-новичков',
-        tone: 'accent',
-      },
-      {
-        kicker: 'Равный объём: отказ vs не-отказ',
-        lines: ['сила и выносливость — без разницы'],
-        source: 'Willardson et al., 2008 · 6 недель',
-        tone: 'accent2',
-      },
-    ],
-    footnote: {
-      label: 'Главное:',
-      text: 'объём важнее отказа, а лёгкий вес — инструмент выносливости, а не «второй сорт».',
     },
   },
 
@@ -473,7 +296,3 @@ const schemes = {
     },
   },
 } satisfies Record<string, SchemeData>;
-
-export type SchemeName = keyof typeof schemes;
-
-export { schemes };

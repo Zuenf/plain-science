@@ -60,4 +60,4 @@
 - `research/sila/doi-list.txt`, `quartiles.json`, `sources.json`, `_europepmc.txt`, `dossier.md`.
 - `src/assets/illustrations/trenirovki/sila-mechanism.svg` — схема «Как растёт сила: три шага».
 - `scripts/fetch-europepmc.mjs` — добор абстрактов из Europe PMC.
-- `scripts/meta-table.mjs`, `scripts/dump-sources.mjs` — вспомогательные выгрузки для проверки.
+- `npm run source -- <slug>` и `npm run meta -- <slug>` — компактный просмотр источников и синхронизация таблицы метаданных.
