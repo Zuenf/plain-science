@@ -126,7 +126,7 @@ src/
   content.config.ts        схемы коллекций (landings, glossary)
   content/landings/…       лэндинги
   content/glossary/…       словарь
-  components/              Depth, Term, Chart, Source, Quote, Callout, Menu, NavTree, Search, LandingCard
+  components/              Depth, Term, Chart, Source, Quote, Callout, Menu, NavTree, SiteFooter, Search, LandingCard
   layouts/Base.astro       шапка, меню, поиск, подвал
   pages/                   index, l/[...slug], glossary/…, about, *-index.json
   scripts/ui.ts            меню-ящик, поиск, тултипы, прогресс чтения, TOC

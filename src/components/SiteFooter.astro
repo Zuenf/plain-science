@@ -1,0 +1,98 @@
+---
+import type { NavNode } from '../lib/nav';
+import { landingUrl } from '../lib/nav';
+import { url } from '../lib/url';
+
+interface Props {
+  tree: NavNode[];
+  terms: number;
+}
+
+const { tree, terms } = Astro.props;
+
+const countNodes = (nodes: NavNode[]): number => nodes.reduce((n, node) => n + 1 + countNodes(node.children), 0);
+const totalTopics = countNodes(tree);
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <a class="wordmark" href={url('/')}>plain<span>science</span></a>
+        <p class="site-footer__tagline">Научные статьи понятным языком: от «на пальцах» до метаданных.</p>
+        <p class="site-footer__note">Каждое утверждение — со ссылкой на источник.</p>
+        <button class="site-footer__search" type="button" data-search-open>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" />
+          </svg>
+          <span>Поиск по порталу</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+      </div>
+
+      <nav class="site-footer__col" aria-labelledby="footer-topics">
+        <h2 class="site-footer__title" id="footer-topics">Темы</h2>
+        {
+          tree.length > 0 ? (
+            <ul class="site-footer__list">
+              {tree.map((root) => (
+                <li>
+                  <a class="site-footer__topic" href={url(landingUrl(root.id))} style={`--dot:${root.accent}`}>
+                    <span class="site-footer__dot" aria-hidden="true" />
+                    {root.title}
+                  </a>
+                  {root.children.length > 0 && (
+                    <ul class="site-footer__sub">
+                      {root.children.map((child) => (
+                        <li>
+                          <a href={url(landingUrl(child.id))}>{child.title}</a>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="site-footer__empty">Разборы скоро появятся.</p>
+          )
+        }
+      </nav>
+
+      <nav class="site-footer__col" aria-labelledby="footer-portal">
+        <h2 class="site-footer__title" id="footer-portal">Портал</h2>
+        <ul class="site-footer__list site-footer__list--meta">
+          <li>
+            <a href={url('/')}>
+              <span>Все темы</span>
+              <small>{totalTopics}</small>
+            </a>
+          </li>
+          <li>
+            <a href={url('/glossary/')}>
+              <span>Словарь терминов</span>
+              <small>{terms}</small>
+            </a>
+          </li>
+          <li>
+            <a href={url('/about/')}><span>О проекте</span></a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="site-footer__bottom">
+      <div class="site-footer__legal">
+        <p class="site-footer__copy">© {year} Plain Science</p>
+        <p>Материалы носят образовательный характер и не заменяют консультацию специалиста.</p>
+      </div>
+      <a class="site-footer__up" href="#top">
+        Наверх
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 19V5M5 12l7-7 7 7" />
+        </svg>
+      </a>
+    </div>
+  </div>
+</footer>

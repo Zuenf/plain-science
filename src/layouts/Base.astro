@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Menu from '../components/Menu.astro';
 import Search from '../components/Search.astro';
+import SiteFooter from '../components/SiteFooter.astro';
 import { getCollection } from 'astro:content';
 import { buildTree } from '../lib/nav';
 import { url } from '../lib/url';
@@ -45,6 +46,7 @@ const themeStyle = theme
   : undefined;
 
 const landings = await getCollection('landings');
+const glossary = await getCollection('glossary');
 const tree = buildTree(landings);
 
 const base = import.meta.env.BASE_URL;
@@ -85,7 +87,7 @@ const path = Astro.url.pathname.startsWith(base)
       })();
     </script>
   </head>
-  <body class:list={[{ themed: Boolean(theme) }]} style={themeStyle}>
+  <body id="top" class:list={[{ themed: Boolean(theme) }]} style={themeStyle}>
     <a class="skip" href="#main">К содержанию</a>
     <div class="progress" data-progress aria-hidden="true"></div>
 
@@ -134,17 +136,7 @@ const path = Astro.url.pathname.startsWith(base)
 
     <slot />
 
-    <footer class="site-footer">
-      <div class="site-footer__inner">
-        <div>
-          <strong>Plain Science</strong> — научные статьи понятным языком.<br />
-          Каждое утверждение — со ссылкой на источник.
-        </div>
-        <div>
-          <a href={url('/glossary/')}>Словарь</a> · <a href={url('/about/')}>О проекте</a>
-        </div>
-      </div>
-    </footer>
+    <SiteFooter tree={tree} terms={glossary.length} />
 
     <div id="portal-menu">
       <Menu tree={tree} path={path} />
