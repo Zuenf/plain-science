@@ -39,5 +39,5 @@ npm run new -- <slug> [--parent <parentId>] [--title "..."] [--subtitle "..."] [
 
 - Перед коммитом проверить `git diff`/`git status`: только относящиеся к задаче файлы. Один коммит = одна логическая задача.
 - Сообщение — по-английски, conventional commits: `<type>: <imperative summary>` (`feat`, `fix`, `docs`, `content`, `refactor`, `chore`); например `feat(search): debounce input handler`. Запрещены машинные/UUID-сообщения вроде «update files» — должно быть понятно, что и зачем изменено.
-- Не пушить без явной просьбы; в `main` напрямую не пушить — работать в своей ветке и предлагать PR/слияние. Push в `main` запускает GitHub Actions (`.github/workflows/deploy.yml`) → GitHub Pages (`BASE_PATH` из имени репо; локально `BASE_PATH=/repo SITE_URL=https://user.github.io npm run build`).
+- После каждого коммита сразу пушить свою ветку (`git push -u origin <branch>`); в `main` напрямую не пушить — работать в своей ветке и предлагать PR/слияние. Push в `main` запускает GitHub Actions (`.github/workflows/deploy.yml`) → GitHub Pages (`BASE_PATH` из имени репо; локально `BASE_PATH=/repo SITE_URL=https://user.github.io npm run build`).
 - Документация состояния и решений — `PROJECT.md`; ключи API — только в `.env` (не коммитится).
