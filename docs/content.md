@@ -4,8 +4,6 @@
 
 `src/content/landings/<slug>/index.mdx` — корневая статья; дочерняя — `<parent>/<slug>/index.mdx`; максимум 3 уровня. Иерархия выводится из пути (поля `parent` нет): меню, крошки, главная и поиск сами подхватывают новую папку, роутинг править не нужно.
 
-Автономный лендинг «Гороскопы под микроскопом» (`/l/goroskopy/`) — исключение: он не в коллекции `landings`, а отдельной страницей `src/pages/l/goroskopy/index.astro`; стили — `src/styles/astrology-landing.css` (`.astro-landing`, палитра лендинга) и `src/styles/astrology.css` (оболочка портала в той же палитре + якорная навигация `.horoscope-nav`), данные и скрипты — `public/horoscope/`. Шапка, подвал, поиск, меню и тема — общие портальные (`Base.astro`, `body.page-horoscope`).
-
 Скелет: `npm run new -- <slug> [--parent <parentId>] [--title "..."] [--subtitle "..."] [--accent "#hex"]`.
 
 Правила:
@@ -13,6 +11,8 @@
 - каждый тезис — в одном месте, дубли выносятся в переиспользуемые MDX-фрагменты или компоненты (`TableNote`, `MetaTable`);
 - язык контента — только русский;
 - внутренние ссылки — только через `url()` (`withBase` в MDX) из `src/lib/url.ts`: прямые `/path` ломаются на GitHub Pages с `BASE_PATH=/repo`.
+
+Автономный лендинг «Гороскопы под микроскопом» (`/l/goroskopy/`) — исключение: он не в коллекции `landings`, а отдельной страницей `src/pages/l/goroskopy/index.astro`; стили — `src/styles/astrology-landing.css` (`.astro-landing`, палитра лендинга) и `src/styles/astrology.css` (оболочка портала в той же палитре + якорная навигация `.horoscope-nav`), данные и скрипты — `public/horoscope/`. Шапка, подвал, поиск, меню и тема — общие портальные (`Base.astro`, `body.page-horoscope`); ссылка на обзор — в меню-ящике (группа «Статьи») и в поиске.
 
 ## Frontmatter
 
