@@ -31,8 +31,20 @@ const total = (nodes: NavNode[]): number => nodes.reduce((n, x) => n + 1 + total
     </button>
 
     <div class="drawer__group">
-      <div class="drawer__label">Статьи · {total(tree)}</div>
+      <div class="drawer__label">Статьи · {total(tree) + 1}</div>
       <NavTree nodes={tree} path={path} />
+      <ul class="tree">
+        <li>
+          <a
+            href={url('/l/goroskopy/')}
+            aria-current={path.startsWith('/l/goroskopy') ? 'page' : undefined}
+            style="--dot:#0d9488"
+          >
+            <span class="tree__dot" aria-hidden="true" />
+            <span>Гороскопы под микроскопом</span>
+          </a>
+        </li>
+      </ul>
     </div>
 
     <div class="drawer__group">
