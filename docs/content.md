@@ -4,6 +4,8 @@
 
 `src/content/landings/<slug>/index.mdx` — корневая статья; дочерняя — `<parent>/<slug>/index.mdx`; максимум 3 уровня. Иерархия выводится из пути (поля `parent` нет): меню, крошки, главная и поиск сами подхватывают новую папку, роутинг править не нужно.
 
+Автономный лендинг «Гороскопы под микроскопом» (`/l/goroskopy/`) — исключение: он не в коллекции `landings`, а отдельной страницей `src/pages/l/goroskopy/index.astro`; стили — `src/styles/astrology-landing.css` (`.astro-landing`, палитра лендинга) и `src/styles/astrology.css` (оболочка портала в той же палитре + якорная навигация `.horoscope-nav`), данные и скрипты — `public/horoscope/`. Шапка, подвал, поиск, меню и тема — общие портальные (`Base.astro`, `body.page-horoscope`).
+
 Скелет: `npm run new -- <slug> [--parent <parentId>] [--title "..."] [--subtitle "..."] [--accent "#hex"]`.
 
 Правила:
