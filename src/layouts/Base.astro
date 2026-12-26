@@ -22,12 +22,14 @@ interface Props {
   title?: string;
   description?: string;
   theme?: Theme;
+  bodyClass?: string;
 }
 
 const {
   title,
   description = 'Научные статьи понятным языком: от «Простыми словами» до метаданных, со ссылками на оригиналы.',
   theme,
+  bodyClass,
 } = Astro.props;
 
 const themeStyle = theme
@@ -87,7 +89,7 @@ const path = Astro.url.pathname.startsWith(base)
       })();
     </script>
   </head>
-  <body id="top" class:list={[{ themed: Boolean(theme) }]} style={themeStyle}>
+  <body id="top" class:list={[{ themed: Boolean(theme) }, bodyClass]} style={themeStyle}>
     <a class="skip" href="#main">К содержанию</a>
     <div class="progress" data-progress aria-hidden="true"></div>
 

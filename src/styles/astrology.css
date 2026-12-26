@@ -1,0 +1,122 @@
+/* ============================================================
+   Страница /l/goroskopy/ — оболочка портала в палитре лендинга
+   «Гороскопы под микроскопом» + якорная навигация по разделам.
+   Стили самого лендинга — в astrology-landing.css (.astro-landing).
+   ============================================================ */
+
+/* Токены портала (шапка, подвал, поиск, меню, прогресс) под палитру
+   лендинга. Внутри .astro-landing действуют его собственные токены. */
+body.page-horoscope {
+  --bg: #f6f4ee;
+  --surface: #fffdf8;
+  --surface-2: #efebe2;
+  --text: #141a2e;
+  --muted: #3d4965;
+  --line: rgba(20, 25, 43, 0.13);
+  --accent: #0f766e;
+  --accent2: #6d28d9;
+  --accent-soft: rgba(15, 118, 110, 0.12);
+  --accent-ink: #ffffff;
+  --ok: #166534;
+  --warn: #9a4a0a;
+  --danger: #be123c;
+  --shadow: 0 1px 2px rgb(20 25 43 / 6%), 0 8px 28px rgb(20 25 43 / 10%);
+  --shadow-lg: 0 2px 6px rgb(20 25 43 / 8%), 0 24px 60px rgb(20 25 43 / 16%);
+}
+
+:root[data-theme='dark'] body.page-horoscope {
+  --bg: #070a17;
+  --surface: #0d1328;
+  --surface-2: #131a33;
+  --text: #eef2ff;
+  --muted: #a9b5d3;
+  --line: rgba(255, 255, 255, 0.1);
+  --accent: #5eead4;
+  --accent2: #c4b5fd;
+  --accent-soft: rgba(94, 234, 212, 0.14);
+  --accent-ink: #04110f;
+  --ok: #86efac;
+  --warn: #fbbf24;
+  --danger: #fb7185;
+  --shadow: 0 1px 2px rgb(0 0 0 / 40%), 0 8px 28px rgb(0 0 0 / 35%);
+  --shadow-lg: 0 2px 6px rgb(0 0 0 / 45%), 0 24px 60px rgb(0 0 0 / 55%);
+}
+
+/* Фон лендинга рисует body::before и canvas #sky за контентом;
+   обёртка не должна перекрывать их своим фоном. */
+body.page-horoscope .astro-landing {
+  background: transparent;
+}
+
+/* Якорная навигация по разделам — замена шапки-топбара лендинга. */
+.horoscope-nav {
+  position: sticky;
+  top: var(--header-h);
+  z-index: 35;
+  background: color-mix(in srgb, var(--bg) 86%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+
+.horoscope-nav__inner {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.5rem 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.horoscope-nav__inner::-webkit-scrollbar {
+  display: none;
+}
+
+.horoscope-nav a {
+  flex: none;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 500;
+  line-height: 1.25;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s, background 0.2s, border-color 0.2s;
+}
+
+.horoscope-nav a:hover {
+  color: var(--text);
+  background: var(--accent-soft);
+}
+
+.horoscope-nav a.active {
+  color: var(--text);
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+/* Якоря не заезжают под липкие шапку и навигацию. */
+.astro-landing section[id] {
+  scroll-margin-top: 3.25rem;
+}
+
+@media (max-width: 640px) {
+  .horoscope-nav__inner {
+    gap: 0.1rem;
+    padding: 0.4rem 0;
+  }
+
+  .horoscope-nav a {
+    padding: 0.4rem 0.65rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .horoscope-nav a {
+    transition: none;
+  }
+}

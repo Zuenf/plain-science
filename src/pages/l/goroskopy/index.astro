@@ -1,0 +1,364 @@
+---
+import Base from '../../../layouts/Base.astro';
+import '../../../styles/astrology-landing.css';
+import '../../../styles/astrology.css';
+import { url } from '../../../lib/url';
+
+const title = 'Гороскопы под микроскопом — что показали научные статьи';
+const description =
+  'Обзор 18 научных статей об астрологии и гороскопах простыми словами: аргументы за и против, цитаты, сколько цитируют работы, репутация авторов и журналов, графики и словарь терминов.';
+const sections = [
+  { href: '#takeaways', label: 'Главное' },
+  { href: '#debate', label: 'За и против' },
+  { href: '#meta', label: 'Статьи и цифры' },
+  { href: '#flags', label: 'Зашквары' },
+  { href: '#extra', label: 'Что ещё' },
+  { href: '#glossary', label: 'Словарь' },
+  { href: '#verdict', label: 'Итог' },
+];
+---
+
+<Base title={title} description={description} bodyClass="page-horoscope">
+  <nav class="horoscope-nav" aria-label="Разделы обзора">
+    <div class="shell horoscope-nav__inner">
+      {sections.map((s) => <a href={s.href}>{s.label}</a>)}
+    </div>
+  </nav>
+
+  <div class="astro-landing">
+    <canvas id="sky" aria-hidden="true"></canvas>
+
+    <main id="main">
+        <!-- ================= HERO ================= -->
+        <section class="hero" id="hero">
+          <div class="container hero-grid">
+            <div class="hero-copy">
+              <p class="kicker"><span class="dot"></span> Научный обзор · 18 статей · 1974–2024</p>
+              <h1>Гороскопы:<br><span class="grad">что на самом деле</span><br>показали научные тесты</h1>
+              <p class="lead">Мы собрали 18 научных статей об астрологии — от классического эксперимента в <em>Nature</em> до проверок на 65 000 человек. Смотрели не только на выводы, но и на то, кто и где их опубликовал, сколько раз работы цитируют и что известно о репутации авторов и журналов.</p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="#verdict">К выводам</a>
+                <a class="btn btn-ghost" href="#meta">Таблица статей и графики</a>
+              </div>
+              <p class="hero-note">Спойлер: строгие проверки не находят эффекта. Но у сторонников есть несколько карт, и мы разбираем каждую.</p>
+              <p class="glossary-hint"><span class="term-sample">Слова с пунктиром</span> можно нажать или навести — мы объясним их простыми словами. <a href="#glossary">Весь словарь →</a></p>
+            </div>
+
+            <aside class="hero-card" aria-label="Распределение выводов статей">
+              <div class="hero-card-head">
+                <span class="pill">Что говорят 18 работ</span>
+                <span class="muted">доли выводов</span>
+              </div>
+              <div class="donut-wrap">
+                <svg id="donut" viewBox="0 0 220 220" role="img" aria-label="11 статей не находят эффекта, 4 заявляют эффект, 3 объясняют механизм веры"></svg>
+                <div class="donut-center"><strong>18</strong><span>статей</span></div>
+              </div>
+              <ul class="legend">
+                <li><i class="sw sw-contra"></i><span><b>11</b> — не находят эффекта</span></li>
+                <li><i class="sw sw-pro"></i><span><b>4</b> — заявляют эффект</span></li>
+                <li><i class="sw sw-mech"></i><span><b>3</b> — объясняют веру и поведение</span></li>
+              </ul>
+              <div class="hero-card-foot">Три из четырёх «за»-работ вышли в маргинальном JSE; четвёртая — короткое письмо в BJSM. Единственная статья в IJAR дала нулевой результат.</div>
+            </aside>
+          </div>
+
+          <div class="container stats-row" id="statsRow">
+            <div class="stat"><strong data-count="18">18</strong><span>статей в обзоре</span></div>
+            <div class="stat"><strong>≈98 000</strong><span>участников в исследованиях</span></div>
+            <div class="stat"><strong data-count="537">537</strong><span>цитирований в OpenAlex</span></div>
+            <div class="stat"><strong data-count="0">0</strong><span>независимых репликаций «за»</span></div>
+          </div>
+        </section>
+
+        <!-- ================= TAKEAWAYS ================= -->
+        <section class="section" id="takeaways">
+          <div class="container">
+            <div class="section-head">
+              <p class="eyebrow">Главное за 30 секунд</p>
+              <h2>Четыре вывода, которые следуют из литературы</h2>
+              <p class="section-sub">Мы оценивали не «мнение науки» вообще, а конкретные статьи: что в них измерялось, на какой выборке, где опубликовано и кто это цитирует.</p>
+            </div>
+            <div class="takeaway-grid">
+              <article class="takeaway reveal">
+                <div class="takeaway-num">01</div>
+                <h3>Контролируемые тесты дают ноль</h3>
+                <p>Двойной слепой эксперимент в <em>Nature</em> (1985), тест NEO-FFI (2008) и мета-анализ 40+ исследований (2003) не нашли предсказательной силы у натальных карт. Астрологи угадывали профили не чаще случая.</p>
+                <div class="takeaway-tag">11 из 18 статей — против</div>
+              </article>
+              <article class="takeaway reveal">
+                <div class="takeaway-num">02</div>
+                <h3>Чем больше выборка, тем меньше эффект</h3>
+                <p>65 268 человек (Steyn, 2011), 15 000+ (Hartmann et al., 2006), 12 791 (Joshanloo, 2024) — ни одного устойчивого эффекта. Единственные «за»-выборки — 704 и 150 человек.</p>
+                <div class="takeaway-tag">≈98 000 участников</div>
+              </article>
+              <article class="takeaway reveal">
+                <div class="takeaway-num">03</div>
+                <h3>Аргументы «за» есть — но они хрупкие</h3>
+                <p>Пересчёт Карлсона дал p = .054, письмо о ЧМ-1998 — p = 0.00001 на одном наборе данных, ведическая проверка — каппу 0,56–0,63 на 150 людях. Три из четырёх «за»-работ вышли в маргинальном JSE, четвёртая — коротким письмом в BJSM.</p>
+                <div class="takeaway-tag">4 из 18 — «за»</div>
+              </article>
+              <article class="takeaway reveal">
+                <div class="takeaway-num">04</div>
+                <h3>Вера держится не на данных</h3>
+                <p>Эффект Барнума: одинаковые «астрологические» профили кажутся точными (Stachnik, 1980), а популярные гороскопы ненадёжны и невалидны (Fichten &amp; Sunerton, 1983). Астрология влияет на рынки через веру инвесторов, а не через планеты.</p>
+                <div class="takeaway-tag">3 статьи — о механизмах веры</div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= DEBATE ================= -->
+        <section class="section section-alt" id="debate">
+          <div class="container">
+            <div class="section-head">
+              <p class="eyebrow">Дебаты</p>
+              <h2>Аргументы «за» и «против» — с цитатами и контраргументами</h2>
+              <p class="section-sub">В каждой карточке — цитата из статьи (оригинал и перевод), ссылка и разбор того, насколько аргумент устойчив. Мы не прячем неудобные для скептиков факты: например, p = .054 у Эртеля или спор вокруг теста Зелена.</p>
+            </div>
+            <div class="debate-grid">
+              <div class="debate-col debate-pro">
+                <div class="debate-head">
+                  <span class="badge badge-pro">За</span>
+                  <div><h3>Аргументы сторонников</h3><p>Всё, что можно честно сказать в пользу астрологии</p></div>
+                </div>
+                <div id="proList" class="card-stack"></div>
+              </div>
+              <div class="debate-col debate-contra">
+                <div class="debate-head">
+                  <span class="badge badge-contra">Против</span>
+                  <div><h3>Аргументы скептиков</h3><p>Контролируемые тесты, большие выборки и психология веры</p></div>
+                </div>
+                <div id="contraList" class="card-stack"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= META ================= -->
+        <section class="section" id="meta">
+          <div class="container">
+            <div class="section-head">
+              <p class="eyebrow">Разбор статей и цифр</p>
+              <h2>18 работ под лупой: кто, где, сколько цитирований и что с журналом</h2>
+              <p class="section-sub">Данные OpenAlex и Crossref на 17.12.2026. «Цитирования» — это не голос истины, а индикатор внимания; поэтому мы смотрим на них вместе с дизайном, выборкой и репутацией площадки.</p>
+            </div>
+
+            <div class="chips">
+              <span class="chip"><b>18</b> статей</span>
+              <span class="chip"><b>13</b> журналов</span>
+              <span class="chip"><b>1974–2024</b> годы</span>
+              <span class="chip"><b>537</b> цитирований OpenAlex</span>
+              <span class="chip"><b>120</b> цитирований Crossref (где есть DOI)</span>
+              <span class="chip"><b>7</b> статей в открытом доступе</span>
+            </div>
+
+            <div class="table-tools">
+              <div class="filters" role="group" aria-label="Фильтр статей по выводу">
+                <button class="filter active" data-filter="all">Все <span>18</span></button>
+                <button class="filter" data-filter="contra">Против <span>11</span></button>
+                <button class="filter" data-filter="pro">За <span>4</span></button>
+                <button class="filter" data-filter="mechanism">Механизм <span>3</span></button>
+              </div>
+              <p class="table-hint">Нажмите на строку, чтобы раскрыть цитату и детали</p>
+            </div>
+
+            <div class="table-wrap reveal">
+              <table class="papers-table" id="papersTable">
+                <thead>
+                  <tr>
+                    <th>Год</th>
+                    <th>Авторы</th>
+                    <th>Журнал</th>
+                    <th>Выборка</th>
+                    <th>Вывод</th>
+                    <th>Цитир.<br><span>OA / CR</span></th>
+                    <th>Ссылки<br><span>OA / CR</span></th>
+                    <th>Журнал<br><span>2yr / h</span></th>
+                    <th>Флаги</th>
+                  </tr>
+                </thead>
+                <tbody id="papersBody"></tbody>
+              </table>
+            </div>
+            <p class="table-foot">OA — OpenAlex, CR — Crossref. «—» — данных нет (нет DOI или метаданные неполные). Флаги авторов и журналов раскрыты в разделе «Зашквары».</p>
+
+            <div class="charts-grid">
+              <article class="chart-card chart-wide reveal">
+                <div class="chart-head">
+                  <div><h3>Цитирования: OpenAlex против Crossref</h3><p>Сколько раз каждую статью цитировали в двух базах. Обратите внимание на разрыв у Карлсона: 214 против 42.</p></div>
+                  <span class="chart-badge">18 статей</span>
+                </div>
+                <div id="chartCitations" class="chart"></div>
+              </article>
+
+              <article class="chart-card chart-wide reveal">
+                <div class="chart-head">
+                  <div><h3>Авторитетность журналов</h3><p>Логарифмические оси: 2-летняя средняя цитируемость (X) и h-индекс (Y). Размер круга — число работ.</p></div>
+                </div>
+                <div id="chartJournals" class="chart"></div>
+                <div class="chart-legend" id="journalLegend"></div>
+              </article>
+
+              <article class="chart-card chart-wide reveal">
+                <div class="chart-head">
+                  <div><h3>Размер выборки и результат</h3><p>Логарифмическая шкала. Крупнейшие выборки дают нули; «за»-результаты — на выборках 704 и 150.</p></div>
+                </div>
+                <div id="chartSamples" class="chart"></div>
+                <div class="chart-legend">
+                  <span><i class="sw sw-contra"></i> против / ноль</span>
+                  <span><i class="sw sw-pro"></i> за</span>
+                </div>
+              </article>
+
+              <article class="chart-card chart-wide reveal">
+                <div class="chart-head">
+                  <div><h3>Хронология: год публикации и цитирования в год</h3><p>Логарифмическая ось Y. Размер круга — общее число цитирований. «За»-работы есть и в 2000-х, и в 2020-х, но они не становятся мейнстримом.</p></div>
+                  <span class="chart-badge">1974–2024</span>
+                </div>
+                <div id="chartTimeline" class="chart"></div>
+                <div class="chart-legend">
+                  <span><i class="sw sw-contra"></i> против / ноль</span>
+                  <span><i class="sw sw-pro"></i> за</span>
+                  <span><i class="sw sw-mech"></i> механизм веры</span>
+                </div>
+              </article>
+
+              <article class="chart-card chart-wide chart-narrow reveal">
+                <div class="chart-head">
+                  <div><h3>Один и тот же счётчик — три разных числа</h3><p>Цитирования Карлсона (1985) по данным разных источников.</p></div>
+                </div>
+                <div id="chartCounters" class="chart"></div>
+                <p class="chart-note">Вывод: метаданные цитирования зависят от базы. В обзоре мы используем OpenAlex как основную и Crossref как контрольную; расхождения не скрываем.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= FLAGS ================= -->
+        <section class="section section-alt" id="flags">
+          <div class="container">
+            <div class="section-head">
+              <p class="eyebrow">Зашквары и репутация</p>
+              <h2>Кто авторы и что не так с журналами</h2>
+              <p class="section-sub">Здесь только публично задокументированные факты: выводы университетов, расследования, ретракции, жалобы. Обвинение — не приговор, а «шлейф» не отменяет нулевого результата статьи. Но доверие к источнику складывается из всего сразу.</p>
+            </div>
+
+            <div class="flags-layout">
+              <div>
+                <h3 class="subhead">Авторы</h3>
+                <div id="authorFlags" class="author-flag-grid"></div>
+              </div>
+
+              <div class="journal-flags">
+                <h3 class="subhead">Журналы</h3>
+                <div class="table-wrap">
+                  <table class="journal-table">
+                    <thead>
+                      <tr><th>Журнал</th><th>2yr</th><th>h</th><th>Статус</th><th>Репутация / зашквары</th></tr>
+                    </thead>
+                    <tbody id="journalBody"></tbody>
+                  </table>
+                </div>
+                <p class="table-foot">2yr — средняя цитируемость статьи за 2 года (OpenAlex summary_stats). h — h-индекс журнала. Значения на 17.12.2026.</p>
+              </div>
+            </div>
+
+            <h3 class="subhead" style="margin-top:56px">Цепочки опровержений</h3>
+            <div id="chainList" class="chain-list"></div>
+          </div>
+        </section>
+
+        <!-- ================= EXTRA ================= -->
+        <section class="section" id="extra">
+          <div class="container">
+            <div class="section-head">
+              <p class="eyebrow">Что ещё можно было проанализировать</p>
+              <h2>Двенадцать дополнительных метрик, которые мы посчитали</h2>
+              <p class="section-sub">Помимо очевидных «сколько цитирований» и «есть ли скандал» мы посчитали ещё двенадцать показателей. Среди них — зависимость цитирований от возраста статьи, расхождения между базами данных, репутация журнала, дизайн, открытый доступ, Altmetric, география и цепочки репликаций.</p>
+            </div>
+            <div id="extraGrid" class="extra-grid"></div>
+          </div>
+        </section>
+
+        <!-- ================= GLOSSARY ================= -->
+        <section class="section" id="glossary">
+          <div class="container">
+            <div class="section-head">
+              <p class="eyebrow">Словарь</p>
+              <h2>Сложные слова — простыми словами</h2>
+              <p class="section-sub">Короткие объяснения терминов, которые встречаются в обзоре. В тексте такие слова подчёркнуты пунктиром: наведите курсор или нажмите на них, чтобы увидеть подсказку.</p>
+            </div>
+            <div id="glossaryGrid" class="glossary-grid"></div>
+          </div>
+        </section>
+
+        <!-- ================= VERDICT ================= -->
+        <section class="section section-verdict" id="verdict">
+          <div class="container">
+            <div class="verdict-card">
+              <p class="eyebrow">Итог</p>
+              <h2>Что мы можем сказать после 18 статей</h2>
+              <p class="verdict-lead">Научные данные не поддерживают астрологию как предсказательную теорию. Это не вопрос вкуса: результат многократных контролируемых проверок — от эксперимента в <em>Nature</em> до мета-анализа 40+ исследований и выборок в десятки тысяч человек. При этом астрология остаётся мощным культурным и психологическим феноменом — и именно поэтому люди продолжают в неё верить.</p>
+              <div class="verdict-cols">
+                <div>
+                  <h3>Что мы знаем</h3>
+                  <ul class="checklist">
+                    <li>Ни один контролируемый тест в мейнстрим-журнале не показал устойчивого астрологического эффекта.</li>
+                    <li>Чем крупнее выборка, тем ближе результат к нулю: 65 268, 15 000+, 12 791 человек.</li>
+                    <li>Знак зодиака не предсказывает личность, интеллект, благополучие или психическое состояние лучше случайности.</li>
+                    <li>Эффект Барнума и подтверждающая предвзятость объясняют, почему гороскопы кажутся точными.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3>Чего мы не знаем</h3>
+                  <ul class="checklist muted-list">
+                    <li>Что именно стоит за единичными «за»-результатами: ошибка, перебор гипотез или слабый эффект, который не воспроизводится.</li>
+                    <li>Как устроены «временные близнецы» и почему сходство, предсказанное астрологией, не проявляется.</li>
+                    <li>Насколько культурные различия (Индия, Запад, ведическая и западная системы) меняют критерии «успеха» астрологии.</li>
+                    <li>Каков был бы результат строгого теста с заранее опубликованным планом, проведённого сразу в нескольких научных центрах, — его пока никто не провёл.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3>Что изменило бы вывод</h3>
+                  <ul class="checklist accent-list">
+                    <li>Предрегистрированная проверка: план, критерии и ожидаемый размер эффекта (сила связи) заданы заранее, а выборки хватает, чтобы заметить даже небольшой эффект.</li>
+                    <li>Независимая репликация «за»-результата другой группой, желательно скептиками и сторонниками вместе.</li>
+                    <li>Воспроизводимый эффект размера, который нельзя объяснить сезонностью рождения или эффектом Барнума.</li>
+                    <li>Публикация в мейнстрим-журнале, а не в JSE или IJAR, и открытые данные.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="method">
+              <h3>Методика и ограничения</h3>
+              <p>Обзор собран 17.12.2026. Источники цифр — OpenAlex API и Crossref API, сайты издателей (Nature, Springer, BMJ, SAGE), аннотации статей. Число цитирований всё время меняется, поэтому цифры могут отличаться от сегодняшних.</p>
+              <p>Разделение на «за / против / механизм» сделано по выводам самих работ; «за»-работы с оговорками авторов отмечены отдельно. Раздел «Зашквары» перечисляет только публично задокументированные факты и не является юридическим обвинением.</p>
+              <details class="sources">
+                <summary>Источники и ссылки (24)</summary>
+                <ol id="sourceList"></ol>
+              </details>
+            </div>
+          </div>
+        </section>
+      </main>
+
+    <div id="tooltip" class="tooltip" role="status" aria-live="polite"></div>
+      <div id="glossaryPop" class="glossary-pop" role="tooltip" hidden>
+        <button type="button" class="gp-close" aria-label="Закрыть подсказку">×</button>
+        <div class="gp-title"></div>
+        <div class="gp-text"></div>
+      </div>
+  </div>
+
+  <script is:inline src={url('/horoscope/data-journals.js')}></script>
+  <script is:inline src={url('/horoscope/data-papers-contra.js')}></script>
+  <script is:inline src={url('/horoscope/data-papers-other.js')}></script>
+  <script is:inline src={url('/horoscope/data-cards.js')}></script>
+  <script is:inline src={url('/horoscope/data-blocks.js')}></script>
+  <script is:inline src={url('/horoscope/glossary.js')}></script>
+  <script is:inline src={url('/horoscope/charts.js')}></script>
+  <script is:inline src={url('/horoscope/sky-data.js')}></script>
+  <script is:inline src={url('/horoscope/sky.js')}></script>
+  <script is:inline src={url('/horoscope/script.js')}></script>
+</Base>
