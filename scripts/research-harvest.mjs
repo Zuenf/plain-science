@@ -1,7 +1,7 @@
 // Stage 1: harvest candidate papers per landing from OpenAlex.
 // Точный поиск по названию+абстракту, сортировка по релевантности,
 // затем локальный фильтр по теме и переранжирование по цитированиям в год.
-// Usage: node scripts/research-harvest.mjs
+// Usage: node scripts/research-harvest.mjs [--only <slug>]
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -165,6 +165,59 @@ const LANDINGS = [
       'cardiorespiratory fitness all-cause mortality',
     ],
   },
+  {
+    slug: 'serdtse',
+    title: 'Тренировки и сердце',
+    // Тема шире: кардиология говорит о cardiac/vascular, а не только «exercise».
+    domain:
+      /(exercise|training|physical activity|physical fitness|aerobic|resistance|running|endurance|strength|athlet|sport|walking|cycling|swimming|sedentary|cardiac|cardiovascular|heart|vascular|arterial|artery|arteries|endotheli|blood pressure|hypertens|hypotens|stroke|infarction|coronary|stroke volume|cardiac output|vo2|cardiorespiratory|heart rate|arrhythmia|atrial fibrillation|atheroscler|calcification|stiffness|flow-mediated|vasodilat|angiogenesis|capillarization|capillarisation|microvascular|myocardial|ventric|ejection fraction|perfusion|rehabilitation|mortality|circulation)/i,
+    offtopic:
+      /(deep learning|neural network|language model|image (data|segmentation|analysis)|machine learning|algorithm|software|gene expression|transcriptom|single-cell|microbiome|sequence|phylogen|remote sensing|autonomous|tumou?r|neoplas|carcinoma|sarcoma|metasta|implant|prosthe|scaffold|tissue engineering|stem cell|drug delivery|nanoparticle|statin|case report|cardiac surgery|transcatheter|valve replacement)/i,
+    queries: [
+      'exercise training cardiac remodeling',
+      'athlete heart left ventricular hypertrophy',
+      'exercise training stroke volume cardiac output',
+      'aerobic exercise left ventricular function',
+      'resistance training cardiac function',
+      'exercise training plasma volume blood volume',
+      'lifelong exercise cardiac remodeling masters athletes',
+      'high intensity interval training cardiac function',
+      'exercise training resting heart rate bradycardia',
+      'exercise heart rate variability meta-analysis',
+      'detraining cardiac adaptations',
+      'exercise endothelial function flow-mediated dilation meta-analysis',
+      'aerobic exercise arterial stiffness meta-analysis',
+      'resistance training arterial stiffness',
+      'exercise vascular function nitric oxide',
+      'exercise shear stress endothelial function',
+      'exercise capillarization skeletal muscle angiogenesis',
+      'exercise microvascular function',
+      'exercise arterial stiffness older adults',
+      'exercise training blood pressure meta-analysis',
+      'aerobic exercise hypertension blood pressure',
+      'resistance training blood pressure meta-analysis',
+      'isometric exercise blood pressure',
+      'exercise blood pressure response cardiovascular risk',
+      'exercise training resistant hypertension',
+      'exercise training blood pressure older adults',
+      'exercise-based cardiac rehabilitation coronary heart disease meta-analysis',
+      'exercise training heart failure meta-analysis',
+      'high intensity interval training heart failure',
+      'exercise training atrial fibrillation',
+      'physical activity cardiovascular disease risk',
+      'physical activity stroke risk meta-analysis',
+      'resistance training cardiovascular disease risk',
+      'cardiorespiratory fitness cardiovascular mortality',
+      'exercise training coronary artery disease',
+      'exercise training endothelial dysfunction',
+      'atrial fibrillation endurance athletes exercise',
+      'physical activity atrial fibrillation risk',
+      'exercise myocardial fibrosis athletes',
+      'strenuous exercise cardiovascular risk',
+      'sudden cardiac death athletes',
+      'long-distance cross-country skiing arrhythmia',
+    ],
+  },
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -260,7 +313,17 @@ const summary = [];
 
 await log(`\n=== harvest start ${new Date().toISOString()} ===`);
 
-for (const landing of LANDINGS) {
+const onlyIdx = process.argv.indexOf('--only');
+const onlySlug = onlyIdx >= 0 ? process.argv[onlyIdx + 1] : null;
+const landings = onlySlug ? LANDINGS.filter((l) => l.slug === onlySlug) : LANDINGS;
+if (!landings.length) {
+  console.error(`Неизвестная тема: ${onlySlug}`);
+  process.exit(1);
+}
+
+for (const landing of landings) {
+  const domain = landing.domain ?? DOMAIN;
+  const offtopic = landing.offtopic ?? OFFTOPIC;
   const pool = new Map();
   for (const q of landing.queries) {
     let results = [];
@@ -278,7 +341,7 @@ for (const landing of LANDINGS) {
     for (const w of results) {
       if (!w.doi || w.is_retracted || !w.display_name) continue;
       const title = w.display_name;
-      if (!DOMAIN.test(title) || OFFTOPIC.test(title)) continue;
+      if (!domain.test(title) || offtopic.test(title)) continue;
       if (/preprint/i.test(w.primary_location?.source?.display_name ?? '')) continue;
       const key = normTitle(title).slice(0, 90);
       if (pool.has(key)) {
