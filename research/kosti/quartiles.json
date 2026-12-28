@@ -1,0 +1,517 @@
+{
+ "00260495": {
+  "name": "Metabolism: Clinical and Experimental",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 4.328,
+  "hIndex": 184,
+  "cats": [
+   "Endocrinology ? Q1",
+   "Endocrinology, Diabetes and Metabolism ? Q1"
+  ]
+ },
+ "00796107": {
+  "name": "Progress in Biophysics and Molecular Biology",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 0.999,
+  "hIndex": 131,
+  "cats": [
+   "Biophysics ? Q1",
+   "Molecular Biology ? Q2"
+  ]
+ },
+ "01121642": {
+  "name": "Sports Medicine",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 4.065,
+  "hIndex": 262,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1",
+   "Orthopedics and Sports Medicine ? Q1",
+   "Physical Therapy, Sports Therapy and Rehabilitation ? Q1",
+   "Sports Science ? Q1"
+  ]
+ },
+ "01617567": {
+  "name": "Journal of Applied Physiology",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.106,
+  "hIndex": 276,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1",
+   "Physiology ? Q2",
+   "Physiology (medical) ? Q2",
+   "Sports Science ? Q2"
+  ]
+ },
+ "03005771": {
+  "name": "International Journal of Epidemiology",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 2.365,
+  "hIndex": 266,
+  "cats": [
+   "Epidemiology ? Q1",
+   "Medicine (miscellaneous) ? Q1"
+  ]
+ },
+ "03063674": {
+  "name": "British Journal of Sports Medicine",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 4.847,
+  "hIndex": 256,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1",
+   "Orthopedics and Sports Medicine ? Q1",
+   "Physical Therapy, Sports Therapy and Rehabilitation ? Q1",
+   "Sports Science ? Q1"
+  ]
+ },
+ "05315565": {
+  "name": "Experimental Gerontology",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.323,
+  "hIndex": 170,
+  "cats": [
+   "Biochemistry ? Q1",
+   "Genetics ? Q1",
+   "Aging ? Q2",
+   "Cell Biology ? Q2",
+   "Endocrinology ? Q2",
+   "Molecular Biology ? Q2"
+  ]
+ },
+ "07360266": {
+  "name": "Journal of Orthopaedic Research",
+  "quartile": "Q2",
+  "year": 2025,
+  "sjr": 0.826,
+  "hIndex": 187,
+  "cats": [
+   "Orthopedics and Sports Medicine ? Q2"
+  ]
+ },
+ "08840431": {
+  "name": "Journal of Bone and Mineral Research",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 2.423,
+  "hIndex": 284,
+  "cats": [
+   "Endocrinology, Diabetes and Metabolism ? Q1",
+   "Orthopedics and Sports Medicine ? Q1"
+  ]
+ },
+ "0937941x": {
+  "name": "Osteoporosis International",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.736,
+  "hIndex": 208,
+  "cats": [
+   "Endocrinology, Diabetes and Metabolism ? Q1",
+   "Medicine (miscellaneous) ? Q1"
+  ]
+ },
+ "09598138": {
+  "name": "BMJ",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.988,
+  "hIndex": 543,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1"
+  ]
+ },
+ "11792035": {
+  "name": "Sports Medicine",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 4.065,
+  "hIndex": 262,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1",
+   "Orthopedics and Sports Medicine ? Q1",
+   "Physical Therapy, Sports Therapy and Rehabilitation ? Q1",
+   "Sports Science ? Q1"
+  ]
+ },
+ "13616137": {
+  "name": "Cochrane Database of Systematic Reviews",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.67,
+  "hIndex": 359,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1",
+   "Pharmacology (medical) ? Q1"
+  ]
+ },
+ "14133555": {
+  "name": "Brazilian Journal of Physical Therapy",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 0.996,
+  "hIndex": 62,
+  "cats": [
+   "Orthopedics and Sports Medicine ? Q1",
+   "Physical Therapy, Sports Therapy and Rehabilitation ? Q1",
+   "Rehabilitation ? Q1"
+  ]
+ },
+ "14332965": {
+  "name": "Osteoporosis International",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.736,
+  "hIndex": 208,
+  "cats": [
+   "Endocrinology, Diabetes and Metabolism ? Q1",
+   "Medicine (miscellaneous) ? Q1"
+  ]
+ },
+ "14643685": {
+  "name": "International Journal of Epidemiology",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 2.365,
+  "hIndex": 266,
+  "cats": [
+   "Epidemiology ? Q1",
+   "Medicine (miscellaneous) ? Q1"
+  ]
+ },
+ "1464780x": {
+  "name": "Cochrane Database of Systematic Reviews",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.67,
+  "hIndex": 359,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1",
+   "Pharmacology (medical) ? Q1"
+  ]
+ },
+ "1465184x": {
+  "name": "Cochrane Database of Systematic Reviews",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.67,
+  "hIndex": 359,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1",
+   "Pharmacology (medical) ? Q1"
+  ]
+ },
+ "14651858": {
+  "name": "Cochrane Database of Systematic Reviews",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.67,
+  "hIndex": 359,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1",
+   "Pharmacology (medical) ? Q1"
+  ]
+ },
+ "1469493x": {
+  "name": "Cochrane Database of Systematic Reviews",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.67,
+  "hIndex": 359,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1",
+   "Pharmacology (medical) ? Q1"
+  ]
+ },
+ "14712474": {
+  "name": "BMC Musculoskeletal Disorders",
+  "quartile": "Q2",
+  "year": 2025,
+  "sjr": 0.85,
+  "hIndex": 141,
+  "cats": [
+   "Orthopedics and Sports Medicine ? Q2",
+   "Rheumatology ? Q2"
+  ]
+ },
+ "14730480": {
+  "name": "British Journal of Sports Medicine",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 4.847,
+  "hIndex": 256,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1",
+   "Orthopedics and Sports Medicine ? Q1",
+   "Physical Therapy, Sports Therapy and Rehabilitation ? Q1",
+   "Sports Science ? Q1"
+  ]
+ },
+ "14795868": {
+  "name": "International Journal of Behavioral Nutrition and Physical Activity",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 2.049,
+  "hIndex": 172,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1",
+   "Nutrition and Dietetics ? Q1",
+   "Physical Therapy, Sports Therapy and Rehabilitation ? Q1"
+  ]
+ },
+ "15221601": {
+  "name": "Journal of Applied Physiology",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.106,
+  "hIndex": 276,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1",
+   "Physiology ? Q2",
+   "Physiology (medical) ? Q2",
+   "Sports Science ? Q2"
+  ]
+ },
+ "15234681": {
+  "name": "Journal of Bone and Mineral Research",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 2.423,
+  "hIndex": 284,
+  "cats": [
+   "Endocrinology, Diabetes and Metabolism ? Q1",
+   "Orthopedics and Sports Medicine ? Q1"
+  ]
+ },
+ "15328600": {
+  "name": "Metabolism: Clinical and Experimental",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 4.328,
+  "hIndex": 184,
+  "cats": [
+   "Endocrinology ? Q1",
+   "Endocrinology, Diabetes and Metabolism ? Q1"
+  ]
+ },
+ "15367290": {
+  "name": "European Journal of Sport Science",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.137,
+  "hIndex": 94,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1",
+   "Orthopedics and Sports Medicine ? Q1",
+   "Physical Therapy, Sports Therapy and Rehabilitation ? Q1",
+   "Sports Science ? Q2"
+  ]
+ },
+ "1554527x": {
+  "name": "Journal of Orthopaedic Research",
+  "quartile": "Q2",
+  "year": 2025,
+  "sjr": 0.826,
+  "hIndex": 187,
+  "cats": [
+   "Orthopedics and Sports Medicine ? Q2"
+  ]
+ },
+ "17088569": {
+  "name": "World Journal of Pediatrics",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.36,
+  "hIndex": 56,
+  "cats": [
+   "Pediatrics, Perinatology and Child Health ? Q1"
+  ]
+ },
+ "17417015": {
+  "name": "BMC Medicine",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 2.86,
+  "hIndex": 214,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1"
+  ]
+ },
+ "17461391": {
+  "name": "European Journal of Sport Science",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.137,
+  "hIndex": 94,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1",
+   "Orthopedics and Sports Medicine ? Q1",
+   "Physical Therapy, Sports Therapy and Rehabilitation ? Q1",
+   "Sports Science ? Q2"
+  ]
+ },
+ "1749799x": {
+  "name": "Journal of Orthopaedic Surgery and Research",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.029,
+  "hIndex": 84,
+  "cats": [
+   "Orthopedics and Sports Medicine ? Q1",
+   "Surgery ? Q1"
+  ]
+ },
+ "17561833": {
+  "name": "BMJ",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.988,
+  "hIndex": 543,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1"
+  ]
+ },
+ "18099246": {
+  "name": "Brazilian Journal of Physical Therapy",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 0.996,
+  "hIndex": 62,
+  "cats": [
+   "Orthopedics and Sports Medicine ? Q1",
+   "Physical Therapy, Sports Therapy and Rehabilitation ? Q1",
+   "Rehabilitation ? Q1"
+  ]
+ },
+ "18623514": {
+  "name": "Archives of Osteoporosis",
+  "quartile": "Q2",
+  "year": 2025,
+  "sjr": 0.748,
+  "hIndex": 54,
+  "cats": [
+   "Orthopedics and Sports Medicine ? Q2"
+  ]
+ },
+ "18623522": {
+  "name": "Archives of Osteoporosis",
+  "quartile": "Q2",
+  "year": 2025,
+  "sjr": 0.748,
+  "hIndex": 54,
+  "cats": [
+   "Orthopedics and Sports Medicine ? Q2"
+  ]
+ },
+ "18670687": {
+  "name": "World Journal of Pediatrics",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.36,
+  "hIndex": 56,
+  "cats": [
+   "Pediatrics, Perinatology and Child Health ? Q1"
+  ]
+ },
+ "18731732": {
+  "name": "Progress in Biophysics and Molecular Biology",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 0.999,
+  "hIndex": 131,
+  "cats": [
+   "Biophysics ? Q1",
+   "Molecular Biology ? Q2"
+  ]
+ },
+ "18732763": {
+  "name": "Bone",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.338,
+  "hIndex": 236,
+  "cats": [
+   "Endocrinology, Diabetes and Metabolism ? Q1",
+   "Histology ? Q1",
+   "Physiology ? Q1"
+  ]
+ },
+ "18736815": {
+  "name": "Experimental Gerontology",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.323,
+  "hIndex": 170,
+  "cats": [
+   "Biochemistry ? Q1",
+   "Genetics ? Q1",
+   "Aging ? Q2",
+   "Cell Biology ? Q2",
+   "Endocrinology ? Q2",
+   "Molecular Biology ? Q2"
+  ]
+ },
+ "20452322": {
+  "name": "Scientific Reports",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 0.893,
+  "hIndex": 382,
+  "cats": [
+   "Multidisciplinary ? Q1"
+  ]
+ },
+ "20557647": {
+  "name": "BMJ Open Sport and Exercise Medicine",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.025,
+  "hIndex": 58,
+  "cats": [
+   "Orthopedics and Sports Medicine ? Q1",
+   "Physical Therapy, Sports Therapy and Rehabilitation ? Q1"
+  ]
+ },
+ "25743805": {
+  "name": "JAMA Network Open",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 3.507,
+  "hIndex": 178,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1"
+  ]
+ },
+ "87507587": {
+  "name": "Journal of Applied Physiology",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.106,
+  "hIndex": 276,
+  "cats": [
+   "Medicine (miscellaneous) ? Q1",
+   "Physiology ? Q2",
+   "Physiology (medical) ? Q2",
+   "Sports Science ? Q2"
+  ]
+ },
+ "87563282": {
+  "name": "Bone",
+  "quartile": "Q1",
+  "year": 2025,
+  "sjr": 1.338,
+  "hIndex": 236,
+  "cats": [
+   "Endocrinology, Diabetes and Metabolism ? Q1",
+   "Histology ? Q1",
+   "Physiology ? Q1"
+  ]
+ }
+}
