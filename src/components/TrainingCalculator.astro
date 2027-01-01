@@ -1,22 +1,29 @@
 ---
 /**
- * Калькулятор тренировки (для родительской статьи «Эффективные тренировки»):
- * ползунки «подходы в неделю», «повторы», «% 1ПМ», «отдых» + стаж/возраст
- * → шкалы (сила, объём мышц, выносливость) и «цена» восстановления.
- * Сон и белок считаются уже налаженными; максимум повторов зависит от % 1ПМ.
- * Плюс оценка 1ПМ по формуле Эпли, сохранение в ссылке/браузере и ссылки на разборы.
+ * Калькулятор тренировки для страницы /trenirovki/kalkulyator/: ползунки «подходы в неделю»,
+ * «повторы», «% 1ПМ», «отдых» + стаж/возраст → шкалы-индикаторы (сила, объём мышц,
+ * силовая выносливость) и «цена восстановления». Сон и белок считаются уже налаженными;
+ * максимум повторов зависит от % 1ПМ. Плюс оценка 1ПМ по формуле Эпли, сохранение
+ * в ссылке/браузере и ссылки на разборы. Шкалы условные: 0 — минимальный фон, не ноль пользы.
  * Модель — учебный ориентир по обзорам и метаанализам, а не персональный план.
  */
 import { url as withBase } from '../lib/url';
 
+interface Props {
+  /** Корень раздела тренировок: старые лендинги /l/trenirovki или новые /trenirovki. */
+  linksBase?: string;
+}
+
+const { linksBase = '/l/trenirovki' } = Astro.props;
+const base = linksBase.replace(/\/+$/, '');
 const goalLinks = [
-  { id: 'sila', label: 'Сила', href: withBase('/l/trenirovki/sila/') },
-  { id: 'gip', label: 'Объём мышц', href: withBase('/l/trenirovki/gipetrofiya/') },
-  { id: 'end', label: 'Выносливость', href: withBase('/l/trenirovki/vynoslivost/') },
+  { id: 'sila', label: 'Сила', href: withBase(`${base}/sila/`) },
+  { id: 'gip', label: 'Объём мышц', href: withBase(`${base}/gipetrofiya/`) },
+  { id: 'end', label: 'Выносливость', href: withBase(`${base}/vynoslivost/`) },
 ];
 ---
 
-<section class="calc" data-calc aria-labelledby="calc-title">
+<section class="calc calc--scale" data-calc aria-labelledby="calc-title">
   <div class="calc__head">
     <div>
       <div class="calc__kicker">Интерактив</div>
@@ -26,19 +33,19 @@ const goalLinks = [
       <button type="button" data-preset="sila" aria-pressed="false">Сила</button>
       <button type="button" data-preset="gip" aria-pressed="false">Объём мышц</button>
       <button type="button" data-preset="end" aria-pressed="false">Выносливость</button>
-      <button type="button" data-preset="base" aria-pressed="false">База</button>
+      <button type="button" data-preset="defaults" aria-pressed="false" title="Вернуть ползунки к значениям по умолчанию">По умолчанию</button>
     </div>
   </div>
 
   <p class="calc__lead">
-    Двигайте ползунки — шкалы покажут, на какую цель сильнее всего работает режим,
+    Двигайте ползунки — шкалы-индикаторы покажут, на какую цель сильнее всего работает режим,
     а «цена восстановления» подскажет, сколько он потребует сил и отдыха. Сон и белок считаются уже налаженными;
     настройки можно сохранить в ссылке.
   </p>
 
   <div class="calc__toolbar">
     <button type="button" class="calc__btn calc__btn--primary" data-share>Поделиться ссылкой</button>
-    <button type="button" class="calc__btn" data-reset>Сбросить</button>
+    <button type="button" class="calc__btn" data-reset>Сбросить всё</button>
     <span class="calc__status" data-save-status aria-live="polite"></span>
   </div>
 
@@ -116,33 +123,53 @@ const goalLinks = [
 
     <div class="calc__result">
       <div class="calc__bars">
+        <div class="calc__legend" aria-hidden="true">
+          <span class="calc__legend-item"><i class="calc__legend-swatch calc__legend-swatch--floor"></i>минимум ≠ 0</span>
+          <span class="calc__legend-item"><i class="calc__legend-swatch calc__legend-swatch--zone"></i>рабочая зона</span>
+          <span class="calc__legend-item"><i class="calc__legend-swatch calc__legend-swatch--marker"></i>ваш режим</span>
+        </div>
         <div class="calc__bar" data-bar="sila">
           <div class="calc__bar-top">
             <span class="calc__bar-name">Сила</span>
-            <output data-score="sila">0</output>
+            <output data-score="sila">—</output>
           </div>
-          <div class="calc__track"><span data-fill="sila"></span></div>
+          <div class="calc__track calc__track--scale" data-track="sila" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Сила: условный стимул">
+            <span class="calc__floor"></span>
+            <span class="calc__zone calc__zone--target"></span>
+            <span class="calc__marker" data-marker="sila"></span>
+          </div>
         </div>
         <div class="calc__bar" data-bar="gip">
           <div class="calc__bar-top">
             <span class="calc__bar-name">Объём мышц</span>
-            <output data-score="gip">0</output>
+            <output data-score="gip">—</output>
           </div>
-          <div class="calc__track"><span data-fill="gip"></span></div>
+          <div class="calc__track calc__track--scale" data-track="gip" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Объём мышц: условный стимул">
+            <span class="calc__floor"></span>
+            <span class="calc__zone calc__zone--target"></span>
+            <span class="calc__marker" data-marker="gip"></span>
+          </div>
         </div>
         <div class="calc__bar" data-bar="end">
           <div class="calc__bar-top">
-            <span class="calc__bar-name">Выносливость</span>
-            <output data-score="end">0</output>
+            <span class="calc__bar-name">Выносливость <small>силовая</small></span>
+            <output data-score="end">—</output>
           </div>
-          <div class="calc__track"><span data-fill="end"></span></div>
+          <div class="calc__track calc__track--scale" data-track="end" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Силовая выносливость: условный стимул">
+            <span class="calc__floor"></span>
+            <span class="calc__zone calc__zone--target"></span>
+            <span class="calc__marker" data-marker="end"></span>
+          </div>
         </div>
         <div class="calc__bar calc__bar--cost" data-bar="cost">
           <div class="calc__bar-top">
             <span class="calc__bar-name">Цена восстановления</span>
-            <output data-score="cost">0</output>
+            <output data-score="cost">—</output>
           </div>
-          <div class="calc__track"><span data-fill="cost"></span></div>
+          <div class="calc__track calc__track--scale" data-track="cost" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Цена восстановления: условный индекс">
+            <span class="calc__zone calc__zone--warn"></span>
+            <span class="calc__marker" data-marker="cost"></span>
+          </div>
         </div>
       </div>
 
@@ -176,9 +203,11 @@ const goalLinks = [
   </div>
 
   <p class="calc__note">
-    Шкалы 0–100 — условный стимул, а не проценты прироста. Модель опирается на обзор ACSM (2026),
-    Schoenfeld et al. (2016, 2018), de Salles et al. (2009), Longo et al. (2020), Radaelli et al. (2015),
-    Borde et al. (2015), Csapo и Alegre (2015), Grgic et al. (2020).
+    Шкалы — условный индекс стимула 0–100, а не проценты прироста и не доля от максимума:
+    даже минимальный индекс не означает нулевую пользу, а штриховка у начала шкалы показывает
+    минимальный фон, который остаётся при любом режиме; «цена восстановления» — тоже условный индекс,
+    а не лабораторный показатель. Модель опирается на обзор ACSM (2026),
+    Schoenfeld et al. (2016, 2018), Robinson et al. (2024) и de Salles et al. (2009).
     Это ориентир, а не персональный план и не медицинская рекомендация.
   </p>
 </section>
