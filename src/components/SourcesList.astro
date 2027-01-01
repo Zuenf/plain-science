@@ -1,0 +1,52 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import Source from './Source.astro';
+
+interface Props {
+  slug: string;
+}
+
+const { slug } = Astro.props;
+const file = path.resolve(process.cwd(), 'research', slug, 'sources.json');
+const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+const sources: Array<Record<string, any>> = data.sources ?? [];
+
+function formatAuthor(name: string): string {
+  const parts = name.trim().split(/\s+/);
+  if (parts.length <= 1) return name.trim();
+  const surname = parts[parts.length - 1];
+  const initials = parts
+    .slice(0, -1)
+    .map((part) => part.replace(/[^\p{L}]/gu, ''))
+    .filter(Boolean)
+    .map((part) => `${part[0].toUpperCase()}.`)
+    .join('');
+  return initials ? `${surname} ${initials}` : surname;
+}
+
+function formatAuthors(source: Record<string, any>): string | undefined {
+  const names = (source.authors ?? [])
+    .map((author: { name?: string }) => (author.name ? formatAuthor(author.name) : ''))
+    .filter(Boolean);
+  if (!names.length) return undefined;
+  if (names.length <= 3) return names.join(', ');
+  return `${names.slice(0, 3).join(', ')} и др.`;
+}
+---
+
+<div class="sources-list">
+  {
+    sources.map((source) => (
+      <Source
+        title={source.title ?? source.doi ?? 'Научная работа'}
+        authors={formatAuthors(source)}
+        year={source.year}
+        journal={source.venue?.name}
+        doi={source.doi}
+        cites={source.cites}
+        badge={source.venue?.quartile ? `журнал ${source.venue.quartile}` : undefined}
+      />
+    ))
+  }
+</div>

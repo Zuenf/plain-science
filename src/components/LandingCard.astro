@@ -7,9 +7,10 @@ import { plural } from '../lib/plural';
 interface Props {
   node: NavNode;
   size?: 'lg' | 'sm';
+  href?: string;
 }
-const { node, size = 'lg' } = Astro.props;
-const href = url(landingUrl(node.id));
+const { node, size = 'lg', href: hrefProp } = Astro.props;
+const href = hrefProp ?? url(landingUrl(node.id));
 ---
 
 <a class:list={['card', { 'card--sm': size === 'sm' }]} href={href} style={`--card-accent:${node.accent}`}>

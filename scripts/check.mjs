@@ -115,7 +115,10 @@ function loadSources(p) {
   return sourceCache.get(p);
 }
 
-const mdxFiles = walkFiles(path.join(root, 'src', 'content', 'landings'), (p) => p.endsWith('.mdx'));
+const mdxFiles = [
+  ...walkFiles(path.join(root, 'src', 'content', 'landings'), (p) => p.endsWith('.mdx')),
+  ...walkFiles(path.join(root, 'src', 'content', 'for-sudents'), (p) => p.endsWith('.mdx')),
+];
 let sourceCards = 0;
 let metaTables = 0;
 let metaRows = 0;

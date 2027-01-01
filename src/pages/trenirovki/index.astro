@@ -1,0 +1,10 @@
+---
+import { getCollection } from 'astro:content';
+import StudentLanding from '../../components/StudentLanding.astro';
+
+const entries = await getCollection('studentLandings');
+const entry = entries.find((item) => item.id === 'trenirovki');
+if (!entry) throw new Error('Не найдена родительская статья trenirovki в коллекции studentLandings');
+---
+
+<StudentLanding entry={entry} entries={entries} />

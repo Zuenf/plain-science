@@ -1,0 +1,23 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import StudentLanding from '../../components/StudentLanding.astro';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('studentLandings');
+  return entries
+    .filter((entry) => entry.id.startsWith('trenirovki/'))
+    .map((entry) => ({
+      params: { slug: entry.id.slice('trenirovki/'.length) },
+      props: { entry },
+    }));
+}
+
+interface Props {
+  entry: CollectionEntry<'studentLandings'>;
+}
+
+const { entry } = Astro.props;
+const entries = await getCollection('studentLandings');
+---
+
+<StudentLanding entry={entry} entries={entries} />
